@@ -1,0 +1,5406 @@
+<USER_REQUEST>
+Check Srila-Prabhupada page HTML and CSS as provided below and keeping the top header and footer same as in Index file, Design the Page with Title heading style as previously designed and match the html: <!doctype html>
+<html lang="en-US"><head><title>SRILA PRABHUPADA - HARE KRISHNA MANDIR</title></head><body class="wp-singular page-template-default page page-id-7502 wp-theme-conbix wp-child-theme-conbix-child theme-conbix non-logged-in woocommerce-js angie-default elementor-default elementor-kit-8 elementor-page elementor-page-7502 e--ua-blink e--ua-chrome e--ua-webkit sp-e1">
+				<div id="page" class="site light-mode elements-design sp-e2">
+			<div class="theme-loader sp-e3" style="display: none;">
+		<div class="spinner sp-e4">
+			<div class="spinner-bounce one sp-e5"></div>
+			<div class="spinner-bounce two sp-e5"></div>
+			<div class="spinner-bounce three sp-e6"></div>
+		</div>
+	</div>
+			
+	<div class="top__bar sp-e7">
+		<div class="container custom__container sp-e8">
+			<div class="row sp-e9">
+				<div class="col-xl-5 col-md-6 sp-e10">
+					<div class="top__bar-left sp-e11">
+																					<a href="https://hkmguwahati.org/sevas/" class="sp-e12">
+									<i class="fas fa-coins sp-e13"></i>
+									Donate Online								</a>
+																		</div>
+				</div>
+				<div class="col-xl-7 col-md-6 sp-e14">
+					<div class="top__bar-right sp-e15">
+																					<a href="https://hkmguwahati.org/hkmg/contact-us/" class="sp-e16">
+									<i class="fas fa-address-book sp-e17"></i>
+									Contact Us								</a>
+																			<div class="top__bar-right-social sp-e18">
+															<ul class="sp-e19">
+																			<li class="sp-e20"><a href="https://www.facebook.com/HarekrishnamandirGuwahati" class="sp-e21">
+												<i class="fab fa-facebook-f sp-e22"></i>
+											</a></li>
+																			<li class="sp-e23"><a href="https://www.instagram.com/hkm_guwahati" class="sp-e21">
+												<i class="fab fa-instagram sp-e24"></i>
+											</a></li>
+																			<li class="sp-e25"><a href="https://twitter.com/" class="sp-e21">
+												<i class="fab fa-x-twitter sp-e26"></i>
+											</a></li>
+																			<li class="sp-e27"><a href="https://www.youtube.com/@HKM_Guwahati" class="sp-e21">
+												<i class="fab fa-youtube sp-e28"></i>
+											</a></li>
+																	</ul>
+													</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+
+<div class="header__area disable_sticky_header sp-e29">
+	<div class="container custom__container sp-e30">
+		<div class="header__area-menubar sp-e31">
+			<div class="header__area-menubar-left sp-e32">
+				<div class="header__area-menubar-left-logo sp-e32">
+												<a href="https://hkmguwahati.org/" class="sp-e33">
+								<img class="dark-n sp-e34" src="https://hkmguwahati.org/wp-content/uploads/2024/11/colored_logo_guw-1.jpg" alt="HARE KRISHNA MANDIR" width="165" height="89">
+								<img class="light-n sp-e35" src="https://hkmguwahati.org/wp-content/uploads/2021/04/HKM-LOGO_WHITE-BLANK-FINAL.png" alt="HARE KRISHNA MANDIR" width="0" height="0">
+							</a>
+											</div>
+			</div>
+							<div class="header__area-menubar-center sp-e36">
+					<div class="header__area-menubar-center-menu menu-responsive sp-e36" style="display: block;">
+						<div class="menu-sevas-container sp-e36"><ul id="mobilemenu" class="menu sp-e36"><li id="menu-item-4915" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-4915 sp-e37"><a href="https://hkmguwahati.org/" class="sp-e38">HOME</a></li>
+<li id="menu-item-9566" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-9566 sp-e39"><a href="#" class="sp-e40">ABOUT</a>
+<ul class="sub-menu sp-e41">
+	<li id="menu-item-8815" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8815 sp-e42"><a href="https://hkmguwahati.org/about-us/" class="sp-e43">HKM GUWAHATI</a></li>
+	<li id="menu-item-7504" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-7502 current_page_item menu-item-7504 sp-e44"><a href="https://hkmguwahati.org/srila-prabhupada/" aria-current="page" class="sp-e45">OUR ACHARYA – <br class="sp-e46"> SRILA PRABHUPADA</a></li>
+	<li id="menu-item-4920" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-4920 sp-e47"><a href="#" class="sp-e48">PHILOSOPHY</a>
+	<ul class="sub-menu sp-e49">
+		<li id="menu-item-4929" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4929 sp-e42"><a href="https://hkmguwahati.org/krishna/" class="sp-e43">KRISHNA</a></li>
+		<li id="menu-item-4928" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4928 sp-e42"><a href="https://hkmguwahati.org/yugadharma/" class="sp-e43">YUGADHARMA</a></li>
+		<li id="menu-item-4930" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4930 sp-e42"><a href="https://hkmguwahati.org/bhagavad-gita/" class="sp-e43">BHAGAVAD GITA</a></li>
+		<li id="menu-item-4931" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4931 sp-e44"><a href="https://hkmguwahati.org/chaitanya-mahaprabhu-2/" class="sp-e45">CHAITANYA MAHAPRABHU</a></li>
+		<li id="menu-item-4932" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4932 sp-e50"><a href="https://hkmguwahati.org/krishna-consciousness/" class="sp-e45">KRISHNA CONSCIOUSNESS</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-4922" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-4922 sp-e51"><a href="#" class="sp-e52">GALLERY</a>
+<ul class="sub-menu sp-e53">
+	<li id="menu-item-4925" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-4925 sp-e42"><a href="#" class="sp-e48">EVENT GALLERY</a>
+	<ul class="sub-menu sp-e54">
+		<li id="menu-item-15912" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15912 sp-e42"><a href="https://hkmguwahati.org/culture-camp-2026/" class="sp-e43">CULTURE CAMP 2026</a></li>
+		<li id="menu-item-15913" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15913 sp-e44"><a href="https://hkmguwahati.org/pfc-kiosk-inauguration/" class="sp-e45">PFC KIOSK INAUGURATION AT BBCI</a></li>
+		<li id="menu-item-15520" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15520 sp-e55"><a href="https://hkmguwahati.org/new-classroom-block-inauguration-at-great-india-talent-school/" class="sp-e56">New Classroom Block Inauguration at Great India Talent School</a></li>
+		<li id="menu-item-12306" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12306 sp-e42"><a href="https://hkmguwahati.org/varshikotsav-2026/" class="sp-e43">VARSHIKOTSAV 2026</a></li>
+		<li id="menu-item-7823" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7823 sp-e42"><a href="https://hkmguwahati.org/spiritual-retreat/" class="sp-e43">SPIRITUAL RETREAT</a></li>
+		<li id="menu-item-13337" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13337 sp-e44"><a href="https://hkmguwahati.org/sbi-guwahati-donates-school-bus/" class="sp-e45">SBI GUWAHATI DONATES SCHOOL BUS</a></li>
+		<li id="menu-item-8369" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8369 sp-e57"><a href="https://hkmguwahati.org/inauguration-of-of-satvik-food-distribution-kiosk-at-aiims/" class="sp-e58">INAUGURATION OF SATVIK FOOD DISTRIBUTION KIOSK&nbsp;AT&nbsp;AIIMS</a></li>
+	</ul>
+</li>
+	<li id="menu-item-4926" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-4926 sp-e42"><a href="#" class="sp-e48">FESTIVALS GALLERY</a>
+	<ul class="sub-menu sp-e59">
+		<li id="menu-item-17541" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17541 sp-e42"><a href="https://hkmguwahati.org/govardhana-puja-2026/" class="sp-e43">Govardhana Puja 2026</a></li>
+		<li id="menu-item-17446" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17446 sp-e42"><a href="https://hkmguwahati.org/vijaya-dashami-2026/" class="sp-e43">Vijaya Dashami 2026</a></li>
+		<li id="menu-item-17445" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-17445 sp-e42"><a href="https://hkmguwahati.org/sri-radhashtami-2026/" class="sp-e43">Sri Radhashtami 2026</a></li>
+		<li id="menu-item-16564" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16564 sp-e44"><a href="https://hkmguwahati.org/sri-krishna-janmashtami-2026/" class="sp-e45">Sri Krishna Janmashtami 2026</a></li>
+		<li id="menu-item-16616" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16616 sp-e44"><a href="https://hkmguwahati.org/srila-prabhupada-appearance-day-2026/" class="sp-e45">Srila Prabhupada Appearance Day 2026</a></li>
+		<li id="menu-item-16563" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16563 sp-e42"><a href="https://hkmguwahati.org/sri-balram-purnima-2026/" class="sp-e43">SRI Balram Purnima 2026</a></li>
+		<li id="menu-item-15911" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15911 sp-e44"><a href="https://hkmguwahati.org/sri-jagganath-rath-yatra-2026/" class="sp-e45">SRI JAGANNATH RATH YATRA 2026</a></li>
+		<li id="menu-item-15400" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15400 sp-e44"><a href="https://hkmguwahati.org/narasimha-chaturdashi-2026/" class="sp-e45">NARASIMHA CHATURDASHI 2026</a></li>
+		<li id="menu-item-15914" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15914 sp-e42"><a href="https://hkmguwahati.org/sri-ram-navami-2026/" class="sp-e43">SRI RAM NAVAMI 2026</a></li>
+		<li id="menu-item-15918" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15918 sp-e47"><a href="https://hkmguwahati.org/gaura-purnima-2026/" class="sp-e43">GAURA PURNIMA 2026</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6836" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6836 sp-e42"><a href="https://hkmguwahati.org/dignitaries-visit/" class="sp-e43">DIGNITARIES VISIT</a></li>
+	<li id="menu-item-4927" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4927 sp-e47"><a href="https://hkmguwahati.org/video/" class="sp-e43">VIDEO GALLERY</a></li>
+</ul>
+</li>
+<li id="menu-item-4923" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-4923 sp-e60"><a href="#" class="sp-e61">INITIATIVE</a>
+<ul class="sub-menu sp-e62">
+	<li id="menu-item-9133" class="menu-item menu-item-type-post_type menu-item-object-service menu-item-9133 sp-e42"><a href="https://hkmguwahati.org/service/icvk/" class="sp-e43">ICVK</a></li>
+	<li id="menu-item-9130" class="menu-item menu-item-type-post_type menu-item-object-service menu-item-9130 sp-e42"><a href="https://hkmguwahati.org/service/pure-for-cure/" class="sp-e43">Pure for Cure</a></li>
+	<li id="menu-item-9134" class="menu-item menu-item-type-post_type menu-item-object-service menu-item-9134 sp-e42"><a href="https://hkmguwahati.org/service/spiritual-tours/" class="sp-e43">Spiritual Tours</a></li>
+	<li id="menu-item-9131" class="menu-item menu-item-type-post_type menu-item-object-service menu-item-9131 sp-e42"><a href="https://hkmguwahati.org/service/krishna-aashraya/" class="sp-e43">Krishna Aashraya</a></li>
+	<li id="menu-item-9132" class="menu-item menu-item-type-post_type menu-item-object-service menu-item-9132 sp-e42"><a href="https://hkmguwahati.org/service/gokul-school/" class="sp-e43">Gokul School</a></li>
+	<li id="menu-item-9135" class="menu-item menu-item-type-post_type menu-item-object-service menu-item-9135 sp-e47"><a href="https://hkmguwahati.org/service/folk-friends-of-lord-krishna/" class="sp-e43">Youth Empowerment Club</a></li>
+</ul>
+</li>
+<li id="menu-item-6579" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6579 sp-e63"><a href="#" class="sp-e64">SEVAS</a>
+<ul class="sub-menu sp-e65">
+	<li id="menu-item-14979" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14979 sp-e42"><a href="https://hkmguwahati.org/support-education/" class="sp-e43">Support Education</a></li>
+	<li id="menu-item-6580" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6580 sp-e42"><a href="https://hkmguwahati.org/annadanam-seva-2/" class="sp-e43">Support Annadanam</a></li>
+	<li id="menu-item-12520" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12520 sp-e42"><a href="https://hkmguwahati.org/support-construction/" class="sp-e43">Support Construction</a></li>
+	<li id="menu-item-10711" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10711 sp-e42"><a href="https://hkmguwahati.org/hospital-feeding-seva/" class="sp-e43">Support Hospital Feeding</a></li>
+	<li id="menu-item-10566" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10566 sp-e42"><a href="https://hkmguwahati.org/narasimha-havan-seva/" class="sp-e43">Narasimha Havan Seva</a></li>
+	<li id="menu-item-12486" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12486 sp-e42"><a href="https://hkmguwahati.org/ekadashi-seva/" class="sp-e43">Ekadashi Seva</a></li>
+	<li id="menu-item-12491" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12491 sp-e42"><a href="https://hkmguwahati.org/nitya-sevas/" class="sp-e43">Nitya Sevas</a></li>
+	<li id="menu-item-6582" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6582 sp-e47"><a href="https://hkmguwahati.org/brick-seva/" class="sp-e43">Brick Seva</a></li>
+</ul>
+</li>
+</ul></div>					</div>
+				</div>
+						<div class="header__area-menubar-right sp-e66">
+				<div class="header__area-menubar-right-box sp-e67">
+											<div class="header__area-menubar-right-box-search sp-e68">
+							<div class="search sp-e68">
+								<span class="header__area-menubar-right-box-search-icon open sp-e69"><i class="fal fa-search sp-e70"></i></span>
+							</div>
+							<div class="header__area-menubar-right-box-search-box sp-e71">
+								<form method="get" inert="" class="sp-e72">
+									<input type="search" placeholder="Search Here....." name="s" autocomplete="off" class="sp-e73">
+									<button type="submit" class="sp-e74"><i class="fal fa-search sp-e75"></i>
+									</button>
+								</form>
+								<span class="header__area-menubar-right-box-search-box-icon sp-e76"><i class="fal fa-times sp-e77"></i></span>
+							</div>
+						</div>
+																<div class="header__area-menubar-right-sidebar sp-e78">
+							<div class="header__area-menubar-right-sidebar-popup-icon sp-e79">
+																	<img src="https://hkmguwahati.org/wp-content/uploads/2024/11/mandir_colored.png" alt="icon" class="sp-e80" width="165" height="89">
+
+								
+							</div>
+						</div>
+																<div class="header__area-menubar-right-box-btn sp-e81">
+							<a class="btn-one sp-e82" href="https://hkmguwahati.org/hkmg/sevas/">Donate Now Save Tax 80(G)<i class="far fa-chevron-double-right sp-e83"></i></a>
+						</div>
+										
+					<div class="header__area-menubar-right-sidebar-popup sp-e84">
+						<div class="sidebar-close-btn sp-e85"><i class="fal fa-times sp-e86"></i></div>
+											</div>
+					<div class="sidebar-overlay sp-e87"></div>
+					
+				</div>
+				<div class="responsive-menu sp-e88"></div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<main id="primary" class="site-main sp-e89">
+	
+
+	<div class="section-nopading sp-e89">
+		<div class="container sp-e90">
+			<div class="row sp-e91">
+								<div class="col-lg-12 sp-e92">
+					
+<div id="post-7502" class="post-7502 page type-page status-publish hentry sp-e93">
+
+	
+	<div class="entry-content sp-e93">
+				<div class="elementor elementor-7502 sp-e93" wpc-filter-elementor-widget="1">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-8fd7b39 elementor-section-stretched elementor-section-full_width elementor-section-height-default sp-e94" style="width: 1585px; left: -144.5px;">
+						<div class="elementor-container elementor-column-gap-default sp-e95">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a298d48 sp-e96">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e97">
+					<div class="elementor-background-overlay sp-e98"></div>
+						<div class="elementor-element elementor-element-2e0f73f elementor-align-center elementor-widget elementor-widget-breadcrumbs sp-e99">
+				<div class="elementor-widget-container sp-e100">
+					<nav id="breadcrumbs" class="sp-e101"><span class="sp-e102"><span class="sp-e102"><a href="https://hkmguwahati.org/" class="sp-e103">Home</a></span> » <span class="breadcrumb_last sp-e102" aria-current="page">SRILA PRABHUPADA</span></span></nav>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-68aeb72 elementor-section-stretched elementor-section-boxed elementor-section-height-default sp-e104" style="width: 1585px; left: -144.5px;">
+						<div class="elementor-container elementor-column-gap-default sp-e105">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3381691 sp-e106">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e107">
+						<div class="elementor-element elementor-element-636b4e7 elementor-widget elementor-widget-section-title sp-e108">
+				<div class="elementor-widget-container sp-e109">
+					        
+        
+                    <div class="team__area-title t-center sp-e110">
+                <span class="subtitle-three sp-e111">Get to know Our Acharya</span>
+                <h2 class="sp-e112">His Divine Grace Vishwaguru</h2>
+            </div>
+        
+        				</div>
+				</div>
+				<div class="elementor-element elementor-element-bedf832 elementor-widget elementor-widget-heading sp-e113">
+				<div class="elementor-widget-container sp-e114">
+					<h2 class="elementor-heading-title elementor-size-default sp-e115">A. C. Bhaktivedanta Swami Prabhupada</h2>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-d7bdb68 elementor-section-boxed elementor-section-height-default sp-e116">
+						<div class="elementor-container elementor-column-gap-default sp-e117">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-771a1c1 sp-e118">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e119">
+						<div class="elementor-element elementor-element-5ebf03d elementor-widget elementor-widget-text-editor sp-e120">
+				<div class="elementor-widget-container sp-e121">
+									<p class="sp-e122">Krishna in Bhagvad Gita says whenever there is decline in religion He appears in every Yuga to re-establish the principles of ‘DHARMA’. And sometimes He sends His representative or ambassador to fulfill his objective.<br class="sp-e123">About 500 years ago when Krishna appeared in Kali Yuga as Chaitanya Mahaprabhu, His chief objective was to deliver the fallen souls by propagating His holy name. He established Sankirtan &amp; the chanting of Hare Krishna Mahamantra as the Yugadharma of this Yuga .&nbsp;He declared that the chanting of His holy names would spread beyond the shores of India to every town and village in the world.</p><p class="sp-e124"><strong class="sp-e125"><em class="sp-e126">“pṛthivīte āche yata nagarādi grāma sarvatra pracāra haibe mora nām”&nbsp;</em></strong><em class="sp-e127">– ‘In every town and village, the chanting of My name will be heard.’</em></p><p class="sp-e128">He predicted that His commander-in-chief would appear to accomplish this mission. And Prabhupad appeared to fulfill this prophecy.</p><p class="sp-e124">Srila Prabhupada is the 32nd spiritual master descending in the glorious ‘Brahma Madhva Gaudiya Sampradaya’, which begins from Lord Krishna Himself.</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e134a58 sp-e129">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e130">
+						<div class="elementor-element elementor-element-51bbb22 elementor-widget elementor-widget-image sp-e131">
+				<div class="elementor-widget-container sp-e132">
+															<img decoding="async" src="https://hkmguwahati.org/wp-content/uploads/2021/04/s03-srila-prabhupada-books.jpg" title="s03-srila-prabhupada-books" alt="s03-srila-prabhupada-books" loading="lazy" class="sp-e133" width="355" height="266">															</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-8de67ab elementor-section-boxed elementor-section-height-default sp-e134">
+						<div class="elementor-container elementor-column-gap-default sp-e135">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1bc9b3a sp-e136">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e137">
+						<div class="elementor-element elementor-element-5799257 elementor-widget elementor-widget-text-editor sp-e138">
+				<div class="elementor-widget-container sp-e139">
+									<p class="sp-e140">Srila Prabhupada was born on 1<sup class="sp-e141">st</sup>&nbsp;September, 1896 in Calcutta Known as Abhay Charan. He was educated at the&nbsp;<a href="https://en.wikipedia.org/wiki/Scottish_Church_College" class="sp-e142">Scottish Church College</a>. While working at a small&nbsp;<a href="https://en.wikipedia.org/wiki/Pharmaceutical" class="sp-e142">pharmaceutical</a>&nbsp;business,&nbsp;he met and became a follower of&nbsp;<a href="https://en.wikipedia.org/wiki/Bhaktisiddhanta_Sarasvati" class="sp-e142">Bhaktisiddhanta Sarasvati</a>. In 1950, at the age of 54, he left his family to become a&nbsp;<a href="https://en.wikipedia.org/wiki/Sannyasa" class="sp-e142"><em class="sp-e143">sannyasi</em></a>&nbsp;and started writing commentaries on Vaishnava scriptures. Later it was instruction of his spiritual master Srila Bhaktisiddhant Sarasvati Thakur to ‘Preach Krishna consciousness to the English speaking world.’ Srila Prabhupada took these instructions as his life and soul.</p><p class="sp-e140">At the age of 69 Srila Prabhupada set out to America in 1965 and established the International Society for Krishna Consciousness. He travelled around the world fourteen times, established more than 100 temples of Krishna and initiated more than 10000 disciples into Krishna consciousness.&nbsp;To revive the Krishna conscious tradition, he envisioned God-centered self-sufficient farm communities based on the principles of Simple Living, High Thinking. In 1972, he started a gurukul in Dallas, Texas – an educational institution set up according to the traditional Vedic model. He established more than 108 temples and instructed his disciples that no one should go hungry within a 10 mile radius of an ISKCON temple.</p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-153f022 elementor-section-boxed elementor-section-height-default sp-e144">
+						<div class="elementor-container elementor-column-gap-default sp-e145">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-14b8bba sp-e146">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e147">
+						<div class="elementor-element elementor-element-3bb4ac0 elementor-widget elementor-widget-text-editor sp-e148">
+				<div class="elementor-widget-container sp-e149">
+									<p class="sp-e150"><strong class="sp-e151">Srila Prabhupada brought the Hare Krishna Movement to the public eye by:</strong></p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-e2038a8 elementor-section-boxed elementor-section-height-default sp-e152">
+						<div class="elementor-container elementor-column-gap-default sp-e153">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0394f2f sp-e154">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e155">
+						<div class="elementor-element elementor-element-8a2239e elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list sp-e156">
+				<div class="elementor-widget-container sp-e157">
+							<ul class="elementor-icon-list-items sp-e158">
+							<li class="elementor-icon-list-item sp-e159">
+											<span class="elementor-icon-list-icon sp-e160">
+							<i aria-hidden="true" class="fas fa-chevron-right sp-e161"></i>						</span>
+										<span class="elementor-icon-list-text sp-e162">chanting in the parks</span>
+									</li>
+								<li class="elementor-icon-list-item sp-e159">
+											<span class="elementor-icon-list-icon sp-e160">
+							<i aria-hidden="true" class="fas fa-chevron-right sp-e161"></i>						</span>
+										<span class="elementor-icon-list-text sp-e163">Distributing the Back to Godhead Magazine</span>
+									</li>
+								<li class="elementor-icon-list-item sp-e159">
+											<span class="elementor-icon-list-icon sp-e160">
+							<i aria-hidden="true" class="fas fa-chevron-right sp-e161"></i>						</span>
+										<span class="elementor-icon-list-text sp-e164">conducting love feasts</span>
+									</li>
+								<li class="elementor-icon-list-item sp-e159">
+											<span class="elementor-icon-list-icon sp-e160">
+							<i aria-hidden="true" class="fas fa-chevron-right sp-e161"></i>						</span>
+										<span class="elementor-icon-list-text sp-e165">delivering lectures from the Bhagavad-gita and Srimad Bhagavatam in a rented store-front</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-8bb5d60 elementor-section-boxed elementor-section-height-default sp-e166">
+						<div class="elementor-container elementor-column-gap-default sp-e167">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-2b6e8e8 sp-e168">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e169">
+						<div class="elementor-element elementor-element-1a1f969 elementor-widget elementor-widget-text-editor sp-e170">
+				<div class="elementor-widget-container sp-e171">
+									<p class="sp-e172">Srila Prabhupada’s most significant contributions, perhaps, are his books. He authored over 70 volumes on the Krishna tradition, which are highly respected by scholars for their authority, depth, fidelity to the tradition, and clarity. Several of his works are used as textbooks in numerous college courses. His writings have been translated into 76 languages. His most prominent works include:</p><p class="sp-e173"><strong class="sp-e125">Bhagavad-gita As It Is, the 30-volume Srimad-Bhagavatam, and the 17-volume Sri Caitanya-caritamrita.</strong></p><p class="sp-e173">These books are translated in most of the major languages and are widely distributed across the world.&nbsp;These books have changed the lives of millions.</p><p class="sp-e174">According to Srila Prabhupada, Krishna Consciousness is not an arm-chair philosophy or a part-time religion; it is a way of life. He presented the philosophy of Krishna Consciousness very extensively in his books and we request everyone to make it a habit to read Srila Prabhupada’s books and be benefited by them.</p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-8f814ce elementor-section-boxed elementor-section-height-default sp-e175">
+						<div class="elementor-container elementor-column-gap-no sp-e176">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-d57ea4b sp-e177">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e178">
+						<div class="elementor-element elementor-element-a4dff7e elementor-widget elementor-widget-cta sp-e179">
+				<div class="elementor-widget-container sp-e180">
+					        
+                    <div class="solution__area section-padding sp-e181" style="background-image: url(&quot;https://demo.webxindia.com/hkmg/wp-content/uploads/2021/04/Srila-Prabhupada.jpg&quot;)">
+                <div class="container sp-e182">
+                    <div class="row align-items-center sp-e183">
+                        <div class="col-xl-9 sp-e184">
+                            <div class="solution__area-title sp-e185">
+                                <span class="subtitle-two sp-e186">A Brief Biography</span>
+                                <h1 class="sp-e187">Discover the Inspiring Journey of Srila Prabhupada: A Brief Biography</h1>
+                                                                    <a class="btn-five sp-e188" href="https://www.youtube.com/watch?v=EtWO3eghiOM">Watch Now<i class="far fa-chevron-double-right sp-e83"></i></a>
+                                                            </div>
+                        </div>
+                        <div class="col-xl-3 sp-e189">
+                            <div class="solution__area-right sp-e190">
+                                <div class="solution__area-right-video sp-e191">
+                                    <div class="solution__area-right-icon video video-pulse sp-e192">
+                                        <a class="video-popup sp-e193" href="https://www.youtube.com/watch?v=EtWO3eghiOM"><i class="fal fa-play sp-e194"></i></a>
+                                    </div>
+                                    <h6 class="sp-e195">Watch The Biography Video</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        
+        				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-cf1c69b section-padding elementor-section-boxed elementor-section-height-default sp-e196">
+						<div class="elementor-container elementor-column-gap-no sp-e197">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-56cd39c sp-e198">
+			<div class="elementor-widget-wrap elementor-element-populated e-swiper-container sp-e199">
+						<div class="elementor-element elementor-element-1dcd8cf elementor-widget elementor-widget-section-title sp-e200">
+				<div class="elementor-widget-container sp-e201">
+					                    <div class="team__area-title t-center sp-e202">
+                <span class="subtitle-one sp-e203">Discover</span>
+                <h2 class="sp-e204">Our Popular Initiatives</h2>
+            </div>
+        
+        
+        
+        				</div>
+				</div>
+				<div class="elementor-element elementor-element-a6e14ec elementor-arrows-position-inside elementor-widget elementor-widget-loop-carousel e-widget-swiper sp-e205">
+				<div class="elementor-widget-container sp-e206">
+							<div class="swiper elementor-loop-container elementor-grid swiper-initialized swiper-horizontal swiper-pointer-events sp-e207" role="list" dir="ltr">
+				<div class="swiper-wrapper sp-e208" aria-live="off" style="transition-duration: 500ms; transform: translate3d(-1680px, 0px, 0px);" id="swiper-wrapper-284f7877a6911c92"><div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3814 post-3814 service type-service status-publish has-post-thumbnail hentry swiper-slide-duplicate sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="4 / 6" style="width: 410px; margin-right: 10px;" aria-hidden="true" inert="">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e211">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e212">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e213">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e214">
+				<div class="elementor-widget-container sp-e215">
+					<div class="ekit-wid-con sp-e215">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e216">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e217">
+
+                    <img loading="lazy" decoding="async" width="1024" height="768" src="https://hkmguwahati.org/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-24-at-17.47.39-1024x768.jpg" class="attachment-large size-large wp-image-7511 sp-e218" alt="ICVK Gallery" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        ICVK
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/icvk/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div><div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3813 post-3813 service type-service status-publish has-post-thumbnail hentry swiper-slide-duplicate sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="5 / 6" style="width: 410px; margin-right: 10px;" aria-hidden="true" inert="">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e211">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e212">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e213">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e214">
+				<div class="elementor-widget-container sp-e215">
+					<div class="ekit-wid-con sp-e215">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e216">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e217">
+
+                    <img loading="lazy" decoding="async" width="1024" height="768" src="https://hkmguwahati.org/wp-content/uploads/2022/05/SPIRITUAL-T-1024x768.jpeg" class="attachment-large size-large wp-image-4778 sp-e218" alt="" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Spiritual Tours
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/spiritual-tours/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div><div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3768 post-3768 service type-service status-publish has-post-thumbnail hentry swiper-slide-duplicate sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="6 / 6" style="width: 410px; margin-right: 10px;" aria-hidden="true" inert="">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e226">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e227">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e228">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e229">
+				<div class="elementor-widget-container sp-e230">
+					<div class="ekit-wid-con sp-e230">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e231">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e232">
+
+                    <img loading="lazy" decoding="async" width="1024" height="681" src="https://hkmguwahati.org/wp-content/uploads/2023/04/19-1024x681.jpg" class="attachment-large size-large wp-image-7689 sp-e233" alt="" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Youth Empowerment Club
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/folk-friends-of-lord-krishna/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3817 post-3817 service type-service status-publish has-post-thumbnail hentry swiper-slide-prev sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="1 / 6" style="width: 410px; margin-right: 10px;" aria-hidden="true" inert="">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e211">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e212">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e213">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e214">
+				<div class="elementor-widget-container sp-e215">
+					<div class="ekit-wid-con sp-e215">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e216">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e217">
+
+                    <img fetchpriority="high" decoding="async" width="1024" height="768" src="https://hkmguwahati.org/wp-content/uploads/2022/05/WhatsApp-Image-2022-05-30-at-2.36.21-PM-1024x768.jpeg" class="attachment-large size-large wp-image-4788 sp-e218" alt="" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Pure for Cure
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/pure-for-cure/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3816 post-3816 service type-service status-publish has-post-thumbnail hentry swiper-slide-active sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="2 / 6" style="width: 410px; margin-right: 10px;">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e211">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e212">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e213">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e214">
+				<div class="elementor-widget-container sp-e215">
+					<div class="ekit-wid-con sp-e215">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e216">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e217">
+
+                    <img loading="lazy" decoding="async" width="720" height="540" src="https://hkmguwahati.org/wp-content/uploads/2023/05/dafdefgw.jpg" class="attachment-large size-large wp-image-7896 sp-e234" alt="" sizes="(max-width: 720px) 100vw, 720px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Krishna Aashraya
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/krishna-aashraya/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3815 post-3815 service type-service status-publish has-post-thumbnail hentry swiper-slide-next sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="3 / 6" style="width: 410px; margin-right: 10px;">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e235">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e236">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e237">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e238">
+				<div class="elementor-widget-container sp-e239">
+					<div class="ekit-wid-con sp-e239">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e240">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e241">
+
+                    <img loading="lazy" decoding="async" width="1024" height="683" src="https://hkmguwahati.org/wp-content/uploads/2023/02/DSC04792-1024x683.jpg" class="attachment-large size-large wp-image-15132 sp-e242" alt="" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Gokul School
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/gokul-school/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3814 post-3814 service type-service status-publish has-post-thumbnail hentry sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="4 / 6" style="width: 410px; margin-right: 10px;">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e211">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e212">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e213">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e214">
+				<div class="elementor-widget-container sp-e215">
+					<div class="ekit-wid-con sp-e215">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e216">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e217">
+
+                    <img loading="lazy" decoding="async" width="1024" height="768" src="https://hkmguwahati.org/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-24-at-17.47.39-1024x768.jpg" class="attachment-large size-large wp-image-7511 sp-e218" alt="ICVK Gallery" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        ICVK
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/icvk/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3813 post-3813 service type-service status-publish has-post-thumbnail hentry sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="5 / 6" style="width: 410px; margin-right: 10px;">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e211">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e212">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e213">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e214">
+				<div class="elementor-widget-container sp-e215">
+					<div class="ekit-wid-con sp-e215">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e216">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e217">
+
+                    <img loading="lazy" decoding="async" width="1024" height="768" src="https://hkmguwahati.org/wp-content/uploads/2022/05/SPIRITUAL-T-1024x768.jpeg" class="attachment-large size-large wp-image-4778 sp-e218" alt="" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Spiritual Tours
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/spiritual-tours/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3768 post-3768 service type-service status-publish has-post-thumbnail hentry sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="6 / 6" style="width: 410px; margin-right: 10px;">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e226">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e227">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e228">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e229">
+				<div class="elementor-widget-container sp-e230">
+					<div class="ekit-wid-con sp-e230">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e231">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e232">
+
+                    <img loading="lazy" decoding="async" width="1024" height="681" src="https://hkmguwahati.org/wp-content/uploads/2023/04/19-1024x681.jpg" class="attachment-large size-large wp-image-7689 sp-e233" alt="" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Youth Empowerment Club
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/folk-friends-of-lord-krishna/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+				<div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3817 post-3817 service type-service status-publish has-post-thumbnail hentry swiper-slide-duplicate swiper-slide-duplicate-prev sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="1 / 6" style="width: 410px; margin-right: 10px;">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e211">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e212">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e213">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e214">
+				<div class="elementor-widget-container sp-e215">
+					<div class="ekit-wid-con sp-e215">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e216">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e217">
+
+                    <img fetchpriority="high" decoding="async" width="1024" height="768" src="https://hkmguwahati.org/wp-content/uploads/2022/05/WhatsApp-Image-2022-05-30-at-2.36.21-PM-1024x768.jpeg" class="attachment-large size-large wp-image-4788 sp-e218" alt="" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Pure for Cure
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/pure-for-cure/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div><div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3816 post-3816 service type-service status-publish has-post-thumbnail hentry swiper-slide-duplicate swiper-slide-duplicate-active sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="2 / 6" style="width: 410px; margin-right: 10px;">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e211">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e212">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e213">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e214">
+				<div class="elementor-widget-container sp-e215">
+					<div class="ekit-wid-con sp-e215">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e216">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e217">
+
+                    <img loading="lazy" decoding="async" width="720" height="540" src="https://hkmguwahati.org/wp-content/uploads/2023/05/dafdefgw.jpg" class="attachment-large size-large wp-image-7896 sp-e234" alt="" sizes="(max-width: 720px) 100vw, 720px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Krishna Aashraya
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/krishna-aashraya/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div><div class="elementor elementor-8771 swiper-slide e-loop-item e-loop-item-3815 post-3815 service type-service status-publish has-post-thumbnail hentry swiper-slide-duplicate swiper-slide-duplicate-next sp-e209" wpc-filter-elementor-widget="1" role="group" aria-roledescription="slide" aria-label="3 / 6" style="width: 410px; margin-right: 10px;">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-5d2611b elementor-section-boxed elementor-section-height-default sp-e210">
+						<div class="elementor-container elementor-column-gap-default sp-e235">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0b123ff sp-e236">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e237">
+						<div class="elementor-element elementor-element-b984dfe ekit-equal-height-enable elementor-widget elementor-widget-elementskit-image-box sp-e238">
+				<div class="elementor-widget-container sp-e239">
+					<div class="ekit-wid-con sp-e239">
+            <div class="elementskit-info-image-box ekit-image-box text-center style-modern sp-e240">
+
+                
+                <div class="elementskit-box-header image-box-img-center sp-e241">
+
+                    <img loading="lazy" decoding="async" width="1024" height="683" src="https://hkmguwahati.org/wp-content/uploads/2023/02/DSC04792-1024x683.jpg" class="attachment-large size-large wp-image-15132 sp-e242" alt="" sizes="(max-width: 1024px) 100vw, 1024px">
+                </div>
+                
+                <div class="elementskit-box-body ekit-image-box-body sp-e219">
+                    <div class="elementskit-box-content ekit-image-box-body-inner sp-e220">
+                                                <h3 class="elementskit-info-box-title sp-e221">
+
+                        Gokul School
+                        
+                    </h3>
+                                                        </div>
+
+                                <div class="elementskit-box-footer sp-e222">
+                    <div class="box-footer sp-e223">
+                        <div class="btn-wraper sp-e223">
+                                                            <a href="https://hkmguwahati.org/service/gokul-school/" class="elementskit-btn whitespace--normal sp-e224">
+                                    Learn more 
+                                    <i aria-hidden="true" class="icon icon-arrow-right-circle sp-e225"></i>
+                                </a>
+                                                        </div>
+                    </div>
+                </div>
+                            </div>
+            </div>
+    </div>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div></div>
+		<span class="swiper-notification sp-e243" aria-live="assertive" aria-atomic="true"></span></div>
+					<div class="elementor-swiper-button elementor-swiper-button-prev sp-e244" role="button" tabindex="0" aria-label="Previous slide" aria-controls="swiper-wrapper-284f7877a6911c92">
+				<i aria-hidden="true" class="eicon-chevron-left sp-e245"></i>			</div>
+			<div class="elementor-swiper-button elementor-swiper-button-next sp-e246" role="button" tabindex="0" aria-label="Next slide" aria-controls="swiper-wrapper-284f7877a6911c92">
+				<i aria-hidden="true" class="eicon-chevron-right sp-e247"></i>			</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+			</div>
+</div>				</div>
+							</div>
+		</div>
+	</div>
+
+</main>
+
+
+
+
+<div class="footer__two padding-top-none sp-e248" style="background-image: url(&quot;https://hkmguwahati.org/wp-content/themes/conbix-child/assets/img/shape/footer-bg-1.png&quot;);">
+			
+		<div class="subscribe__area sp-e249">
+			<div class="container sp-e250">
+				<div class="row align-items-center subscribe__area-bg sp-e251">
+					<div class="col-xl-5 col-lg-5 lg-mb-40 sp-e252">
+						<div class="subscribe__area-left sp-e253">
+							<h2 class="sp-e254">Stay Connected</h2>
+							<div class="subscribe__area-left-notification sp-e255">
+								<h6 class="sp-e256">get all notifications</h6>
+								<div class="subscribe__area-left-notification-icon icon-animation video-pulse sp-e257">
+									<i class="far fa-bell sp-e258"></i>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-7 col-lg-7 sp-e259">
+													<div class="subscribe__area-form sp-e260">
+								[contact-form-7 id="2044" ]							</div>
+											</div>
+				</div>
+			</div>
+		</div>
+		
+				<div id="block-8" class="widget_block widget_text sp-e261">
+<p class="wp-block-paragraph sp-e262"></p>
+</div><div id="csf_footer_two_widget-1" class="csf-footer-two-widget sp-e263">
+
+        <div class="container sp-e264">
+            <div class="row sp-e265">
+                <div class="col-xl-4 col-lg-4 col-md-6 lg-mb-30 sp-e266">
+                    <div class="footer__two-widget sp-e267">
+                        <div class="footer__two-widget-about sp-e267">
+                                                            <a href="https://hkmguwahati.org/" class="sp-e268"> <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/Prabhupada-Rund-pzyy29je2ohz2m1a4n34kusq01lsw7jgih7wkwe1fc.png" alt="logo" class="sp-e269" width="165" height="165"> </a>
+                                                        <p class="sp-e270">His Divine Grace
+A.C. Bhaktivedanta Swami Prabhupada
+Founder- Acharya of the world wide
+Hare Krishna Movement</p>
+                                                            <div class="footer__two-widget-about-social sp-e271">
+                                    <ul class="sp-e272">
+                                                                                    <li class="sp-e273"><a href="https://www.facebook.com/HarekrishnamandirGuwahati" class="sp-e21"><i class="fab fa-facebook-f sp-e274"></i></a></li>
+                                                                                    <li class="sp-e273"><a href="https://www.instagram.com/hkm_guwahati" class="sp-e21"><i class="fab fa-instagram sp-e275"></i></a></li>
+                                                                                    <li class="sp-e273"><a href="https://twitter.com/HKM_Guwahati" class="sp-e21"><i class="fab fa-x-twitter sp-e276"></i></a></li>
+                                                                                    <li class="sp-e277"><a href="https://www.youtube.com/@HKM_Guwahati" class="sp-e21"><i class="fab fa-youtube sp-e278"></i></a></li>
+                                                                            </ul>
+                                </div>
+                                                    </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-6 md-mb-30 sp-e266">
+                    <div class="footer__two-widget footer-border sp-e279">
+                        <h4 class="sp-e280">Reach Us</h4>
+                        <div class="footer__two-widget-location sp-e281">
+                                                                                                <h6 class="sp-e282">Address</h6>                                    <div class="footer__two-widget-location-item sp-e283">
+                                        <div class="footer__two-widget-location-item-icon sp-e284">
+                                            <i class="fas fa-map-pin sp-e285"></i>
+                                        </div>
+                                        <div class="footer__two-widget-location-item-info sp-e286">
+                                            <a class="sp-e287">Hare Krishna Mandir Marg, Ghorajan, Near IIT Guwahati, North  Guwahati,  Assam, India. PIN-781031.</a>
+                                        </div>
+                                    </div>
+                                                                    <h6 class="sp-e282">Reception Desk</h6>                                    <div class="footer__two-widget-location-item sp-e288">
+                                        <div class="footer__two-widget-location-item-icon sp-e284">
+                                            <i class="fas fa-phone sp-e289"></i>
+                                        </div>
+                                        <div class="footer__two-widget-location-item-info sp-e290">
+                                            <a class="sp-e291">+917099039770 ;  +919678007302</a>
+                                        </div>
+                                    </div>
+                                                                    <h6 class="sp-e282">E-Mail</h6>                                    <div class="footer__two-widget-location-item sp-e292">
+                                        <div class="footer__two-widget-location-item-icon sp-e284">
+                                            <i class="fas fa-mail-bulk sp-e293"></i>
+                                        </div>
+                                        <div class="footer__two-widget-location-item-info sp-e294">
+                                            <a class="sp-e295">info@hkmguwahati.org</a>
+                                        </div>
+                                    </div>
+                                                                                    </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-6 sp-e266">
+                    <div class="footer__two-widget footer-border sp-e296">
+                        <h4 class="sp-e280">Recent Donors</h4>
+                                                    <style>#webxdp_OaTina {
+            --webxdp-main: #f9b201;
+            --webxdp-main-2: #f9b201;
+            --webxdp-columns: 3;
+            --webxdp-marquee-speed: 20s;
+        }
+        #webxdp_OaTina .webxdp-leaderboard-hidden { display: none; }
+        </style><ul class="webxdp-leaderboard-s1 webxdp-leaderboard sp-e297" id="webxdp_OaTina"><li class="webxdp-leaderboard-li sp-e298"><div class="sp-e299"><span class="webxdp-leaderboard-title sp-e300"><span class="webxdp-leaderboard-firstname sp-e300">Abinash</span> <span class="webxdp-leaderboard-lastname sp-e300">Saha</span> donated <span class="webxdp-leaderboard-amount sp-e300"><span class="woocommerce-Price-amount amount sp-e301"><bdi class="sp-e301"><span class="woocommerce-Price-currencySymbol sp-e301" translate="no" dir="auto">₹</span>510.00</bdi></span></span></span><br class="sp-e302"><span class="webxdp-leaderboard-subtitle sp-e303"><span class="webxdp-leaderboard-timediff sp-e303"><span class="webxdp-emphasized sp-e303">23 hours</span> ago</span></span></div></li><li class="webxdp-leaderboard-li sp-e304"><div class="sp-e305"><span class="webxdp-leaderboard-title sp-e300"><span class="webxdp-leaderboard-firstname sp-e300">Manjita</span> <span class="webxdp-leaderboard-lastname sp-e300">Daimary Rabha</span> donated <span class="webxdp-leaderboard-amount sp-e300"><span class="woocommerce-Price-amount amount sp-e301"><bdi class="sp-e301"><span class="woocommerce-Price-currencySymbol sp-e301" translate="no" dir="auto">₹</span>1,100.00</bdi></span></span></span><br class="sp-e302"><span class="webxdp-leaderboard-subtitle sp-e303"><span class="webxdp-leaderboard-timediff sp-e303"><span class="webxdp-emphasized sp-e303">4 days</span> ago</span></span></div></li><li class="webxdp-leaderboard-li sp-e298"><div class="sp-e299"><span class="webxdp-leaderboard-title sp-e300"><span class="webxdp-leaderboard-firstname sp-e300">PUJA</span> <span class="webxdp-leaderboard-lastname sp-e300">BANGJANG</span> donated <span class="webxdp-leaderboard-amount sp-e300"><span class="woocommerce-Price-amount amount sp-e301"><bdi class="sp-e301"><span class="woocommerce-Price-currencySymbol sp-e301" translate="no" dir="auto">₹</span>510.00</bdi></span></span></span><br class="sp-e302"><span class="webxdp-leaderboard-subtitle sp-e303"><span class="webxdp-leaderboard-timediff sp-e303"><span class="webxdp-emphasized sp-e303">4 days</span> ago</span></span></div></li></ul>                                            </div>
+                </div>
+            </div>
+        </div>
+
+
+</div>		<div class="copyright__two sp-e306">
+		<div class="container sp-e307">
+			<div class="row sp-e308">
+				<div class="col-xl-12 sp-e309">
+					<span class="sp-e310"><strong class="sp-e311"><span class="sp-e311">Copyright 2024 - All Rights Reserved. |</span></strong></span><strong class="sp-e311"><a href="https://hkmguwahati.org/privacy-policy/" class="sp-e312"> Privacy Policy</a></strong> <span class="sp-e310"><strong class="sp-e311"><span class="sp-e311">|&nbsp; <a href="https://hkmguwahati.org/terms-and-use/" class="sp-e312">Terms &amp; Conditions</a> |&nbsp;<a href="https://hkmguwahati.org/refund_returns-2/" class="sp-e312">Refund Policy</a> | <a href="https://hkmguwahati.org/faqs" class="sp-e312">FAQs&nbsp;</a></span></strong></span>				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+
+<div class="scroll-up d-black sp-e313">
+	<svg class="scroll-circle svg-content sp-e314" width="100%" height="100%" viewBox="-1 -1 102 102">
+		<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;" class="sp-e315"></path>
+	</svg>
+</div>
+
+</div>
+
+
+    
+        
+    
+<div class="joinchat joinchat--left joinchat--show joinchat--tooltip sp-e316" aria-hidden="false">
+	<div class="joinchat__button sp-e317" role="button" tabindex="0" aria-label="Hare Krishna! Open Chat">
+									<div class="joinchat__tooltip sp-e318" aria-hidden="true"><div class="sp-e319">Hare Krishna!</div></div>
+			</div>
+			<div class="joinchat__badge joinchat__badge--in sp-e320">1</div>
+					<div class="joinchat__chatbox sp-e321" role="dialog" aria-labelledby="joinchat__label" aria-modal="true">
+			<div class="joinchat__header sp-e322">
+				<div id="joinchat__label" class="sp-e323">
+											<svg class="joinchat__wa sp-e324" width="120" height="28" viewBox="0 0 120 28"><title class="sp-e325">WhatsApp</title><path d="M117.2 17c0 .4-.2.7-.4 1-.1.3-.4.5-.7.7l-1 .2c-.5 0-.9 0-1.2-.2l-.7-.7a3 3 0 0 1-.4-1 5.4 5.4 0 0 1 0-2.3c0-.4.2-.7.4-1l.7-.7a2 2 0 0 1 1.1-.3 2 2 0 0 1 1.8 1l.4 1a5.3 5.3 0 0 1 0 2.3m2.5-3c-.1-.7-.4-1.3-.8-1.7a4 4 0 0 0-1.3-1.2c-.6-.3-1.3-.4-2-.4-.6 0-1.2.1-1.7.4a3 3 0 0 0-1.2 1.1V11H110v13h2.7v-4.5c.4.4.8.8 1.3 1 .5.3 1 .4 1.6.4a4 4 0 0 0 3.2-1.5c.4-.5.7-1 .8-1.6.2-.6.3-1.2.3-1.9s0-1.3-.3-2zm-13.1 3c0 .4-.2.7-.4 1l-.7.7-1.1.2c-.4 0-.8 0-1-.2-.4-.2-.6-.4-.8-.7a3 3 0 0 1-.4-1 5.4 5.4 0 0 1 0-2.3c0-.4.2-.7.4-1 .1-.3.4-.5.7-.7a2 2 0 0 1 1-.3 2 2 0 0 1 1.9 1l.4 1a5.4 5.4 0 0 1 0 2.3m1.7-4.7a4 4 0 0 0-3.3-1.6c-.6 0-1.2.1-1.7.4a3 3 0 0 0-1.2 1.1V11h-2.6v13h2.7v-4.5c.3.4.7.8 1.2 1 .6.3 1.1.4 1.7.4a4 4 0 0 0 3.2-1.5c.4-.5.6-1 .8-1.6s.3-1.2.3-1.9-.1-1.3-.3-2c-.2-.6-.4-1.2-.8-1.6m-17.5 3.2 1.7-5 1.7 5zm.2-8.2-5 13.4h3l1-3h5l1 3h3L94 7.3zm-5.3 9.1-.6-.8-1-.5a11.6 11.6 0 0 0-2.3-.5l-1-.3a2 2 0 0 1-.6-.3.7.7 0 0 1-.3-.6c0-.2 0-.4.2-.5l.3-.3h.5l.5-.1c.5 0 .9 0 1.2.3.4.1.6.5.6 1h2.5c0-.6-.2-1.1-.4-1.5a3 3 0 0 0-1-1 4 4 0 0 0-1.3-.5 7.7 7.7 0 0 0-3 0c-.6.1-1 .3-1.4.5l-1 1a3 3 0 0 0-.4 1.5 2 2 0 0 0 1 1.8l1 .5 1.1.3 2.2.6c.6.2.8.5.8 1l-.1.5-.4.4a2 2 0 0 1-.6.2 2.8 2.8 0 0 1-1.4 0 2 2 0 0 1-.6-.3l-.5-.5-.2-.8H77c0 .7.2 1.2.5 1.6.2.5.6.8 1 1 .4.3.9.5 1.4.6a8 8 0 0 0 3.3 0c.5 0 1-.2 1.4-.5a3 3 0 0 0 1-1c.3-.5.4-1 .4-1.6 0-.5 0-.9-.3-1.2M74.7 8h-2.6v3h-1.7v1.7h1.7v5.8c0 .5 0 .9.2 1.2l.7.7 1 .3a7.8 7.8 0 0 0 2 0h.7v-2.1a3.4 3.4 0 0 1-.8 0l-1-.1-.2-1v-4.8h2V11h-2zm-7.6 9v.5l-.3.8-.7.6c-.2.2-.7.2-1.2.2h-.6l-.5-.2a1 1 0 0 1-.4-.4l-.1-.6.1-.6.4-.4.5-.3a4.8 4.8 0 0 1 1.2-.2 8 8 0 0 0 1.2-.2l.4-.3v1zm2.6 1.5v-5c0-.6 0-1.1-.3-1.5l-1-.8-1.4-.4a10.9 10.9 0 0 0-3.1 0l-1.5.6c-.4.2-.7.6-1 1a3 3 0 0 0-.5 1.5h2.7c0-.5.2-.9.5-1a2 2 0 0 1 1.3-.4h.6l.6.2.3.4.2.7c0 .3 0 .5-.3.6-.1.2-.4.3-.7.4l-1 .1a22 22 0 0 0-2.4.4l-1 .5c-.3.2-.6.5-.8.9-.2.3-.3.8-.3 1.3s.1 1 .3 1.3c.1.4.4.7.7 1l1 .4c.4.2.9.2 1.3.2a6 6 0 0 0 1.8-.2c.6-.2 1-.5 1.5-1a4 4 0 0 0 .2 1H70l-.3-1zm-11-6.7c-.2-.4-.6-.6-1-.8-.5-.2-1-.3-1.8-.3-.5 0-1 .1-1.5.4a3 3 0 0 0-1.3 1.2v-5h-2.7v13.4H53v-5.1c0-1 .2-1.7.5-2.2.3-.4.9-.6 1.6-.6.6 0 1 .2 1.3.6s.4 1 .4 1.8v5.5h2.7v-6c0-.6 0-1.2-.2-1.6 0-.5-.3-1-.5-1.3zm-14 4.7-2.3-9.2h-2.8l-2.3 9-2.2-9h-3l3.6 13.4h3l2.2-9.2 2.3 9.2h3l3.6-13.4h-3zm-24.5.2L18 15.6c-.3-.1-.6-.2-.8.2A20 20 0 0 1 16 17c-.2.2-.4.3-.7.1-.4-.2-1.5-.5-2.8-1.7-1-1-1.7-2-2-2.4-.1-.4 0-.5.2-.7l.5-.6.4-.6v-.6L10.4 8c-.3-.6-.6-.5-.8-.6H9c-.2 0-.6.1-.9.5C7.8 8.2 7 9 7 10.7s1.3 3.4 1.4 3.6c.2.3 2.5 3.7 6 5.2l1.9.8c.8.2 1.6.2 2.2.1s2-.8 2.3-1.6c.3-.9.3-1.5.2-1.7l-.7-.4zM14 25.3c-2 0-4-.5-5.8-1.6l-.4-.2-4.4 1.1 1.2-4.2-.3-.5A11.5 11.5 0 0 1 22.1 5.7 11.5 11.5 0 0 1 14 25.3M14 0A13.8 13.8 0 0 0 2 20.7L0 28l7.3-2A13.8 13.8 0 1 0 14 0" class="sp-e325"></path></svg>
+									</div>
+				<div class="joinchat__close sp-e326" role="button" tabindex="0" aria-label="Close"></div>
+			</div>
+			<div class="joinchat__scroll sp-e327">
+				<div class="joinchat__content sp-e328">
+					<div class="joinchat__chat sp-e329"><div class="joinchat__bubble sp-e330">Hare Krishna!<br class="sp-e331">How Can We Help You</div></div>
+					<div class="joinchat__open sp-e332" role="button" tabindex="0">
+													<div class="joinchat__open__text sp-e333">Chat With Us</div>
+												<svg class="joinchat__open__icon sp-e334" width="60" height="60" viewBox="0 0 400 400">
+							<path class="joinchat__pa sp-e335" d="M168.83 200.504H79.218L33.04 44.284a1 1 0 0 1 1.386-1.188L365.083 199.04a1 1 0 0 1 .003 1.808L34.432 357.903a1 1 0 0 1-1.388-1.187l29.42-99.427"></path>
+							<path class="joinchat__pb sp-e336" d="M318.087 318.087c-52.982 52.982-132.708 62.922-195.725 29.82l-80.449 10.18 10.358-80.112C18.956 214.905 28.836 134.99 81.913 81.913c65.218-65.217 170.956-65.217 236.174 0 42.661 42.661 57.416 102.661 44.265 157.316"></path>
+						</svg>
+					</div>
+				</div>
+			</div>
+		</div>
+			</div>
+<div class="wpc-filters-overlay sp-e261"></div>
+			
+			
+
+<div id="photoswipe-fullscreen-dialog" class="pswp sp-e337" tabindex="-1" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Full screen image">
+	<div class="pswp__bg sp-e338"></div>
+	<div class="pswp__scroll-wrap sp-e339">
+		<div class="pswp__container sp-e340">
+			<div class="pswp__item sp-e339"></div>
+			<div class="pswp__item sp-e339"></div>
+			<div class="pswp__item sp-e339"></div>
+		</div>
+		<div class="pswp__ui pswp__ui--hidden sp-e341">
+			<div class="pswp__top-bar sp-e342">
+				<div class="pswp__counter sp-e343"></div>
+				<button class="pswp__button pswp__button--zoom sp-e344" aria-label="Zoom in/out"></button>
+				<button class="pswp__button pswp__button--fs sp-e345" aria-label="Toggle fullscreen"></button>
+				<button class="pswp__button pswp__button--share sp-e346" aria-label="Share"></button>
+				<button class="pswp__button pswp__button--close sp-e347" aria-label="Close (Esc)"></button>
+				<div class="pswp__preloader sp-e348">
+					<div class="pswp__preloader__icn sp-e349">
+						<div class="pswp__preloader__cut sp-e350">
+							<div class="pswp__preloader__donut sp-e350"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap sp-e351">
+				<div class="pswp__share-tooltip sp-e352"></div>
+			</div>
+			<button class="pswp__button pswp__button--arrow--left sp-e353" aria-label="Previous (arrow left)"></button>
+			<button class="pswp__button pswp__button--arrow--right sp-e353" aria-label="Next (arrow right)"></button>
+			<div class="pswp__caption sp-e354">
+				<div class="pswp__caption__center sp-e355"></div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<span id="elementor-device-mode" class="elementor-screen-only sp-e356"></span>
+
+
+
+
+
+
+
+
+
+
+
+
+<svg style="display: none;" class="e-font-icon-svg-symbols sp-e357"></svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>; CSS: :where(.sp-e1) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 792.5px 2132px;
+  visibility: visible;
+  --wc-card-border-radius: 8px;
+  --ep-white: #ffffff;
+  --fa-style-family-brands: 'Font Awesome 6 Brands';
+  --bs-light: #f8f9fa;
+  --bs-gray-900: #212529;
+  --bs-gray-300: #dee2e6;
+  --wp--preset--aspect-ratio--3-4: 3/4;
+  --ep-radius: .25rem;
+  --border-white: #FFFFFF;
+  --wc-form-border-radius: 4px;
+  --color-1: #1D2122;
+  --wp--preset--color--white: #ffffff;
+  --wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+  --ep-gray-800: #1f2937;
+  --bs-body-font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+  --ep-success-light: #e6f7e6;
+  --ep-primary-hover: #005a87;
+  --wp--preset--aspect-ratio--9-16: 9/16;
+  --e-global-color-9720e58: #FFFFFF;
+  --wp--preset--color--luminous-vivid-amber: #fcb900;
+  --e-global-color-text: #7A7A7A;
+  --swiper-navigation-size: 44px;
+  --direction-multiplier: 1;
+  --e-global-color-fbf22f1: #F9B201;
+  --wp--preset--spacing--70: 3.38rem;
+  --text-heading-color: #131313;
+  --wp--preset--aspect-ratio--4-3: 4/3;
+  --color-12: #FEE3BF;
+  --bs-secondary-rgb: 108,117,125;
+  --ep-font-semibold: 600;
+  --fluentform-primary: #1a7efb;
+  --bs-gray-700: #495057;
+  --ep-radius-md: .375rem;
+  --bs-red: #dc3545;
+  --ep-transition-slow: .5s ease-in-out;
+  --color-10: #ECECEC;
+  --ep-text-3xl: 1.875rem;
+  --e-global-typography-primary-font-family: "Roboto";
+  --plyr-range-track-height: 3px;
+  --wp--preset--aspect-ratio--3-2: 3/2;
+  --webxdp-main-2: #30bf76;
+  --e-global-color-6ae7dcd: #696D6F;
+  --ep-text-sm: .875rem;
+  --ep-secondary: #50575e;
+  --ep-shadow-md: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);
+  --wp--preset--color--vivid-green-cyan: #00d084;
+  --e-global-typography-secondary-font-weight: 400;
+  --bg-heading-color: #131313;
+  --bs-body-color-rgb: 33,37,41;
+  --wp--preset--spacing--60: 2.25rem;
+  --webxdp-label-inactive: lightgrey;
+  --plyr-range-thumb-height: 10px;
+  --wp--preset--color--cyan-bluish-gray: #abb8c3;
+  --color-7: #FEDBD6;
+  --ep-z-modal: 1050;
+  --color-20: #808287;
+  --btn-white: #FFFFFF;
+  --heading-font: "Urbanist", sans-serif;
+  --bs-gray: #6c757d;
+  --ep-font-normal: 400;
+  --wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);
+  --color-14: #FDC67E;
+  --ep-z-modal-backdrop: 1040;
+  --border-color-3: rgba(19, 19, 19, 0.1);
+  --wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);
+  --bs-blue: #0d6efd;
+  --ep-gray-500: #6b7280;
+  --ep-primary: #007cba;
+  --bs-warning: #ffc107;
+  --wc-destructive: #cc1818;
+  --color-8: #E8E8E8;
+  --fa-font-solid: normal 900 1em/1 'Font Awesome 6 Free';
+  --bs-black-rgb: 0,0,0;
+  --ep-space-3: .75rem;
+  --wp--preset--color--black: #000000;
+  --e-global-color-secondary: #54595F;
+  --ep-text-2xl: 1.5rem;
+  --ep-transition-normal: .3s ease-in-out;
+  --wp--preset--aspect-ratio--square: 1;
+  --color-13: #CFCFCF;
+  --ep-breakpoint-lg: 1024px;
+  --wc-highligh-text: white;
+  --wp--preset--color--vivid-red: #cf2e2e;
+  --border-color-1: #E7E7E7;
+  --wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);
+  --color-21: rgba(34, 36, 41, 0.5);
+  --ep-info: #72aee6;
+  --ep-gray-200: #e5e7eb;
+  --color-4: #CCCCCC;
+  --bs-indigo: #6610f2;
+  --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+  --btn-heading-color: #131313;
+  --bs-dark-rgb: 33,37,41;
+  --wp--preset--color--pale-cyan-blue: #8ed1fc;
+  --wp--preset--spacing--50: 1.5rem;
+  --wp--preset--spacing--30: 0.67rem;
+  --fluentform-danger: #f56c6c;
+  --color-16: #E1E1E1;
+  --bs-body-bg-rgb: 255,255,255;
+  --bs-gray-600: #6c757d;
+  --webxdp-main: #30bf76;
+  --wc-primary-text: #fcfbfe;
+  --body-color: #343434;
+  --ep-z-popover: 1060;
+  --swiper-theme-color: #007aff;
+  --color-19: #3B3838;
+  --ep-space-1: .25rem;
+  --page-title-display: block;
+  --bs-gray-400: #ced4da;
+  --wp--preset--spacing--40: 1rem;
+  --ep-gray-900: #111827;
+  --fluentform-secondary: #606266;
+  --ep-radius-lg: .5rem;
+  --bs-green: #198754;
+  --ep-transition-fast: .15s ease-in-out;
+  --ep-secondary-light: #f6f7f7;
+  --ep-warning: #dba617;
+  --viewer-icons-hover-bgcolor: #e5e1e9;
+  --color-6: #F4F4F4;
+  --ep-leading-relaxed: 1.75;
+  --wc-secondary-text: #515151;
+  --bs-primary: #0d6efd;
+  --bs-body-font-weight: 400;
+  --bs-warning-rgb: 255,193,7;
+  --wc-orange: #ffba00;
+  --ep-primary-light: #e6f3ff;
+  --ep-space-2: .5rem;
+  --box-shadow-2: 0px 10px 70px rgba(0, 0, 0, 0.1);
+  --e-global-typography-75ca6f9-font-family: "Poppins";
+  --primary-color-3: #fca028;
+  --wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);
+  --wp--preset--color--vivid-purple: #9b51e0;
+  --bs-success: #198754;
+  --ep-leading-normal: 1.5;
+  --wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);
+  --ep-z-tooltip: 1070;
+  --ep-black: #000000;
+  --wc-form-border-color: rgba(32, 7, 7, 0.8);
+  --ep-error: #d63638;
+  --fa-style-family-classic: 'Font Awesome 6 Free';
+  --wc-highlight: #958e09;
+  --fluentform-border-color: #dadbdd;
+  --bs-body-color: #212529;
+  --e-global-typography-accent-font-family: "Roboto";
+  --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);
+  --e-global-color-3b15983: #000000;
+  --wp--preset--spacing--20: 0.44rem;
+  --ep-space-20: 5rem;
+  --bs-body-bg: #fff;
+  --ep-space-12: 3rem;
+  --ep-shadow: 0 1px 3px 0 rgb(0 0 0 / .1), 0 1px 2px -1px rgb(0 0 0 / .1);
+  --ep-error-light: #ffeaea;
+  --ep-z-fixed: 1030;
+  --bs-light-rgb: 248,249,250;
+  --wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);
+  --ep-radius-full: 9999px;
+  --wc-secondary: #e9e6ed;
+  --dark-two: #222429;
+  --viewer-primary-color: #f2f2f6;
+  --wc-red: #a00;
+  --wp--preset--color--light-green-cyan: #7bdcb5;
+  --ep-space-8: 2rem;
+  --e-global-color-accent: #61CE70;
+  --bs-font-sans-serif: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+  --ep-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  --ep-warning-light: #fff8e5;
+  --wc-green: #007518;
+  --ep-z-sticky: 1020;
+  --wc-blue: #2ea2cc;
+  --e-global-typography-secondary-font-family: "Roboto Slab";
+  --bs-white-rgb: 255,255,255;
+  --wp--preset--font-size--small: 13px;
+  --ep-font-light: 300;
+  --ep-space-16: 4rem;
+  --ep-space-5: 1.25rem;
+  --ep-radius-sm: .125rem;
+  --ep-radius-2xl: 1rem;
+  --e-global-typography-accent-font-weight: 500;
+  --bs-gray-dark: #343a40;
+  --text-white: #FFFFFF;
+  --wp--preset--font-size--x-large: 42px;
+  --wp--preset--aspect-ratio--2-3: 2/3;
+  --bs-secondary: #6c757d;
+  --bs-body-font-size: 1rem;
+  --wc-form-border-width: 1px;
+  --dark-one: #1C1E22;
+  --ep-font-family-mono: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+  --bs-gray-200: #e9ecef;
+  --ep-text-base: 1rem;
+  --ep-gray-50: #f9fafb;
+  --e-global-typography-75ca6f9-font-size: 18px;
+  --bs-danger-rgb: 220,53,69;
+  --e-global-color-62ff95e: #0070AC;
+  --color-15: #ACBDF8;
+  --ep-space-10: 2.5rem;
+  --ep-font-bold: 700;
+  --ep-gray-400: #9ca3af;
+  --ep-z-toast: 1080;
+  --e-global-color-primary: #6EC1E4;
+  --bs-font-monospace: SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+  --color-2: #676767;
+  --woocommerce: #720eec;
+  --fa-font-regular: normal 400 1em/1 'Font Awesome 6 Free';
+  --wp--preset--color--pale-pink: #f78da7;
+  --wp--preset--aspect-ratio--16-9: 16/9;
+  --ep-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / .1), 0 8px 10px -6px rgb(0 0 0 / .1);
+  --joinchat-font: -apple-system,blinkmacsystemfont,"Segoe UI",roboto,oxygen-sans,ubuntu,cantarell,"Helvetica Neue",sans-serif;
+  --ep-leading-tight: 1.25;
+  --ep-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / .05);
+  --bs-info: #0dcaf0;
+  --bs-yellow: #ffc107;
+  --color-18: #151718;
+  --ep-breakpoint-xl: 1280px;
+  --ep-gray-700: #374151;
+  --fluentform-border-radius: 7px;
+  --webxdp-label-active: white;
+  --bs-success-rgb: 25,135,84;
+  --wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);
+  --bg-white: #FFFFFF;
+  --e-global-typography-75ca6f9-font-weight: 400;
+  --ep-breakpoint-sm: 640px;
+  --wp--preset--font-size--medium: 20px;
+  --bs-primary-rgb: 13,110,253;
+  --e-global-typography-text-font-family: "Roboto";
+  --ep-space-6: 1.5rem;
+  --wp--preset--spacing--80: 5.06rem;
+  --color-17: #feedea;
+  --bs-gray-800: #343a40;
+  --ep-z-dropdown: 1000;
+  --ep-font-medium: 500;
+  --wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);
+  --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);
+  --bs-dark: #212529;
+  --ep-gray-300: #d1d5db;
+  --color-3: #999999;
+  --ep-space-4: 1rem;
+  --bs-teal: #20c997;
+  --joinchat-ico: none;
+  --e-global-typography-text-font-weight: 400;
+  --ep-text-xs: .75rem;
+  --black: #000000;
+  --viewer-icons-color: #343434;
+  --bs-gray-500: #adb5bd;
+  --ep-text-lg: 1.125rem;
+  --color-9: #F2F6F9;
+  --ep-text-xl: 1.25rem;
+  --wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+  --wp--preset--color--vivid-cyan-blue: #0693e3;
+  --bs-danger: #dc3545;
+  --e-global-typography-primary-font-weight: 600;
+  --wc-primary: #720eec;
+  --bs-white: #fff;
+  --primary-color-1: #fca028;
+  --ep-success: #00a32a;
+  --bs-gray-100: #f8f9fa;
+  --primary-color-2: #FCA028;
+  --bs-pink: #d63384;
+  --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);
+  --border-color-4: rgba(19, 19, 19, 0.06);
+  --wp--preset--color--luminous-vivid-orange: #ff6900;
+  --ep-gray-100: #f3f4f6;
+  --ep-breakpoint-2xl: 1536px;
+  --box-shadow-1: 0px 25px 70px rgba(0, 0, 0, 0.08);
+  --bs-info-rgb: 13,202,240;
+  --plyr-control-icon-size: 15px;
+  --fa-font-brands: normal 400 1em/1 'Font Awesome 6 Brands';
+  --wc-content-bg: #fff;
+  --ep-gray-600: #4b5563;
+  --bs-purple: #6f42c1;
+  --bs-cyan: #0dcaf0;
+  --wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+  --color-5: #F1F8FB;
+  --wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);
+  --bs-body-line-height: 1.5;
+  --color-11: #2B2B2B;
+  --wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);
+  --ep-info-light: #e5f5ff;
+  --ep-secondary-hover: #3c434a;
+  --border-color-2: #E9E9E8;
+  --ep-radius-xl: .75rem;
+  --ep-text-4xl: 2.25rem;
+  --ep-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / .1), 0 4px 6px -4px rgb(0 0 0 / .1);
+  --wc-subtext: #767676;
+  --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);
+  --body-font: "Manrope", sans-serif;
+  --wp--preset--font-size--large: 36px;
+  --bs-orange: #fd7e14;
+  --ep-breakpoint-md: 768px;
+}
+
+:where(.sp-e2) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 792.5px 2132px;
+  visibility: visible;
+}
+
+:where(.sp-e3) {
+  position: fixed;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 50% 50%;
+  z-index: 2147483647;
+  visibility: visible;
+}
+
+:where(.sp-e4) {
+  display: flex;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 50% 50%;
+  visibility: visible;
+  top: 50%;
+  left: 50%;
+}
+
+:where(.sp-e5) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(252, 160, 40);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: 15px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-radius: 50%;
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 50% 50%;
+  visibility: visible;
+}
+
+:where(.sp-e6) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(252, 160, 40);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-radius: 50%;
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 50% 50%;
+  visibility: visible;
+}
+
+:where(.sp-e7) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  color: rgb(52, 52, 52);
+  background-color: rgb(13, 128, 204);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 7px;
+  padding-right: 30px;
+  padding-bottom: 7px;
+  padding-left: 30px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform: matrix(1, 0, 0, 1, 0, 0);
+  transform-origin: 792.5px 20px;
+  z-index: 1;
+  visibility: visible;
+}
+
+:where(.sp-e8) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: 2.5px;
+  margin-left: 2.5px;
+  padding-right: 12px;
+  padding-left: 12px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  max-width: 1520px;
+  transform-origin: 760px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e9) {
+  display: flex;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: -12px;
+  margin-left: -12px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: wrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 760px 13px;
+  visibility: visible;
+  --bs-gutter-y: 0;
+  --bs-gutter-x: 1.5rem;
+}
+
+:where(.sp-e10) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-right: 12px;
+  padding-left: 12px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 0;
+  order: 0;
+  grid-auto-flow: row;
+  max-width: 100%;
+  transform-origin: 316.664px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e11) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 304.664px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e12) {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 26px;
+  text-align: start;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e13) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Free";
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 16px;
+  text-align: start;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: 10px;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 8px 8px;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\f51e";
+}
+
+:where(.sp-e13)::before {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Free";
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 16px;
+  text-align: start;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+}
+
+:where(.sp-e14) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-right: 12px;
+  padding-left: 12px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 0;
+  order: 0;
+  grid-auto-flow: row;
+  max-width: 100%;
+  transform-origin: 443.328px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e15) {
+  display: flex;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: end;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 431.328px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e16) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 26px;
+  text-align: start;
+  text-transform: lowercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 48.4453px 13px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e17) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(252, 160, 40);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Free";
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 16px;
+  text-align: start;
+  text-transform: lowercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: 10px;
+  border-top: 0px none rgb(252, 160, 40);
+  border-right: 0px none rgb(252, 160, 40);
+  border-bottom: 0px none rgb(252, 160, 40);
+  border-left: 0px none rgb(252, 160, 40);
+  border-collapse: separate;
+  outline: rgb(252, 160, 40) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 7px 8px;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\f2b9";
+}
+
+:where(.sp-e17)::before {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(252, 160, 40);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Free";
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 16px;
+  text-align: start;
+  text-transform: lowercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(252, 160, 40);
+  border-right: 0px none rgb(252, 160, 40);
+  border-bottom: 0px none rgb(252, 160, 40);
+  border-left: 0px none rgb(252, 160, 40);
+  border-collapse: separate;
+  outline: rgb(252, 160, 40) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+}
+
+:where(.sp-e18) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-left: 30px;
+  padding-left: 30px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 1px solid rgb(103, 103, 103);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 73px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e19) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 57.5px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e20) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: 15px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 5px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e21) {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e22) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 5px 8px;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\f39e";
+}
+
+:where(.sp-e22)::before {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+}
+
+:where(.sp-e23) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: 15px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 7px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e24) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 7px 8px;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\f16d";
+}
+
+:where(.sp-e24)::before {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+}
+
+:where(.sp-e25) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: 15px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 8px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e26) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 8px 8px;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\e61b";
+}
+
+:where(.sp-e26)::before {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+}
+
+:where(.sp-e27) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 9px 13px;
+  visibility: visible;
+}
+
+:where(.sp-e28) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 9px 8px;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\f167";
+}
+
+:where(.sp-e28)::before {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 16px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+}
+
+:where(.sp-e29) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-right: 30px;
+  padding-left: 30px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 792.5px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e30) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-right: 2.5px;
+  margin-left: 2.5px;
+  padding-right: 12px;
+  padding-left: 12px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  max-width: 1520px;
+  transform-origin: 760px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e31) {
+  display: flex;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 748px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e32) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 82.5px 44.5469px;
+  visibility: visible;
+}
+
+:where(.sp-e33) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 82.5px 44.5469px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e34) {
+  display: inline;
+  position: relative;
+  box-sizing: border-box;
+  overflow: clip;
+  overflow-x: clip;
+  overflow-y: clip;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: middle;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  max-width: 165px;
+  transform-origin: 82.4922px 44.5469px;
+  z-index: 9999;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e35) {
+  position: relative;
+  box-sizing: border-box;
+  overflow: clip;
+  overflow-x: clip;
+  overflow-y: clip;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: middle;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  max-width: 165px;
+  transform-origin: 50% 50%;
+  z-index: 9999;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e36) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 334.25px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e37) {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 56.9922px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e38) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 24px;
+  text-align: start;
+  text-transform: uppercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 43px;
+  padding-right: 32px;
+  padding-bottom: 43px;
+  padding-left: 32px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 56.9922px 55px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e39) {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 61.5859px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e40) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 24px;
+  text-align: start;
+  text-transform: uppercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 43px;
+  padding-right: 32px;
+  padding-bottom: 43px;
+  padding-left: 32px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 61.5859px 55px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e41) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 0;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 25px 70px 0px;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: circle;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  min-width: 240px;
+  transform: matrix(1, 0, 0, 0, 0, 0);
+  transform-origin: 0px 0px;
+  z-index: 99;
+  visibility: hidden;
+  top: 110px;
+  right: -116.828px;
+  bottom: -170px;
+}
+
+:where(.sp-e42) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 1px solid rgb(233, 233, 232);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 24.5px;
+  visibility: hidden;
+}
+
+:where(.sp-e43) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 24px;
+  cursor: pointer;
+  visibility: hidden;
+}
+
+:where(.sp-e44) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 1px solid rgb(233, 233, 232);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 36.5px;
+  visibility: hidden;
+}
+
+:where(.sp-e45) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 36px;
+  cursor: pointer;
+  visibility: hidden;
+}
+
+:where(.sp-e46) {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: hidden;
+}
+
+:where(.sp-e47) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 24px;
+  visibility: hidden;
+}
+
+:where(.sp-e48) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 24px;
+  cursor: pointer;
+  visibility: hidden;
+}
+
+:where(.sp-e49) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 0;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 25px 70px 0px;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: square;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  min-width: 240px;
+  transform: matrix(1, 0, 0, 0, 0, 0);
+  transform-origin: 0px 0px;
+  z-index: 99;
+  visibility: hidden;
+  top: -2px;
+  right: -240px;
+  bottom: -242px;
+  left: 240px;
+}
+
+:where(.sp-e50) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 36px;
+  visibility: hidden;
+}
+
+:where(.sp-e51) {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 70.8516px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e52) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 24px;
+  text-align: start;
+  text-transform: uppercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 43px;
+  padding-right: 32px;
+  padding-bottom: 43px;
+  padding-left: 32px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 70.8516px 55px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e53) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 0;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 25px 70px 0px;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: circle;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  min-width: 240px;
+  transform: matrix(1, 0, 0, 0, 0, 0);
+  transform-origin: 0px 0px;
+  z-index: 99;
+  visibility: hidden;
+  top: 110px;
+  right: -98.2969px;
+  bottom: -195px;
+}
+
+:where(.sp-e54) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 0;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 25px 70px 0px;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: square;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  min-width: 240px;
+  transform: matrix(1, 0, 0, 0, 0, 0);
+  transform-origin: 0px 0px;
+  z-index: 99;
+  visibility: hidden;
+  top: -2px;
+  right: -240px;
+  bottom: -460px;
+  left: 240px;
+}
+
+:where(.sp-e55) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 1px solid rgb(233, 233, 232);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 48.5px;
+  visibility: hidden;
+}
+
+:where(.sp-e56) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 48px;
+  cursor: pointer;
+  visibility: hidden;
+}
+
+:where(.sp-e57) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 60px;
+  visibility: hidden;
+}
+
+:where(.sp-e58) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 12px;
+  padding-right: 20px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 120px 60px;
+  cursor: pointer;
+  visibility: hidden;
+}
+
+:where(.sp-e59) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 0;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 25px 70px 0px;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: square;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  min-width: 240px;
+  transform: matrix(1, 0, 0, 0, 0, 0);
+  transform-origin: 0px 0px;
+  z-index: 99;
+  visibility: hidden;
+  top: -2px;
+  right: -240px;
+  bottom: -535px;
+  left: 240px;
+}
+
+:where(.sp-e60) {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 77.3281px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e61) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 24px;
+  text-align: start;
+  text-transform: uppercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 43px;
+  padding-right: 32px;
+  padding-bottom: 43px;
+  padding-left: 32px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 77.3281px 55px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e62) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 0;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 25px 70px 0px;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: circle;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  min-width: 240px;
+  transform: matrix(1, 0, 0, 0, 0, 0);
+  transform-origin: 0px 0px;
+  z-index: 99;
+  visibility: hidden;
+  top: 110px;
+  right: -85.3438px;
+  bottom: -293px;
+}
+
+:where(.sp-e63) {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 59.4922px 55px;
+  visibility: visible;
+}
+
+:where(.sp-e64) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 24px;
+  text-align: start;
+  text-transform: uppercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 43px;
+  padding-right: 32px;
+  padding-bottom: 43px;
+  padding-left: 32px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 59.4922px 55px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e65) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 0;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 25px 70px 0px;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: circle;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  min-width: 240px;
+  transform: matrix(1, 0, 0, 0, 0, 0);
+  transform-origin: 0px 0px;
+  z-index: 99;
+  visibility: hidden;
+  top: 110px;
+  right: -121.016px;
+  bottom: -391px;
+}
+
+:where(.sp-e66) {
+  display: flex;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 257.5px 44.5px;
+  visibility: visible;
+}
+
+:where(.sp-e67) {
+  display: flex;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 257.5px 44.5px;
+  visibility: visible;
+}
+
+:where(.sp-e68) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 7.5px 10px;
+  visibility: visible;
+}
+
+:where(.sp-e69) {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  visibility: visible;
+}
+
+:where(.sp-e70) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Pro";
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 7.5px 10px;
+  z-index: 9;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\f002";
+}
+
+:where(.sp-e70)::before {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(19, 19, 19);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Pro";
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+}
+
+:where(.sp-e71) {
+  display: block;
+  position: fixed;
+  box-sizing: border-box;
+  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  color: rgb(52, 52, 52);
+  background-color: rgb(19, 19, 19);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 792.5px 0px;
+  z-index: 9999;
+  visibility: visible;
+  top: 773px;
+}
+
+:where(.sp-e72) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform: matrix(0, 0, 0, 0, -435.875, -30);
+  transform-origin: 435.875px 30px;
+  visibility: visible;
+  right: -79.25px;
+  bottom: -60px;
+  left: 792.5px;
+}
+
+:where(.sp-e73) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: clip;
+  overflow-x: clip;
+  overflow-y: clip;
+  color: rgb(19, 19, 19);
+  background-color: rgb(255, 255, 255);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-right: 15px;
+  padding-left: 15px;
+  border-top: 0px none rgb(19, 19, 19);
+  border-right: 0px none rgb(19, 19, 19);
+  border-bottom: 0px none rgb(19, 19, 19);
+  border-left: 0px none rgb(19, 19, 19);
+  border-radius: 6px;
+  border-collapse: separate;
+  outline: rgb(19, 19, 19) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 435.875px 30px;
+  cursor: text;
+  visibility: visible;
+}
+
+:where(.sp-e74) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(252, 160, 40);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 60px;
+  text-align: center;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(252, 160, 40);
+  border-right: 0px none rgb(252, 160, 40);
+  border-bottom: 0px none rgb(252, 160, 40);
+  border-left: 0px none rgb(252, 160, 40);
+  border-radius: 6px;
+  border-collapse: separate;
+  outline: rgb(252, 160, 40) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 30px 30px;
+  cursor: pointer;
+  visibility: visible;
+  left: 811.75px;
+}
+
+:where(.sp-e75) {
+  display: inline-block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(252, 160, 40);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Pro";
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 22px;
+  text-align: center;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(252, 160, 40);
+  border-right: 0px none rgb(252, 160, 40);
+  border-bottom: 0px none rgb(252, 160, 40);
+  border-left: 0px none rgb(252, 160, 40);
+  border-collapse: separate;
+  outline: rgb(252, 160, 40) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 11px 11px;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\f002";
+}
+
+:where(.sp-e75)::before {
+  display: inline;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(252, 160, 40);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Pro";
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 22px;
+  text-align: center;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(252, 160, 40);
+  border-right: 0px none rgb(252, 160, 40);
+  border-bottom: 0px none rgb(252, 160, 40);
+  border-left: 0px none rgb(252, 160, 40);
+  border-collapse: separate;
+  outline: rgb(252, 160, 40) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 0px 0px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+}
+
+:where(.sp-e76) {
+  display: block;
+  position: absolute;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform: matrix(1, 0, 0, 1, 0, 0);
+  transform-origin: 6.875px 13px;
+  cursor: pointer;
+  visibility: visible;
+  top: 50px;
+  right: 50px;
+  bottom: -76px;
+  left: 1521.25px;
+}
+
+:where(.sp-e77) {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Pro";
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 22px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 6.875px 11px;
+  z-index: 9;
+  cursor: pointer;
+  visibility: visible;
+  --fa: "\f00d";
+}
+
+:where(.sp-e77)::before {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Pro";
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 22px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 6.875px 11px;
+  cursor: pointer;
+  visibility: visible;
+  content: "";
+  width: 13.75px;
+  height: 22px;
+}
+
+:where(.sp-e78) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 127.5px 44.5px;
+  visibility: visible;
+}
+
+:where(.sp-e79) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-left: 45px;
+  padding-left: 45px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 105px 44.5px;
+  visibility: visible;
+}
+
+:where(.sp-e80) {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: clip;
+  overflow-x: clip;
+  overflow-y: clip;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: middle;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  max-width: 165px;
+  transform: matrix(1, 0, 0, 1, 296, -11);
+  transform-origin: 82.5px 44.5px;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e81) {
+  display: block;
+  position: static;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(52, 52, 52);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Urbanist;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: start;
+  text-transform: capitalize;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-left: 45px;
+  border-top: 0px none rgb(52, 52, 52);
+  border-right: 0px none rgb(52, 52, 52);
+  border-bottom: 0px none rgb(52, 52, 52);
+  border-left: 0px none rgb(52, 52, 52);
+  border-collapse: separate;
+  outline: rgb(52, 52, 52) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 100px 36px;
+  visibility: visible;
+}
+
+:where(.sp-e82) {
+  display: inline-flex;
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  color: rgb(255, 255, 255);
+  background-color: rgb(252, 160, 40);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: Poppins, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 26px;
+  text-align: center;
+  text-transform: uppercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  padding-top: 10px;
+  padding-right: 15px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  border-top: 0px none rgb(255, 255, 255);
+  border-right: 0px none rgb(255, 255, 255);
+  border-bottom: 0px none rgb(255, 255, 255);
+  border-left: 0px none rgb(255, 255, 255);
+  border-radius: 6px;
+  border-collapse: separate;
+  outline: rgb(255, 255, 255) none 3px;
+  list-style-type: disc;
+  list-style-position: outside;
+  object-fit: fill;
+  object-position: 50% 50%;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  flex-grow: 0;
+  flex-shrink: 1;
+  order: 0;
+  grid-auto-flow: row;
+  transform-origin: 100px 36px;
+  z-index: 3;
+  cursor: pointer;
+  visibility: visible;
+}
+
+:where(.sp-e83) {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  color: rgb(255, 255, 255);
+  background-color: rgba(0, 0, 0, 0);
+  background-position: 0% 0%;
+  background-repeat: repeat;
+  background-clip: border-box;
+  opacity: 1;
+  font-family: "Font Awesome 5 Pro";
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 13px;
+  text-align: center;
+  text-transform: uppercase;
+  word-break: break-word;
+  vertical-align: baseline;
+  margin-left: 15px;
+  border-top: 0px none rgb(255, 255,
+<truncated 999073 bytes>
+
+NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need.

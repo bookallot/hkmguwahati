@@ -1,0 +1,872 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Brick Seva - HARE KRISHNA MANDIR GUWAHATI</title>
+  <meta name="description" content="Brick Seva - Hare Krishna Mandir Guwahati North-East India.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Urbanist:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Core Theme Stylesheets -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.css">
+  <link rel="stylesheet" href="css/animate.css">
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/conbix-style.css">
+  <link rel="stylesheet" href="css/fluent-forms-public.css">
+  <link rel="stylesheet" href="css/webxdp-leaderboard.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Elementor Extracted Stylesheets -->
+  <link rel="stylesheet" href="elementor/css/custom-frontend.min.css">
+  <link rel="stylesheet" href="elementor/css/post-8.css">
+  <link rel="stylesheet" href="elementor/css/post-6527.css">
+  <link rel="stylesheet" href="elementor/css/custom-widget-image-gallery.min.css">
+  <link rel="stylesheet" href="elementor/css/custom-widget-icon-box.min.css">
+  <link rel="stylesheet" href="elementor/css/custom-widget-image-box.min.css">
+
+  <style>
+    /* Breadcrumb Banner Styling matching Site Standard */
+    .page-breadcrumb-banner {
+      background: #fdfaf6;
+      border-bottom: 1px solid #f0e6d6;
+      padding: 16px 0;
+      margin-bottom: 25px;
+    }
+    .page-breadcrumb-banner a {
+      color: #777777;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition: color 0.2s ease;
+    }
+    .page-breadcrumb-banner a:hover {
+      color: #fca028;
+    }
+    .page-breadcrumb-banner span {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* Subtitle with Two Orange Bars matching Index Page */
+    .subtitle-two {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #fca028;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 10px;
+    }
+    .subtitle-two::before,
+    .subtitle-two::after {
+      content: "";
+      display: inline-block;
+      width: 28px;
+      height: 2px;
+      background: #fca028;
+    }
+
+    /* Section Main Title matching Index Page */
+    .section-title {
+      font-family: 'Urbanist', sans-serif;
+      font-size: 2.35rem;
+      font-weight: 800;
+      color: #1e73be;
+      line-height: 1.3;
+      margin-bottom: 25px;
+    }
+
+    /* Elementor Section Harmonization */
+    .elementor {
+      font-family: 'Urbanist', 'Manrope', sans-serif;
+      color: #333;
+    }
+    .elementor h1, .elementor h2, .elementor h3, .elementor h4 {
+      font-family: 'Urbanist', sans-serif;
+      color: #1e73be;
+      font-weight: 700;
+    }
+    .elementor p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #4a4a4a;
+    }
+
+    /* Beautiful Responsive Grid for Unite Galleries / Tiles / Compact Themes */
+    [id*="uc_compact_image_theme"],
+    [id*="uc_tiles_grid_image"],
+    .uc_compact_image_theme,
+    .uc_tiles_grid_image {
+      display: grid !important;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)) !important;
+      gap: 20px !important;
+      margin: 25px 0 40px !important;
+      padding: 0 !important;
+      visibility: visible !important;
+      opacity: 1 !important;
+    }
+    [id*="uc_compact_image_theme"] img,
+    [id*="uc_tiles_grid_image"] img,
+    .uc_compact_image_theme img,
+    .uc_tiles_grid_image img,
+    .elementor-image-gallery img,
+    .gallery-item img {
+      display: block !important;
+      width: 100% !important;
+      height: 240px !important;
+      object-fit: cover !important;
+      border-radius: 10px !important;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08) !important;
+      cursor: zoom-in !important;
+      transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+      margin: 0 !important;
+    }
+    [id*="uc_compact_image_theme"] img:hover,
+    [id*="uc_tiles_grid_image"] img:hover,
+    .uc_compact_image_theme img:hover,
+    .uc_tiles_grid_image img:hover,
+    .elementor-image-gallery img:hover,
+    .gallery-item img:hover {
+      transform: translateY(-4px) scale(1.02) !important;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.18) !important;
+    }
+
+    /* Initiatives Grid in Footer */
+    .hk-initiative-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    @media (max-width: 991px) {
+      .hk-initiative-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 575px) {
+      .hk-initiative-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .hk-init-card {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .hk-init-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(252, 160, 40, 0.15);
+    }
+    .hk-init-card-img {
+      position: relative;
+      height: 200px;
+      overflow: hidden;
+    }
+    .hk-init-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .hk-init-card:hover .hk-init-card-img img {
+      transform: scale(1.06);
+    }
+    .hk-init-tag {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background: #fca028;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .hk-init-card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .hk-init-card-body h4 {
+      font-family: 'Urbanist', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1e73be;
+      margin-bottom: 12px;
+    }
+    .hk-init-card-body p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #666;
+      flex-grow: 1;
+      margin-bottom: 20px;
+    }
+    .hk-init-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #fca028;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      transition: gap 0.2s ease, color 0.2s ease;
+    }
+    .hk-init-btn:hover {
+      color: #e08b1a;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body class="wp-singular page-template-default">
+
+  
+  <!-- Top Bar (Exact Reference 2 Design from hkmguwahati.org) -->
+  <div class="top__bar">
+    <div class="container custom__container">
+      <div class="row align-items-center">
+        <!-- Left Orange Section: Donate Online -->
+        <div class="col-xl-5 col-md-6 col-sm-6 col-12">
+          <div class="top__bar-left">
+            <a href="donate.html">
+              <i class="fas fa-coins me-2"></i>Donate Online
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Blue Section: Contact Us + Social Media Channels -->
+        <div class="col-xl-7 col-md-6 col-sm-6 col-12">
+          <div class="top__bar-right">
+            <a href="contact-us.html">
+              <i class="fas fa-address-book me-2"></i>contact us
+            </a>
+            <div class="top__bar-right-social">
+              <ul>
+                <li><a href="https://www.facebook.com/HarekrishnamandirGuwahati" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="https://www.instagram.com/hkm_guwahati/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="https://x.com/HKM_Guwahati" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a></li>
+                <li><a href="https://www.youtube.com/@HKMGuwahati" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Area with Authentic Layout & Functional Dropdowns -->
+  <header class="hkm-main-header">
+    <div class="hkm-header-wrap">
+      <!-- Left: Logo -->
+      <div class="hkm-header-left">
+        <a href="index.html" class="hkm-logo-link">
+          <img src="images/colored_logo_guw-1.jpg" alt="HARE KRISHNA MANDIR GUWAHATI" class="hkm-logo-img">
+        </a>
+      </div>
+
+      <!-- Center: Clean Aligned Navigation Menu (Hover & Click Enabled) -->
+      <nav class="hkm-header-nav">
+        <div class="menu-responsive">
+          <ul class="hkm-nav-menu">
+            <li><a href="index.html">HOME</a></li>
+
+            <!-- ABOUT DROPDOWN -->
+            <li class="dropdown">
+              <a href="about-us.html" class="dropdown-toggle" id="aboutDrop">ABOUT +</a>
+              <ul class="dropdown-menu" aria-labelledby="aboutDrop">
+                <li><a class="dropdown-item" href="about-us.html">HKM GUWAHATI</a></li>
+                <li><a class="dropdown-item" href="srila-prabhupada.html">OUR ACHARYA – SRILA PRABHUPADA</a></li>
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center fw-bold text-primary" href="krishna.html">
+                    <span>PHILOSOPHY</span>
+                    <span class="dropdown-plus">»</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="krishna.html">KRISHNA</a></li>
+                    <li><a class="dropdown-item" href="yugadharma.html">YUGADHARMA</a></li>
+                    <li><a class="dropdown-item" href="bhagavad-gita.html">BHAGAVAD GITA</a></li>
+                    <li><a class="dropdown-item" href="chaitanya-mahaprabhu.html">CHAITANYA MAHAPRABHU</a></li>
+                    <li><a class="dropdown-item" href="krishna-consciousness.html">KRISHNA CONSCIOUSNESS</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <!-- GALLERY DROPDOWN (Exactly 4 Items - Distributed as per References) -->
+            <li class="dropdown">
+              <a href="culture-camp-2026.html" class="dropdown-toggle" id="galleryDrop">GALLERY +</a>
+              <ul class="dropdown-menu" aria-labelledby="galleryDrop">
+                <!-- 1. EVENT GALLERY (Opens 7 items flyout) -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center" href="culture-camp-2026.html">
+                    <span>EVENT GALLERY</span>
+                    <span class="dropdown-plus">+</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="culture-camp-2026.html">CULTURE CAMP 2026</a></li>
+                    <li><a class="dropdown-item" href="pfc-kiosk-inauguration.html">PFC KIOSK INAUGURATION AT BBCI</a></li>
+                    <li><a class="dropdown-item" href="new-classroom-block-inauguration-at-great-india-talent-school.html">New Classroom Block Inauguration At Great India Talent School</a></li>
+                    <li><a class="dropdown-item" href="varshikotsav-2026.html">VARSHIKOTSAV 2026</a></li>
+                    <li><a class="dropdown-item" href="spiritual-retreat.html">SPIRITUAL RETREAT</a></li>
+                    <li><a class="dropdown-item" href="sbi-guwahati-donates-school-bus.html">SBI GUWAHATI DONATES SCHOOL BUS</a></li>
+                    <li><a class="dropdown-item" href="inauguration-of-of-satvik-food-distribution-kiosk-at-aiims.html">INAUGURATION OF SATVIK FOOD DISTRIBUTION KIOSK AT AIIMS</a></li>
+                  </ul>
+                </li>
+
+                <!-- 2. FESTIVALS GALLERY (Opens 10 items flyout) -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center" href="govardhana-puja-2026.html">
+                    <span>FESTIVALS GALLERY</span>
+                    <span class="dropdown-plus">+</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="govardhana-puja-2026.html">Govardhana Puja 2026</a></li>
+                    <li><a class="dropdown-item" href="vijaya-dashami-2026.html">Vijaya Dashami 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-radhashtami-2026.html">Sri Radhashtami 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-krishna-janmashtami-2026.html">Sri Krishna Janmashtami 2026</a></li>
+                    <li><a class="dropdown-item" href="srila-prabhupada-appearance-day-2026.html">Srila Prabhupada Appearance Day 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-balram-purnima-2026.html">SRI Balram Purnima 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-jagannath-rath-yatra-2026.html">SRI JAGANNATH RATH YATRA 2026</a></li>
+                    <li><a class="dropdown-item" href="narasimha-chaturdashi-2026.html">NARASIMHA CHATURDASHI 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-ram-navami-2026.html">SRI RAM NAVAMI 2026</a></li>
+                    <li><a class="dropdown-item" href="gaura-purnima-2026.html">GAURA PURNIMA 2026</a></li>
+                  </ul>
+                </li>
+
+                <!-- 3. DIGNITARIES VISIT -->
+                <li><a class="dropdown-item" href="dignitaries-visit.html">DIGNITARIES VISIT</a></li>
+
+                <!-- 4. VIDEO GALLERY -->
+                <li><a class="dropdown-item" href="video.html">VIDEO GALLERY</a></li>
+              </ul>
+            </li>
+
+            <!-- INITIATIVE DROPDOWN -->
+            <li class="dropdown">
+              <a href="pure-for-cure.html" class="dropdown-toggle" id="initDrop">INITIATIVE +</a>
+              <ul class="dropdown-menu" aria-labelledby="initDrop">
+                <li><a class="dropdown-item" href="icvk.html">ICVK (Indian Culture & Values for Kids)</a></li>
+                <li><a class="dropdown-item" href="pure-for-cure.html">Pure for Cure (Hospital Feeding)</a></li>
+                <li><a class="dropdown-item" href="spiritual-tours.html">Spiritual Tours & Yatra</a></li>
+                <li><a class="dropdown-item" href="krishna-aashraya.html">Krishna Aashraya (Home Satsang)</a></li>
+                <li><a class="dropdown-item" href="gokul-school.html">Gokul School (Child Education)</a></li>
+                <li><a class="dropdown-item" href="youth-empowerment-club.html">Youth Empowerment Club (FOLK)</a></li>
+              </ul>
+            </li>
+
+            <!-- SEVAS DROPDOWN -->
+            <li class="dropdown">
+              <a href="annadanam-seva.html" class="dropdown-toggle" id="sevasDrop">SEVAS +</a>
+              <ul class="dropdown-menu" aria-labelledby="sevasDrop">
+                <li><a class="dropdown-item" href="support-education.html">Support Education</a></li>
+                <li><a class="dropdown-item" href="annadanam-seva.html">Support Annadanam</a></li>
+                <li><a class="dropdown-item" href="support-construction.html">Support Construction</a></li>
+                <li><a class="dropdown-item" href="hospital-feeding-seva.html">Support Hospital Feeding</a></li>
+                <li><a class="dropdown-item" href="narasimha-havan-seva.html">Narasimha Havan Seva</a></li>
+                <li><a class="dropdown-item" href="ekadashi-seva.html">Ekadashi Seva</a></li>
+                <li><a class="dropdown-item" href="nitya-sevas.html">Nitya Sevas</a></li>
+                <li><a class="dropdown-item" href="brick-seva.html">Brick Seva</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Right Section: Search Icon, Mandir Building Cutout & Donate Button -->
+      <div class="hkm-header-right">
+                <!-- Inline Menu-Positioned Search (No Overlay) -->
+        <div class="hkm-search-wrap" id="hkmMenuSearchWrap">
+          <button type="button" class="hkm-search-toggle-btn" id="hkmSearchToggleBtn" title="Search Temple Sevas" onclick="toggleHeaderSearch(event)">
+            <i class="fas fa-search"></i>
+          </button>
+          <form class="hkm-search-form" id="hkmHeaderSearchForm" onsubmit="handleHeaderSearchSubmit(event)">
+            <input type="text" class="hkm-search-input" id="hkmHeaderSearchInput" placeholder="Search Sevas (e.g. Nitya, Annadanam)..." autocomplete="off" oninput="handleHeaderSearchInput(this.value)">
+            <button type="submit" class="hkm-search-submit" title="Search"><i class="fas fa-search"></i></button>
+            <button type="button" class="hkm-search-close" onclick="closeHeaderSearch(event)" title="Close"><i class="fas fa-times"></i></button>
+          </form>
+          <!-- Suggestions Dropdown right under the search bar -->
+          <div class="hkm-search-suggestions" id="hkmSearchSuggestions">
+            <div class="hkm-search-suggestions-header">Quick Seva Suggestions</div>
+            <a href="donate.html?search=Mangal+Aarti" class="hkm-search-suggestion-item"><span>Mangal Aarti</span><span class="hkm-search-suggestion-amt">₹ 1,100</span></a>
+            <a href="donate.html?search=Shringar+Aarti" class="hkm-search-suggestion-item"><span>Shringar Aarti</span><span class="hkm-search-suggestion-amt">₹ 2,100</span></a>
+            <a href="donate.html?search=Annadanam" class="hkm-search-suggestion-item"><span>Annadanam Seva</span><span class="hkm-search-suggestion-amt">₹ 800</span></a>
+            <a href="donate.html?search=Narasimha+Havan" class="hkm-search-suggestion-item"><span>Narasimha Havan</span><span class="hkm-search-suggestion-amt">₹ 5,100</span></a>
+            <a href="donate.html?search=Gokul+School" class="hkm-search-suggestion-item"><span>Gokul School Education</span><span class="hkm-search-suggestion-amt">₹ 11,000</span></a>
+            <a href="donate.html?search=Ekadashi" class="hkm-search-suggestion-item"><span>Ekadashi Bhog Seva</span><span class="hkm-search-suggestion-amt">₹ 2,100</span></a>
+          </div>
+        </div>
+        <div class="hkm-mandir-graphic">
+          <img src="images/mandir_colored.png" alt="Hare Krishna Mandir Cutout">
+        </div>
+        <a href="donate.html" class="hkm-donate-orange-btn">
+          DONATE NOW<br>SAVE TAX (80G)
+        </a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- Breadcrumbs Banner matching Reference Standard -->
+    <!-- Breadcrumb Banner (Golden Style matching Reference 1) -->
+  <div class="page-breadcrumb-banner sevas-breadcrumb-banner">
+    <div class="container custom__container text-center">
+      <span class="sevas-breadcrumb-text"><a href="index.html">HOME</a> &raquo; BRICK SEVA</span>
+    </div>
+  </div>
+
+  <main class="site-main py-4" id="primary">
+    <div class="container custom__container">
+      <div class="elementor elementor-6527" data-elementor-id="6527" data-elementor-post-type="page" data-elementor-type="wp-page" wpc-filter-elementor-widget="1">
+
+<section class="elementor-section elementor-top-section elementor-element elementor-element-1da857e elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-e-type="section" data-element_type="section" data-id="1da857e">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4dca9c2" data-e-type="column" data-element_type="column" data-id="4dca9c2">
+<div class="elementor-widget-wrap elementor-element-populated">
+<div class="elementor-element elementor-element-7b4aed8 elementor-widget elementor-widget-section-title" data-e-type="widget" data-element_type="widget" data-id="7b4aed8" data-widget_type="section-title.default">
+<div class="elementor-widget-container">
+<div class="team__area-title t-center mb-4">
+<span class="subtitle-two">MANDIR NIRMAN</span>
+<h2 class="section-title">Brick Seva</h2>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-0689398 elementor-widget elementor-widget-image" data-e-type="widget" data-element_type="widget" data-id="0689398" data-widget_type="image.default">
+<div class="elementor-widget-container">
+<img alt="" class="attachment-full size-full wp-image-14453" decoding="async" fetchpriority="high" height="600" sizes="(max-width: 1920px) 100vw, 1920px" src="https://hkmguwahati.org/wp-content/uploads/2025/11/1920x600_WB_3-1.png" srcset="https://hkmguwahati.org/wp-content/uploads/2025/11/1920x600_WB_3-1.png 1920w, https://hkmguwahati.org/wp-content/uploads/2025/11/1920x600_WB_3-1-300x94.png 300w, https://hkmguwahati.org/wp-content/uploads/2025/11/1920x600_WB_3-1-1024x320.png 1024w, https://hkmguwahati.org/wp-content/uploads/2025/11/1920x600_WB_3-1-768x240.png 768w, https://hkmguwahati.org/wp-content/uploads/2025/11/1920x600_WB_3-1-1536x480.png 1536w, https://hkmguwahati.org/wp-content/uploads/2025/11/1920x600_WB_3-1-600x188.png 600w" width="1920"/> </div>
+</div>
+<section class="elementor-section elementor-inner-section elementor-element elementor-element-185fe0a elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-e-type="section" data-element_type="section" data-id="185fe0a">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-22811f9" data-e-type="column" data-element_type="column" data-id="22811f9">
+<div class="elementor-widget-wrap elementor-element-populated">
+<div class="elementor-element elementor-element-d217170 elementor-widget elementor-widget-text-editor" data-e-type="widget" data-element_type="widget" data-id="d217170" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<p>Donate a brick and help us to build ‘<strong>SRILA PRABHUPADA’S GOKUL SCHOOL</strong>’, which aims to nurture students from young age to lead a highly cultured &amp; balanced life centered around building strong values, ethics in their character and excellence in their career to serve mankind with a selfless spirit.</p><p>It is a once in a lifetime opportunity to participate in this noble project. Join us in our this service to Society.</p> </div>
+</div>
+</div>
+</div>
+<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-332c984" data-e-type="column" data-element_type="column" data-id="332c984">
+<div class="elementor-widget-wrap elementor-element-populated">
+<div class="hkm-inpage-donation-box p-4 shadow-sm" style="background: #ffffff; border-radius: 14px; border: 1.5px solid #fed7aa; border-top: 5px solid #ea580c !important; max-width: 480px; margin: 0 auto;">
+<div class="text-center mb-3">
+<span class="badge px-3 py-2 text-uppercase mb-2" style="background: #fff3e0; color: #d35400; font-weight: 700; font-size: 12px; border: 1px solid #ffe0b2;">
+<i class="fas fa-hand-holding-heart me-1"></i> Devotional Offering
+</span>
+<h3 class="fw-bold mb-1" style="color: #8e181b; font-size: 22px;">Brick Seva</h3>
+<p class="text-muted small mb-0" style="font-size: 12px; line-height: 1.5;">
+*All Donations To This Institution Are Tax Exempted Under Section 80G Of IT Act, 1961. Terms &amp; Conditions Apply.
+</p>
+</div>
+<hr class="my-3 text-muted opacity-25">
+<form id="hkmInpageForm_brick" onsubmit="return handleInpageDonationSubmit(event, 'Brick Seva', 'brick');">
+<div class="mb-3">
+<label class="form-label fw-bold text-dark small mb-1">Full Name <span class="text-danger">*</span></label>
+<input type="text" class="form-control" id="hkmInpageName_brick" placeholder="Enter your full name" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label fw-bold text-dark small mb-1">Email Address <span class="text-danger">*</span></label>
+<input type="email" class="form-control" id="hkmInpageEmail_brick" placeholder="name@example.com" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label fw-bold text-dark small mb-1">Contact Number <span class="text-danger">*</span></label>
+<input type="tel" class="form-control" id="hkmInpageContact_brick" placeholder="10-digit mobile number" required pattern="[0-9]{10}">
+</div>
+
+<div class="mb-3">
+<label class="form-label fw-bold text-dark small mb-1">Address <span class="text-muted fw-normal">(Optional, for 80G Tax Receipt)</span></label>
+<input type="text" class="form-control" id="hkmInpageAddress_brick" placeholder="Your residential / city address">
+</div>
+
+<div class="mb-3">
+<label class="form-label fw-bold text-dark small mb-1">Donation Amount <span class="text-danger">*</span></label>
+<select class="form-select form-control" id="hkmInpageAmountSelect_brick" onchange="toggleCustomAmountInput(this.value, 'hkmInpageCustomWrap_brick')">
+<option value="1100">₹ 1,100 (1 Inscribed Brick)</option>
+<option value="5500">₹ 5,500 (5 Inscribed Bricks)</option>
+<option value="11000" selected>₹ 11,000 (10 Bricks / Classroom Seva)</option>
+<option value="21000">₹ 21,000 (Silver Sponsor)</option>
+<option value="custom">Custom Amount</option>
+</select>
+<div id="hkmInpageCustomWrap_brick" class="mt-2" style="display: none;">
+<div class="input-group">
+<span class="input-group-text bg-light fw-bold">₹</span>
+<input type="number" class="form-control" id="hkmInpageCustomAmount_brick" placeholder="Enter Custom Amount" min="10" step="1">
+</div>
+</div>
+</div>
+
+<div class="mt-4">
+<button type="submit" class="btn w-100 py-3 fw-bold text-white text-uppercase" style="background: linear-gradient(135deg, #f5861f, #d35400); border: none; border-radius: 8px; font-size: 16px; box-shadow: 0 4px 12px rgba(245, 134, 31, 0.35);">
+Proceed to Payment <i class="fas fa-lock ms-2"></i>
+</button>
+</div>
+<div class="text-center mt-3 text-muted" style="font-size: 12px;">
+<i class="fas fa-shield-alt text-success me-1"></i> Secured 256-Bit SSL Payment via Razorpay
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</section>
+<section class="elementor-section elementor-top-section elementor-element elementor-element-dd54568 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-e-type="section" data-element_type="section" data-id="dd54568">
+<div class="elementor-container elementor-column-gap-default">
+<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0adf74e" data-e-type="column" data-element_type="column" data-id="0adf74e">
+<div class="elementor-widget-wrap elementor-element-populated">
+<div class="elementor-element elementor-element-c5f7222 elementor-widget elementor-widget-section-title" data-e-type="widget" data-element_type="widget" data-id="c5f7222" data-widget_type="section-title.default">
+<div class="elementor-widget-container">
+<div class="team__area-title t-center">
+<span class="subtitle-one"></span>
+<h2>Respected Contributors</h2>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-b987889 elementor-widget elementor-widget-shortcode" data-e-type="widget" data-element_type="widget" data-id="b987889" data-widget_type="shortcode.default">
+<div class="elementor-widget-container">
+<div class="elementor-shortcode"><div class="webxdp-leaderboard-tabs"><button class="webxdp-leaderboard-tab active" data-orderby="date">Recent</button><button class="webxdp-leaderboard-tab" data-orderby="total">Most Generous</button></div><style>#webxdp_C4zKQg {
+            --webxdp-main: #f9b201;
+            --webxdp-main-2: #f9b201;
+            --webxdp-columns: 3;
+            --webxdp-marquee-speed: 20s;
+        }
+        #webxdp_C4zKQg .webxdp-leaderboard-hidden { display: none; }
+        </style><ul class="webxdp-leaderboard-s3 webxdp-leaderboard" id="webxdp_C4zKQg"><li class="webxdp-leaderboard-li"><div><span class="webxdp-leaderboard-firstname_initial">R.</span><div class="webxdp-leaderboard-details"><span class="webxdp-leaderboard-title"><span class="webxdp-leaderboard-firstname">Rupsmita</span> <span class="webxdp-leaderboard-lastname">Sharma</span> donated <span class="webxdp-leaderboard-amount"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" dir="auto" translate="no">₹</span>500.00</bdi></span></span></span><br/><span class="webxdp-leaderboard-subtitle"><span class="webxdp-leaderboard-timediff"><span class="webxdp-emphasized">3 months</span> ago</span></span></div></div></li><li class="webxdp-leaderboard-li"><div><span class="webxdp-leaderboard-firstname_initial">P.</span><div class="webxdp-leaderboard-details"><span class="webxdp-leaderboard-title"><span class="webxdp-leaderboard-firstname">Pallavi</span> <span class="webxdp-leaderboard-lastname">Gogoi</span> donated <span class="webxdp-leaderboard-amount"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" dir="auto" translate="no">₹</span>1,000.00</bdi></span></span></span><br/><span class="webxdp-leaderboard-subtitle"><span class="webxdp-leaderboard-timediff"><span class="webxdp-emphasized">3 months</span> ago</span></span></div></div></li><li class="webxdp-leaderboard-li"><div><span class="webxdp-leaderboard-firstname_initial">B.</span><div class="webxdp-leaderboard-details"><span class="webxdp-leaderboard-title"><span class="webxdp-leaderboard-firstname">Anonymous</span> <span class="webxdp-leaderboard-lastname"></span> donated <span class="webxdp-leaderboard-amount"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" dir="auto" translate="no">₹</span>500.00</bdi></span></span></span><br/><span class="webxdp-leaderboard-subtitle"><span class="webxdp-leaderboard-timediff"><span class="webxdp-emphasized">5 months</span> ago</span></span></div></div></li><li class="webxdp-leaderboard-li webxdp-leaderboard-hidden"><div><span class="webxdp-leaderboard-firstname_initial">H.</span><div class="webxdp-leaderboard-details"><span class="webxdp-leaderboard-title"><span class="webxdp-leaderboard-firstname">HITESH</span> <span class="webxdp-leaderboard-lastname">AGRAWAL</span> donated <span class="webxdp-leaderboard-amount"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" dir="auto" translate="no">₹</span>500.00</bdi></span></span></span><br/><span class="webxdp-leaderboard-subtitle"><span class="webxdp-leaderboard-timediff"><span class="webxdp-emphasized">7 months</span> ago</span></span></div></div></li><li class="webxdp-leaderboard-li webxdp-leaderboard-hidden"><div><span class="webxdp-leaderboard-firstname_initial">B.</span><div class="webxdp-leaderboard-details"><span class="webxdp-leaderboard-title"><span class="webxdp-leaderboard-firstname">Bitapi</span> <span class="webxdp-leaderboard-lastname">kalita</span> donated <span class="webxdp-leaderboard-amount"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" dir="auto" translate="no">₹</span>500.00</bdi></span></span></span><br/><span class="webxdp-leaderboard-subtitle"><span class="webxdp-leaderboard-timediff"><span class="webxdp-emphasized">9 months</span> ago</span></span></div></div></li><li class="webxdp-leaderboard-li webxdp-leaderboard-hidden"><div><span class="webxdp-leaderboard-firstname_initial">P.R.</span><div class="webxdp-leaderboard-details"><span class="webxdp-leaderboard-title"><span class="webxdp-leaderboard-firstname">Prabhuji Radha</span> <span class="webxdp-leaderboard-lastname">Ma ka bhakt</span> donated <span class="webxdp-leaderboard-amount"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" dir="auto" translate="no">₹</span>500.00</bdi></span></span></span><br/><span class="webxdp-leaderboard-subtitle"><span class="webxdp-leaderboard-timediff"><span class="webxdp-emphasized">1 year</span> ago</span></span></div></div></li></ul><button class="button webxdp-button wp-element-button" id="webxdp_C4zKQg-button" type="button">Show more</button>
+<script>
+                          const webxdp_C4zKQg = document.querySelector('#webxdp_C4zKQg-button');
+                          webxdp_C4zKQg.addEventListener('click', () => {
+                            const elementsToToggle = document.querySelectorAll('#webxdp_C4zKQg .webxdp-leaderboard-hidden');
+                            for (let i = 0; i < Math.min(3, elementsToToggle.length); i++) {
+                              elementsToToggle[i].classList.remove('webxdp-leaderboard-hidden');
+                            }
+                            if (elementsToToggle.length <= 3) {
+                              webxdp_C4zKQg.style.display = 'none';
+                            }
+                          });
+                        </script></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+    </div>
+  </main>
+
+  
+  <!-- SUBSCRIBE / NEWSLETTER AREA -->
+  <div class="subscribe__area">
+    <div class="container">
+      <div class="row align-items-center subscribe__area-bg">
+        <div class="col-xl-5 col-lg-5 mb-4 mb-lg-0">
+          <div class="subscribe__area-left">
+            <h2>Stay Connected</h2>
+            <div class="subscribe__area-left-notification">
+              <h6>Get All Notifications</h6>
+              <div class="subscribe__area-left-notification-icon">
+                <i class="fas fa-bell"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-7 col-lg-7">
+          <div class="subscribe__area-form">
+            <form onsubmit="event.preventDefault(); alert('Hare Krishna! Thank you for subscribing to HKM Guwahati notifications.'); this.reset();">
+              <div class="input-group">
+                <input type="email" class="form-control" placeholder="Enter Your Email Address..." required>
+                <button class="btn" type="submit">Subscribe Now</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Subscribe Area End -->
+
+  <!-- ========================================================
+       FOOTER AREA (Exact Honeycomb Background & Layout from Reference 1)
+       ======================================================== -->
+  <footer class="footer__two padding-top-none">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Col 1: Srila Prabhupada & Mission -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget">
+            <div class="footer__two-widget-about">
+              <a href="srila-prabhupada.html">
+                <img src="images/Prabhupada-Rund-pzyy29je2ohz2m1a4n34kusq01lsw7jgih7wkwe1fc.png" alt="Srila Prabhupada">
+              </a>
+              <p>His Divine Grace<br>A.C. Bhaktivedanta Swami Prabhupada<br>Founder- Acharya of the world wide Hare<br>Krishna Movement</p>
+              <div class="footer__two-widget-about-social">
+                <ul>
+                  <li><a href="https://www.facebook.com/HarekrishnamandirGuwahati" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                  <li><a href="https://www.instagram.com/hkm_guwahati/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+                  <li><a href="https://x.com/HKM_Guwahati" target="_blank" title="X / Twitter"><i class="fab fa-x-twitter"></i></a></li>
+                  <li><a href="https://www.youtube.com/@HKMGuwahati" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 2: Reach Us -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget footer-border">
+            <h4>Reach Us</h4>
+            <div class="footer__two-widget-location">
+              <h6>Address</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-map-pin"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="contact-us.html">Hare Krishna Mandir Marg,<br>Ghorajan, Near IIT Guwahati,<br>North Guwahati, Assam, India.<br>PIN-781031.</a>
+                </div>
+              </div>
+
+              <h6>Reception Desk</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="tel:+917099039770">+91 7099039770</a>
+                  <a href="tel:+919678007305">+91 9678007305</a>
+                </div>
+              </div>
+
+              <h6>E-Mail</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="mailto:Info@Hkmguwahati.Org">Info@Hkmguwahati.Org</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 3: Recent Donors Timeline -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget footer-border">
+            <h4>Recent Donors</h4>
+            <div class="donors-timeline">
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">Manjita Daimary Rabha Donated <span class="donors-timeline-amount">&#8377;1,100.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">PUJA BANGJANG Donated <span class="donors-timeline-amount">&#8377;510.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">Anonymous Donated <span class="donors-timeline-amount">&#8377;501.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="copyright__two">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-12">
+            <span><strong><span>Copyright 2024 - All Rights Reserved. |</span></strong></span>
+            <strong><a href="contact-us.html">Privacy Policy</a></strong>
+            <span><strong><span>| <a href="contact-us.html">Terms &amp; Conditions</a> | <a href="sevas.html">Refund Policy</a> | <a href="contact-us.html#faq">FAQs</a></span></strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    
+  </div>
+
+  <!-- WhatsApp Floating Widget -->
+  <div class="floating-whatsapp" style="position: fixed; bottom: 25px; right: 25px; z-index: 9999;">
+    <a href="https://wa.me/919957173663?text=Hare%20Krishna" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; background-color: #25d366; color: #fff; border-radius: 50%; box-shadow: 0 4px 15px rgba(37,211,102,0.4); text-decoration: none; font-size: 30px;">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Core Scripts -->
+  <script src="js/jquery-3.6.0.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/swiper-bundle.min.js"></script>
+        <!-- Live Donation Modal (Reference 1 Style with 80G Tax Exemption & Razorpay Integration) -->
+  <div class="modal fade" id="liveDonationModal" tabindex="-1" aria-labelledby="liveDonationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 480px; margin: 1.75rem auto;">
+      <div class="modal-content border-0 shadow-lg position-relative" style="border-radius: 16px; overflow: hidden; background: #ffffff;">
+        
+        <!-- Top Saffron/Orange Solid Header (Reference 1) -->
+        <div class="modal-header px-4 py-3 border-0 d-flex align-items-center justify-content-between" style="background: linear-gradient(135deg, #f5861f 0%, #d35400 100%);">
+          <div class="d-flex align-items-center gap-2">
+            <i class="fas fa-hand-holding-heart" style="color: #ffffff; font-size: 22px;"></i>
+            <h5 class="modal-title fw-bold text-white mb-0" id="liveDonationModalLabel" style="font-size: 19px; letter-spacing: 0.3px;">
+              Support Temple Sevas (80G Tax Free)
+            </h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" onclick="closeHkmDonationModal()" style="filter: brightness(0) invert(1); opacity: 0.9; cursor: pointer;"></button>
+        </div>
+
+        <div class="modal-body p-4 bg-white">
+          <!-- 80G Tax Exemption Notice Box -->
+          <div style="background: #fff8ec; border: 1px solid #ffd8a8; border-radius: 8px; padding: 12px 16px; margin-bottom: 20px; font-size: 13.5px; color: #a34e00; display: flex; align-items: center; gap: 10px;">
+            <i class="fas fa-certificate" style="color: #d9480f; font-size: 16px; flex-shrink: 0;"></i>
+            <div style="line-height: 1.45;">
+              <strong style="color: #c92a2a;">80G Tax Exemption:</strong> All donations are tax exempted under Section 80G of IT Act, 1961.
+            </div>
+          </div>
+
+          <form id="hkmDonationModalForm" onsubmit="return handleOverlayDonationSubmit(event);">
+            <!-- Select Seva / Cause -->
+            <div class="mb-3">
+              <label for="hkmModalSeva" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Select Seva / Cause <span class="text-danger">*</span>
+              </label>
+              <select class="form-select form-control" id="hkmModalSeva" onchange="handleModalSevaChange(this.value);" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px; color: #212529; font-weight: 500;">
+                  <option value="1 Brick Donation" data-amt="1100">1 Brick Donation (₹ 1,100)</option>
+                  <option value="5 Bricks Donation" data-amt="5500">5 Bricks Donation (₹ 5,500)</option>
+                  <option value="10 Bricks Donation" data-amt="11000">10 Bricks Donation (₹ 11,000)</option>
+                  <option value="Brick Donation (Gokul School)" data-amt="11000">Brick Donation (Gokul School) (₹ 11,000)</option>
+                  <option value="Silver Brick Sponsor" data-amt="25000">Silver Brick Sponsor (₹ 25,000)</option>
+                  <option value="Gold Brick Sponsor" data-amt="51000">Gold Brick Sponsor (₹ 51,000)</option>
+                </select>
+            </div>
+
+            <!-- Full Name -->
+            <div class="mb-3">
+              <label for="hkmModalDonorName" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Full Name <span class="text-danger">*</span>
+              </label>
+              <input type="text" class="form-control" id="hkmModalDonorName" placeholder="Enter your full name" required style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px;">
+            </div>
+
+            <!-- Email & Contact Number in 2 Columns -->
+            <div class="row g-2 mb-3">
+              <div class="col-6">
+                <label for="hkmModalDonorEmail" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                  Email Address <span class="text-danger">*</span>
+                </label>
+                <input type="email" class="form-control" id="hkmModalDonorEmail" placeholder="name@example.com" required style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14px;">
+              </div>
+              <div class="col-6">
+                <label for="hkmModalDonorContact" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                  Contact Number <span class="text-danger">*</span>
+                </label>
+                <input type="tel" class="form-control" id="hkmModalDonorContact" placeholder="10-digit mobile" required pattern="[0-9]{10}" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14px;">
+              </div>
+            </div>
+
+            <!-- Address (Optional) -->
+            <div class="mb-3">
+              <label for="hkmModalDonorAddress" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Address <span class="text-muted fw-normal">(Optional, for 80G Tax Receipt)</span>
+              </label>
+              <input type="text" class="form-control" id="hkmModalDonorAddress" placeholder="Your residential / city address" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px;">
+            </div>
+
+            <!-- Donation Amount: 5001, 11000, 21000, Custom Amount -->
+            <div class="mb-3">
+              <label for="hkmModalAmountSelect" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Donation Amount <span class="text-danger">*</span>
+              </label>
+              <select class="form-select form-control" id="hkmModalAmountSelect" onchange="toggleCustomAmountInput(this.value, 'hkmModalCustomAmountWrap')" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px; color: #212529; font-weight: 600;">
+                <option value="1100">₹ 1,100 (1 Brick Donation)</option>
+                <option value="5500">₹ 5,500 (5 Bricks Donation)</option>
+                <option value="11000">₹ 11,000 (10 Bricks / Gokul School)</option>
+                <option value="25000">₹ 25,000 (Silver Sponsor)</option>
+                <option value="51000">₹ 51,000 (Gold Sponsor)</option>
+                <option value="custom">Custom Amount</option>
+              </select>
+              <div id="hkmModalCustomAmountWrap" class="mt-2" style="display: none;">
+                <div class="input-group">
+                  <span class="input-group-text bg-white fw-bold" style="border: 1.5px solid #ced4da; border-right: none; border-radius: 8px 0 0 8px;">₹</span>
+                  <input type="number" class="form-control" id="hkmModalCustomAmount" placeholder="Enter custom amount in ₹" value="" min="10" step="1" style="height: 48px; border: 1.5px solid #ced4da; border-left: none; border-radius: 0 8px 8px 0; font-size: 14.5px;">
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA Button -->
+            <button type="submit" class="btn w-100 py-3 mt-3 text-white fw-bold" id="hkmModalPayBtn" style="background: linear-gradient(135deg, #f5861f 0%, #d35400 100%); border: none; border-radius: 8px; font-size: 16px; letter-spacing: 0.5px; text-transform: uppercase; box-shadow: 0 4px 14px rgba(245, 134, 31, 0.4); cursor: pointer;">
+              PROCEED TO PAYMENT <i class="fas fa-lock ms-2" style="margin-left: 6px;"></i>
+            </button>
+
+            <!-- Bottom Security Assurance -->
+            <div class="text-center mt-3" style="font-size: 12.5px; color: #6c757d;">
+              <i class="fas fa-shield-alt text-success me-1" style="color: #28a745; margin-right: 4px;"></i> Secured 256-Bit SSL Payment via Razorpay
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Razorpay Official Checkout SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="js/custom.js?v=20261126e"></script>
+
+
+  <!-- Image Lightbox Modal for Galleries -->
+  <div class="modal fade" id="imageLightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-header border-0 pb-0 justify-content-end">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" style="filter: invert(1); opacity: 0.9; font-size: 1.2rem;"></button>
+        </div>
+        <div class="modal-body text-center p-2">
+          <img id="lightboxImg" src="" alt="Enlarged View" class="img-fluid rounded shadow-lg" style="max-height: 85vh; object-fit: contain;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Lightbox click handler for gallery images
+      var galleryImgs = document.querySelectorAll('[id*="uc_"] img, .elementor-image-gallery img, .gallery-item img, .elementor-widget-image img');
+      var lightboxModal = new bootstrap.Modal(document.getElementById('imageLightboxModal'));
+      var lightboxImg = document.getElementById('lightboxImg');
+
+      galleryImgs.forEach(function (img) {
+        img.addEventListener('click', function (e) {
+          e.preventDefault();
+          var fullSrc = img.getAttribute('data-image') || img.getAttribute('src');
+          if (fullSrc) {
+            lightboxImg.src = fullSrc;
+            lightboxModal.show();
+          }
+        });
+      });
+    });
+  </script>
+<!-- jsPDF for donation receipt generation -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/receipt-emailer.js"></script></body>
+</html>

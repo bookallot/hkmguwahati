@@ -1,0 +1,427 @@
+/**
+ * Leaderboard Shortcode Styles
+ * 
+ * External CSS for [webxdp_leaderboard] shortcode styles.
+ * Dynamic values are passed via CSS custom properties set inline.
+ * 
+ * @since 2.0.0
+ */
+
+/* ==========================================================================
+   Base Variables (set inline per instance)
+   ========================================================================== */
+:root {
+    --webxdp-main: #30bf76;
+    --webxdp-main-2: #30bf76;
+    --webxdp-label-inactive: lightgrey;
+    --webxdp-label-active: white;
+}
+
+/* ==========================================================================
+   Common Styles for All Leaderboard Styles
+   ========================================================================== */
+
+.webxdp-leaderboard {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.webxdp-leaderboard-hidden {
+    display: none;
+}
+
+.webxdp-leaderboard-tabs {
+    margin-bottom: 15px;
+}
+
+.webxdp-leaderboard-tab {
+    background: #f5f5f5;
+    border: none;
+    padding: 8px 16px;
+    margin-right: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.webxdp-leaderboard-tab:hover {
+    background: #e0e0e0;
+}
+
+.webxdp-leaderboard-tab.active {
+    background: var(--webxdp-main);
+    color: white;
+}
+
+.webxdp-show-more-btn {
+    background: var(--webxdp-main);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.webxdp-show-more-btn:hover {
+    opacity: 0.9;
+}
+
+/* ==========================================================================
+   Style 1: Timeline
+   ========================================================================== */
+
+.webxdp-leaderboard-s1 .webxdp-leaderboard-li {
+    position: relative;
+    padding: 12px 0 12px 36px;
+}
+
+.webxdp-leaderboard-s1 .webxdp-leaderboard-li::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: var(--webxdp-label-inactive);
+}
+
+.webxdp-leaderboard-s1 .webxdp-leaderboard-li:first-child::before {
+    top: 50%;
+}
+
+.webxdp-leaderboard-s1 .webxdp-leaderboard-li:last-child::before {
+    bottom: 50%;
+}
+
+.webxdp-leaderboard-s1 .webxdp-leaderboard-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: var(--webxdp-label-active);
+}
+
+.webxdp-leaderboard-s1 .woocommerce-Price-amount {
+    font-weight: bold;
+    color: var(--webxdp-main-2);
+}
+
+.webxdp-leaderboard-s1 .webxdp-leaderboard-subtitle {
+    font-size: 1em;
+    color: var(--webxdp-label-active);
+}
+
+.webxdp-leaderboard-s1 .webxdp-leaderboard-li::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    background-color: var(--webxdp-main-2);
+    border-radius: 50%;
+}
+
+/* ==========================================================================
+   Style 2: Simple List
+   ========================================================================== */
+
+.webxdp-leaderboard-s2 .webxdp-leaderboard-li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.webxdp-leaderboard-s2 .webxdp-leaderboard-li:last-child {
+    border-bottom: none;
+}
+
+.webxdp-leaderboard-s2 .webxdp-leaderboard-li div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.webxdp-leaderboard-s2 .webxdp-leaderboard-title,
+.webxdp-leaderboard-s2 .woocommerce-Price-amount,
+.webxdp-leaderboard-s2 .webxdp-emphasized {
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   Style 3: Numbered List with Badges
+   ========================================================================== */
+
+.webxdp-leaderboard-s3 {
+    counter-reset: leaderboard-counter;
+}
+
+.webxdp-leaderboard-s3 .webxdp-leaderboard-li {
+    position: relative;
+    padding: 12px 12px 12px 48px;
+    margin-bottom: 8px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.webxdp-leaderboard-s3 .webxdp-leaderboard-li::before {
+    counter-increment: leaderboard-counter;
+    content: counter(leaderboard-counter);
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    background: var(--webxdp-main);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.webxdp-leaderboard-s3 .webxdp-leaderboard-title {
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+.webxdp-leaderboard-s3 .woocommerce-Price-amount {
+    color: var(--webxdp-main);
+    font-weight: bold;
+}
+
+.webxdp-leaderboard-s3 .webxdp-leaderboard-subtitle {
+    color: #888;
+    font-size: 0.9em;
+}
+
+/* ==========================================================================
+   Style 4: Cards Grid
+   ========================================================================== */
+
+.webxdp-leaderboard-s4 {
+    display: grid;
+    grid-template-columns: repeat(var(--webxdp-columns, 3), 1fr);
+    gap: 20px;
+}
+
+.webxdp-leaderboard-s4 .webxdp-leaderboard-li {
+    background: linear-gradient(145deg, #ffffff, #f5f5f5);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.webxdp-leaderboard-s4 .webxdp-leaderboard-li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.webxdp-leaderboard-s4 .webxdp-leaderboard-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--webxdp-main);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 auto 16px;
+}
+
+.webxdp-leaderboard-s4 .webxdp-leaderboard-title {
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.webxdp-leaderboard-s4 .woocommerce-Price-amount {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: var(--webxdp-main);
+}
+
+.webxdp-leaderboard-s4 .webxdp-leaderboard-subtitle {
+    color: #888;
+    font-size: 0.9em;
+    margin-top: 8px;
+    display: block;
+}
+
+/* Card animation */
+@keyframes webxdp-card-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.webxdp-leaderboard-s4.animate .webxdp-leaderboard-li {
+    animation: webxdp-card-fade-in 0.5s ease forwards;
+    animation-delay: calc(var(--card-index, 0) * 0.1s);
+    opacity: 0;
+}
+
+@media (max-width: 768px) {
+    .webxdp-leaderboard-s4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .webxdp-leaderboard-s4 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================================================
+   Style 5: Table
+   ========================================================================== */
+
+.webxdp-leaderboard-s5 {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.webxdp-leaderboard-s5 th {
+    text-align: left;
+    padding: 12px;
+    background: var(--webxdp-main);
+    color: white;
+    font-weight: 600;
+}
+
+.webxdp-leaderboard-s5 th:first-child {
+    border-radius: 8px 0 0 0;
+}
+
+.webxdp-leaderboard-s5 th:last-child {
+    border-radius: 0 8px 0 0;
+}
+
+.webxdp-leaderboard-s5 td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.webxdp-leaderboard-s5 tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.webxdp-leaderboard-s5 tr:hover {
+    background: #f0f9f4;
+}
+
+.webxdp-leaderboard-s5 .woocommerce-Price-amount {
+    color: var(--webxdp-main);
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   Style 6: Minimal Text
+   ========================================================================== */
+
+.webxdp-leaderboard-s6 {
+    font-size: 0.95em;
+    line-height: 1.8;
+}
+
+.webxdp-leaderboard-s6 .webxdp-leaderboard-li {
+    display: inline;
+}
+
+.webxdp-leaderboard-s6 .webxdp-leaderboard-li::after {
+    content: " • ";
+    color: #ccc;
+}
+
+.webxdp-leaderboard-s6 .webxdp-leaderboard-li:last-child::after {
+    content: "";
+}
+
+.webxdp-leaderboard-s6 .webxdp-leaderboard-name {
+    font-weight: 600;
+}
+
+.webxdp-leaderboard-s6 .woocommerce-Price-amount {
+    color: var(--webxdp-main);
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   Style 7: Marquee/Ticker with Badges
+   ========================================================================== */
+
+.webxdp-leaderboard-s7 {
+    overflow: hidden;
+    white-space: nowrap;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    padding: 16px 0;
+    border-radius: 12px;
+}
+
+.webxdp-leaderboard-s7 .webxdp-leaderboard-track {
+    display: flex;
+    animation: webxdp-marquee var(--webxdp-marquee-speed, 20s) linear infinite;
+}
+
+.webxdp-leaderboard-s7:hover .webxdp-leaderboard-track {
+    animation-play-state: paused;
+}
+
+@keyframes webxdp-marquee {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.webxdp-leaderboard-s7 .webxdp-leaderboard-li {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 50px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.webxdp-leaderboard-s7 .webxdp-leaderboard-badge {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--webxdp-main);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.webxdp-leaderboard-s7 .webxdp-leaderboard-name {
+    font-weight: 600;
+}
+
+.webxdp-leaderboard-s7 .woocommerce-Price-amount {
+    color: var(--webxdp-main);
+    font-weight: bold;
+}

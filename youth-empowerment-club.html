@@ -1,0 +1,846 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Youth Empowerment Club (FOLK) - HARE KRISHNA MANDIR GUWAHATI</title>
+  <meta name="description" content="Youth Empowerment Club (FOLK) - Official Initiatives of Hare Krishna Mandir Guwahati.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Urbanist:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Core Theme Stylesheets -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.css">
+  <link rel="stylesheet" href="css/animate.css">
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/conbix-style.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .page-breadcrumb-banner {
+      background: #fdfaf6;
+      border-bottom: 1px solid #f0e6d6;
+      padding: 16px 0;
+      margin-bottom: 25px;
+    }
+    .page-breadcrumb-banner a {
+      color: #777777;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition: color 0.2s ease;
+    }
+    .page-breadcrumb-banner a:hover {
+      color: #fca028;
+    }
+    .page-breadcrumb-banner span {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .subtitle-two {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #fca028;
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 10px;
+    }
+    .subtitle-two::before,
+    .subtitle-two::after {
+      content: "";
+      display: inline-block;
+      width: 28px;
+      height: 2px;
+      background: #fca028;
+    }
+
+    .section-title {
+      font-family: 'Urbanist', sans-serif;
+      font-size: 2.35rem;
+      font-weight: 800;
+      color: #1e73be;
+      line-height: 1.3;
+      margin-bottom: 25px;
+    }
+
+    /* Uniform & Clean Paragraph Typography */
+    .hkm-initiative-content-area {
+      font-family: 'Manrope', sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.85;
+      color: #444444;
+    }
+
+    .hkm-initiative-p {
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 1.05rem !important;
+      line-height: 1.85 !important;
+      color: #444444 !important;
+      margin-bottom: 20px !important;
+      text-align: left !important;
+    }
+
+    .hkm-initiative-h2 {
+      font-family: 'Urbanist', 'Manrope', sans-serif !important;
+      font-size: 1.85rem !important;
+      font-weight: 800 !important;
+      color: #1e73be !important;
+      margin-top: 25px !important;
+      margin-bottom: 15px !important;
+      line-height: 1.3 !important;
+    }
+
+    .hkm-initiative-h3 {
+      font-family: 'Urbanist', 'Manrope', sans-serif !important;
+      font-size: 1.35rem !important;
+      font-weight: 700 !important;
+      color: #222222 !important;
+      margin-top: 25px !important;
+      margin-bottom: 12px !important;
+      line-height: 1.35 !important;
+    }
+
+    .hkm-initiative-ul {
+      font-family: 'Manrope', sans-serif !important;
+      font-size: 1.02rem !important;
+      line-height: 1.85 !important;
+      color: #444444 !important;
+      margin-bottom: 22px !important;
+      padding-left: 25px !important;
+    }
+
+    .hkm-initiative-ul li {
+      margin-bottom: 8px !important;
+    }
+
+    /* EXACT SIDEBAR STYLING MATCHING REFERENCE IMAGE bd70286d.png */
+    .all__sidebar {
+      position: sticky;
+      top: 140px;
+    }
+
+    .all__sidebar .csf-menu-list-widget {
+      background: #f7f7f7 !important;
+      border: 1px solid #e8e8e8 !important;
+      padding: 35px 25px 45px 25px !important;
+      border-radius: 4px !important;
+      box-shadow: none !important;
+      margin-bottom: 30px !important;
+    }
+
+    .all__sidebar .csf-menu-list-widget h2.all__sidebar-title {
+      color: #1d70b8 !important;
+      font-family: 'Urbanist', 'Manrope', sans-serif !important;
+      font-size: 24px !important;
+      font-weight: 700 !important;
+      line-height: 34px !important;
+      margin-bottom: 25px !important;
+      border-bottom: none !important;
+      padding-bottom: 0 !important;
+    }
+
+    .all__sidebar-item-solution ul.menu {
+      list-style: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+
+    .all__sidebar-item-solution ul.menu li.menu-item {
+      list-style: none !important;
+      border-bottom: 1px solid #e5e5e5 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    .all__sidebar-item-solution ul.menu li.menu-item a {
+      display: flex !important;
+      align-items: center !important;
+      font-family: 'Urbanist', 'Manrope', sans-serif !important;
+      font-weight: 700 !important;
+      font-size: 15.5px !important;
+      line-height: 24px !important;
+      color: #111111 !important;
+      padding: 15px 0 !important;
+      text-decoration: none !important;
+      transition: all 0.25s ease !important;
+      position: relative !important;
+      border: none !important;
+    }
+
+    .all__sidebar-item-solution ul.menu li.menu-item:not(.current-menu-item) a:hover {
+      color: #f5921e !important;
+      padding-left: 6px !important;
+      background: transparent !important;
+    }
+
+    /* Active Orange State matching Reference Image bd70286d.png */
+    .all__sidebar-item-solution ul.menu li.menu-item.current-menu-item {
+      border-bottom: 1px solid #e5e5e5 !important;
+      padding: 0 0 10px 0 !important;
+    }
+
+    .all__sidebar-item-solution ul.menu li.menu-item.current-menu-item a {
+      background: #f5921e !important;
+      color: #ffffff !important;
+      padding: 13px 18px !important;
+      border-radius: 2px !important;
+      box-shadow: 0 2px 6px rgba(245, 146, 30, 0.25) !important;
+    }
+  </style>
+</head>
+<body class="wp-singular page-template-default">
+
+  
+  <!-- Top Bar (Exact Reference 2 Design from hkmguwahati.org) -->
+  <div class="top__bar">
+    <div class="container custom__container">
+      <div class="row align-items-center">
+        <!-- Left Orange Section: Donate Online -->
+        <div class="col-xl-5 col-md-6 col-sm-6 col-12">
+          <div class="top__bar-left">
+            <a href="donate.html">
+              <i class="fas fa-coins me-2"></i>Donate Online
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Blue Section: Contact Us + Social Media Channels -->
+        <div class="col-xl-7 col-md-6 col-sm-6 col-12">
+          <div class="top__bar-right">
+            <a href="contact-us.html">
+              <i class="fas fa-address-book me-2"></i>contact us
+            </a>
+            <div class="top__bar-right-social">
+              <ul>
+                <li><a href="https://www.facebook.com/HarekrishnamandirGuwahati" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="https://www.instagram.com/hkm_guwahati/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="https://x.com/HKM_Guwahati" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a></li>
+                <li><a href="https://www.youtube.com/@HKMGuwahati" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Area with Authentic Layout & Functional Dropdowns -->
+  <header class="hkm-main-header">
+    <div class="hkm-header-wrap">
+      <!-- Left: Logo -->
+      <div class="hkm-header-left">
+        <a href="index.html" class="hkm-logo-link">
+          <img src="images/colored_logo_guw-1.jpg" alt="HARE KRISHNA MANDIR GUWAHATI" class="hkm-logo-img">
+        </a>
+      </div>
+
+      <!-- Center: Clean Aligned Navigation Menu (Hover & Click Enabled) -->
+      <nav class="hkm-header-nav">
+        <div class="menu-responsive">
+          <ul class="hkm-nav-menu">
+            <li><a href="index.html">HOME</a></li>
+
+            <!-- ABOUT DROPDOWN -->
+            <li class="dropdown">
+              <a href="about-us.html" class="dropdown-toggle" id="aboutDrop">ABOUT +</a>
+              <ul class="dropdown-menu" aria-labelledby="aboutDrop">
+                <li><a class="dropdown-item" href="about-us.html">HKM GUWAHATI</a></li>
+                <li><a class="dropdown-item" href="srila-prabhupada.html">OUR ACHARYA – SRILA PRABHUPADA</a></li>
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center fw-bold text-primary" href="krishna.html">
+                    <span>PHILOSOPHY</span>
+                    <span class="dropdown-plus">»</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="krishna.html">KRISHNA</a></li>
+                    <li><a class="dropdown-item" href="yugadharma.html">YUGADHARMA</a></li>
+                    <li><a class="dropdown-item" href="bhagavad-gita.html">BHAGAVAD GITA</a></li>
+                    <li><a class="dropdown-item" href="chaitanya-mahaprabhu.html">CHAITANYA MAHAPRABHU</a></li>
+                    <li><a class="dropdown-item" href="krishna-consciousness.html">KRISHNA CONSCIOUSNESS</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <!-- GALLERY DROPDOWN (Exactly 4 Items - Distributed as per References) -->
+            <li class="dropdown">
+              <a href="culture-camp-2026.html" class="dropdown-toggle" id="galleryDrop">GALLERY +</a>
+              <ul class="dropdown-menu" aria-labelledby="galleryDrop">
+                <!-- 1. EVENT GALLERY (Opens 7 items flyout) -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center" href="culture-camp-2026.html">
+                    <span>EVENT GALLERY</span>
+                    <span class="dropdown-plus">+</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="culture-camp-2026.html">CULTURE CAMP 2026</a></li>
+                    <li><a class="dropdown-item" href="pfc-kiosk-inauguration.html">PFC KIOSK INAUGURATION AT BBCI</a></li>
+                    <li><a class="dropdown-item" href="new-classroom-block-inauguration-at-great-india-talent-school.html">New Classroom Block Inauguration At Great India Talent School</a></li>
+                    <li><a class="dropdown-item" href="varshikotsav-2026.html">VARSHIKOTSAV 2026</a></li>
+                    <li><a class="dropdown-item" href="spiritual-retreat.html">SPIRITUAL RETREAT</a></li>
+                    <li><a class="dropdown-item" href="sbi-guwahati-donates-school-bus.html">SBI GUWAHATI DONATES SCHOOL BUS</a></li>
+                    <li><a class="dropdown-item" href="inauguration-of-of-satvik-food-distribution-kiosk-at-aiims.html">INAUGURATION OF SATVIK FOOD DISTRIBUTION KIOSK AT AIIMS</a></li>
+                  </ul>
+                </li>
+
+                <!-- 2. FESTIVALS GALLERY (Opens 10 items flyout) -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center" href="govardhana-puja-2026.html">
+                    <span>FESTIVALS GALLERY</span>
+                    <span class="dropdown-plus">+</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="govardhana-puja-2026.html">Govardhana Puja 2026</a></li>
+                    <li><a class="dropdown-item" href="vijaya-dashami-2026.html">Vijaya Dashami 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-radhashtami-2026.html">Sri Radhashtami 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-krishna-janmashtami-2026.html">Sri Krishna Janmashtami 2026</a></li>
+                    <li><a class="dropdown-item" href="srila-prabhupada-appearance-day-2026.html">Srila Prabhupada Appearance Day 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-balram-purnima-2026.html">SRI Balram Purnima 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-jagannath-rath-yatra-2026.html">SRI JAGANNATH RATH YATRA 2026</a></li>
+                    <li><a class="dropdown-item" href="narasimha-chaturdashi-2026.html">NARASIMHA CHATURDASHI 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-ram-navami-2026.html">SRI RAM NAVAMI 2026</a></li>
+                    <li><a class="dropdown-item" href="gaura-purnima-2026.html">GAURA PURNIMA 2026</a></li>
+                  </ul>
+                </li>
+
+                <!-- 3. DIGNITARIES VISIT -->
+                <li><a class="dropdown-item" href="dignitaries-visit.html">DIGNITARIES VISIT</a></li>
+
+                <!-- 4. VIDEO GALLERY -->
+                <li><a class="dropdown-item" href="video.html">VIDEO GALLERY</a></li>
+              </ul>
+            </li>
+
+            <!-- INITIATIVE DROPDOWN -->
+            <li class="dropdown">
+              <a href="pure-for-cure.html" class="dropdown-toggle" id="initDrop">INITIATIVE +</a>
+              <ul class="dropdown-menu" aria-labelledby="initDrop">
+                <li><a class="dropdown-item" href="icvk.html">ICVK (Indian Culture & Values for Kids)</a></li>
+                <li><a class="dropdown-item" href="pure-for-cure.html">Pure for Cure (Hospital Feeding)</a></li>
+                <li><a class="dropdown-item" href="spiritual-tours.html">Spiritual Tours & Yatra</a></li>
+                <li><a class="dropdown-item" href="krishna-aashraya.html">Krishna Aashraya (Home Satsang)</a></li>
+                <li><a class="dropdown-item" href="gokul-school.html">Gokul School (Child Education)</a></li>
+                <li><a class="dropdown-item" href="youth-empowerment-club.html">Youth Empowerment Club (FOLK)</a></li>
+              </ul>
+            </li>
+
+            <!-- SEVAS DROPDOWN -->
+            <li class="dropdown">
+              <a href="annadanam-seva.html" class="dropdown-toggle" id="sevasDrop">SEVAS +</a>
+              <ul class="dropdown-menu" aria-labelledby="sevasDrop">
+                <li><a class="dropdown-item" href="support-education.html">Support Education</a></li>
+                <li><a class="dropdown-item" href="annadanam-seva.html">Support Annadanam</a></li>
+                <li><a class="dropdown-item" href="support-construction.html">Support Construction</a></li>
+                <li><a class="dropdown-item" href="hospital-feeding-seva.html">Support Hospital Feeding</a></li>
+                <li><a class="dropdown-item" href="narasimha-havan-seva.html">Narasimha Havan Seva</a></li>
+                <li><a class="dropdown-item" href="ekadashi-seva.html">Ekadashi Seva</a></li>
+                <li><a class="dropdown-item" href="nitya-sevas.html">Nitya Sevas</a></li>
+                <li><a class="dropdown-item" href="brick-seva.html">Brick Seva</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Right Section: Search Icon, Mandir Building Cutout & Donate Button -->
+      <div class="hkm-header-right">
+                <!-- Inline Menu-Positioned Search (No Overlay) -->
+        <div class="hkm-search-wrap" id="hkmMenuSearchWrap">
+          <button type="button" class="hkm-search-toggle-btn" id="hkmSearchToggleBtn" title="Search Temple Sevas" onclick="toggleHeaderSearch(event)">
+            <i class="fas fa-search"></i>
+          </button>
+          <form class="hkm-search-form" id="hkmHeaderSearchForm" onsubmit="handleHeaderSearchSubmit(event)">
+            <input type="text" class="hkm-search-input" id="hkmHeaderSearchInput" placeholder="Search Sevas (e.g. Nitya, Annadanam)..." autocomplete="off" oninput="handleHeaderSearchInput(this.value)">
+            <button type="submit" class="hkm-search-submit" title="Search"><i class="fas fa-search"></i></button>
+            <button type="button" class="hkm-search-close" onclick="closeHeaderSearch(event)" title="Close"><i class="fas fa-times"></i></button>
+          </form>
+          <!-- Suggestions Dropdown right under the search bar -->
+          <div class="hkm-search-suggestions" id="hkmSearchSuggestions">
+            <div class="hkm-search-suggestions-header">Quick Seva Suggestions</div>
+            <a href="donate.html?search=Mangal+Aarti" class="hkm-search-suggestion-item"><span>Mangal Aarti</span><span class="hkm-search-suggestion-amt">₹ 1,100</span></a>
+            <a href="donate.html?search=Shringar+Aarti" class="hkm-search-suggestion-item"><span>Shringar Aarti</span><span class="hkm-search-suggestion-amt">₹ 2,100</span></a>
+            <a href="donate.html?search=Annadanam" class="hkm-search-suggestion-item"><span>Annadanam Seva</span><span class="hkm-search-suggestion-amt">₹ 800</span></a>
+            <a href="donate.html?search=Narasimha+Havan" class="hkm-search-suggestion-item"><span>Narasimha Havan</span><span class="hkm-search-suggestion-amt">₹ 5,100</span></a>
+            <a href="donate.html?search=Gokul+School" class="hkm-search-suggestion-item"><span>Gokul School Education</span><span class="hkm-search-suggestion-amt">₹ 11,000</span></a>
+            <a href="donate.html?search=Ekadashi" class="hkm-search-suggestion-item"><span>Ekadashi Bhog Seva</span><span class="hkm-search-suggestion-amt">₹ 2,100</span></a>
+          </div>
+        </div>
+        <div class="hkm-mandir-graphic">
+          <img src="images/mandir_colored.png" alt="Hare Krishna Mandir Cutout">
+        </div>
+        <a href="donate.html" class="hkm-donate-orange-btn">
+          DONATE NOW<br>SAVE TAX (80G)
+        </a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- Breadcrumbs Banner matching Site Standard -->
+  <div class="page-breadcrumb-banner">
+    <div class="container custom__container">
+      <div class="row">
+        <div class="col-12">
+          <ul style="display: flex; gap: 8px; list-style: none; margin: 0; padding: 0; align-items: center; font-size: 14px; font-weight: 600;">
+            <li><a href="index.html">HOME</a></li>
+            <li style="color: #bbb;">»</li>
+            <li><a href="pure-for-cure.html">INITIATIVE</a></li>
+            <li style="color: #bbb;">»</li>
+            <li style="color: #fca028;">YOUTH EMPOWERMENT CLUB (FOLK)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page Header Title Section (Index Style) -->
+  <div class="container custom__container pt-3 pb-2">
+    <span class="subtitle-two">HARE KRISHNA MANDIR GUWAHATI</span>
+    <h1 class="section-title">Youth Empowerment Club (FOLK)</h1>
+  </div>
+
+  <!-- Main Content Layout: Sidebar (Col 4) + Content & Masonry Gallery (Col 8) -->
+  <main class="site-main py-4" id="primary">
+    <div class="container custom__container">
+      <div class="row">
+        <!-- Sidebar Column (Order-last on mobile, First on desktop as per Reference 1) -->
+        <div class="col-lg-4 order-last order-lg-first mb-4">
+          
+        <div class="all__sidebar">
+          <div class="all__sidebar-item widget csf-menu-list-widget">
+            <h2 class="all__sidebar-title">Our Initiatives</h2>
+            <div class="all__sidebar-item-solution">
+              <ul class="menu" id="menu-our-solution">
+          <li class="menu-item ">
+            <a href="pure-for-cure.html"><span>Pure For Cure</span></a>
+          </li>
+          <li class="menu-item ">
+            <a href="krishna-aashraya.html"><span>Krishna Aashraya</span></a>
+          </li>
+          <li class="menu-item ">
+            <a href="gokul-school.html"><span>Gokul School</span></a>
+          </li>
+          <li class="menu-item ">
+            <a href="icvk.html"><span>ICVK</span></a>
+          </li>
+          <li class="menu-item ">
+            <a href="spiritual-tours.html"><span>Spiritual Tours</span></a>
+          </li>
+          <li class="menu-item current-menu-item">
+            <a href="youth-empowerment-club.html"><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" class="me-2" style="display: inline-block; vertical-align: middle; flex-shrink: 0;">
+      <path d="M14 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h12zM2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2z"/>
+      <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/>
+    </svg><span>Youth Empowerment Club</span></a>
+          </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        </div>
+
+        <!-- Main Content & Masonry Gallery Column -->
+        <div class="col-lg-8 mb-4">
+          <div class="hkm-initiative-content-area">
+            
+    <div class="hkm-initiative-banner mb-4">
+      <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/GSRDRTHTRHS.jpg" alt="Youth Empowerment Club (FOLK)" class="img-fluid rounded shadow-sm w-100" style="max-height: 440px; object-fit: cover;">
+    </div>
+
+<h2 class="hkm-initiative-h2">Friends Of Lord Krishna (FOLK)</h2>
+<p class="hkm-initiative-p">FOLK is a youth enrichment program of Hare Krishna Mandir, Guwahati where young Students and Professionals are guided by a team of mentors to channelize their energies in proper direction. Youth is the prime time to shape one’s life, however today due to lack of guidance and wrong association current youngsters often succumb to anxiety, frustrations and bad habits. Our FOLK Program is meant to empower these youth by facilitating them to practice the sacred principles of spirituality in their daily lives and help them lead an enthusiastic, blissful and glorious life. A typical weekend program consists of teaching how to apply Vedic wisdom to current world realities. Solutions are provided to difficult problems that youth encounter in their daily lives, such as how to manage stress, how to improve memory and concentration, how to get rid of bad habits, how to excel in life, etc.</p>
+<p class="hkm-initiative-p">Youth are given opportunities to showcase their talent through various temple programs. Special sessions, Gita contests are organized to help them understand right knowledge based on science & spirituality. Personal association is provided to nurture one’s core personality based on strong values. Various recreational activities and youth spiritual tours are conducted to nourish their young minds to think afresh.</p>
+<p class="hkm-initiative-p">The FOLK Program is a great opportunity to transform one’s life and experience real happiness. We Welcome youth to come for an enjoyable weekend & Sunday morning & evening spiritual classes, music, dance and delicious Krishna prasadam.</p>
+<p class="hkm-initiative-p">To know more connect :</p>
+<p class="hkm-initiative-p">Sarvagna Chaitanya Dasa(9678008935)</p>
+<p class="hkm-initiative-p">Mahasundar Dasa (9678007305)</p>
+<p class="hkm-initiative-p">Members of YOUTH EMPOWERMENT CLUB (FOLK) of HARE KRISHNA MANDIR presentd copies of Srimad BHAGAVAD-GITA As It Is to Shri Sarbananda Sonowal, Union Cabinet Minister, Ministry of Ports, Shipping and Waterways and Shri DILIP SAIKIA, Assam State BJP President & Member of Parliament, during Think India North East Summit – 2025 at IIT Guwahati</p>
+            
+        <div class="mt-5 pt-4 border-top">
+          <span class="subtitle-two">VISUAL HIGHLIGHTS</span>
+          <h3 class="mb-4" style="font-family: 'Urbanist', sans-serif; font-size: 1.85rem; font-weight: 800; color: #1e73be;">A Few Glimpses of FOLK (Friends Of Lord Krishna) Program</h3>
+          
+          <!-- Reference 2: 3-Column Masonry Gallery with Natural Heights -->
+          <div class="hkm-initiatives-masonry" id="initiativesMasonryGallery">
+          <div class="hkm-initiatives-masonry-item" data-index="0" onclick="openPhotoOverlay(0)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/GSRDRTHTRHS.jpg" alt="Friends Of Lord Krishna (FOLK)" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="1" onclick="openPhotoOverlay(1)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/3-scaled.jpg" alt="Youth Empowerment Club" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="2" onclick="openPhotoOverlay(2)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/20-scaled.jpg" alt="Youth Empowerment Club" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="3" onclick="openPhotoOverlay(3)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/5-scaled.jpg" alt="Youth Empowerment Club" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="4" onclick="openPhotoOverlay(4)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/19-scaled.jpg" alt="Youth Empowerment Club" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="5" onclick="openPhotoOverlay(5)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-26-at-23.13.31.jpg" alt="Youth Empowerment Club" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="6" onclick="openPhotoOverlay(6)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2023/04/1-scaled.jpg" alt="Youth Empowerment Club" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="7" onclick="openPhotoOverlay(7)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-2.03.42-PM-150x150.jpeg" alt="Think India North East Summit - 2025" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="8" onclick="openPhotoOverlay(8)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-2.03.41-PM-1-e1740407800785-150x150.jpeg" alt="Think India North East Summit - 2025" loading="lazy">
+          </div>
+          <div class="hkm-initiatives-masonry-item" data-index="9" onclick="openPhotoOverlay(9)">
+            <img src="https://hkmguwahati.org/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-2.03.41-PM-e1740407818277-150x150.jpeg" alt="Think India North East Summit - 2025" loading="lazy">
+          </div>
+          </div>
+        </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Photo Lightbox Overlay Modal (Opens as Overlay, NOT Fullscreen) -->
+  <div class="hkm-overlay-lightbox" id="hkmPhotoOverlay" role="dialog" aria-modal="true" aria-label="Photo Overlay">
+    <div class="hkm-overlay-backdrop" onclick="closePhotoOverlay()"></div>
+    <div class="hkm-overlay-container">
+      <div class="hkm-overlay-header">
+        <div class="hkm-overlay-counter">
+          <span id="overlayCurrentIndex">1</span> / <span id="overlayTotalCount">10</span>
+        </div>
+        <button class="hkm-overlay-close-btn" onclick="closePhotoOverlay()" aria-label="Close overlay">&times;</button>
+      </div>
+      <div class="hkm-overlay-body">
+        <button class="hkm-overlay-nav-btn prev" onclick="changePhotoOverlaySlide(-1)" aria-label="Previous photo">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="hkm-overlay-image-wrapper">
+          <img id="overlayActiveImg" src="" alt="Enlarged view">
+        </div>
+        <button class="hkm-overlay-nav-btn next" onclick="changePhotoOverlaySlide(1)" aria-label="Next photo">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Overlay Engine Script -->
+  <script>
+    var overlayPhotos = [{"src": "https://hkmguwahati.org/wp-content/uploads/2023/04/GSRDRTHTRHS.jpg", "alt": "Friends Of Lord Krishna (FOLK)"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2023/04/3-scaled.jpg", "alt": "Youth Empowerment Club"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2023/04/20-scaled.jpg", "alt": "Youth Empowerment Club"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2023/04/5-scaled.jpg", "alt": "Youth Empowerment Club"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2023/04/19-scaled.jpg", "alt": "Youth Empowerment Club"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-26-at-23.13.31.jpg", "alt": "Youth Empowerment Club"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2023/04/1-scaled.jpg", "alt": "Youth Empowerment Club"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-2.03.42-PM-150x150.jpeg", "alt": "Think India North East Summit - 2025"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-2.03.41-PM-1-e1740407800785-150x150.jpeg", "alt": "Think India North East Summit - 2025"}, {"src": "https://hkmguwahati.org/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-2.03.41-PM-e1740407818277-150x150.jpeg", "alt": "Think India North East Summit - 2025"}];
+    var overlayCurrent = 0;
+    var overlayElem = document.getElementById('hkmPhotoOverlay');
+    var overlayImg = document.getElementById('overlayActiveImg');
+    var overlayIndexText = document.getElementById('overlayCurrentIndex');
+    var overlayTotalText = document.getElementById('overlayTotalCount');
+
+    function openPhotoOverlay(index) {
+      if (!overlayPhotos || overlayPhotos.length === 0) return;
+      if (index < 0) index = 0;
+      if (index >= overlayPhotos.length) index = overlayPhotos.length - 1;
+      overlayCurrent = index;
+      overlayImg.src = overlayPhotos[overlayCurrent].src;
+      overlayImg.alt = overlayPhotos[overlayCurrent].alt || "Photo";
+      if (overlayIndexText) overlayIndexText.textContent = (overlayCurrent + 1);
+      if (overlayTotalText) overlayTotalText.textContent = overlayPhotos.length;
+      if (overlayElem) overlayElem.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePhotoOverlay() {
+      if (overlayElem) overlayElem.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function changePhotoOverlaySlide(step) {
+      if (!overlayPhotos || overlayPhotos.length === 0) return;
+      overlayCurrent += step;
+      if (overlayCurrent < 0) overlayCurrent = overlayPhotos.length - 1;
+      if (overlayCurrent >= overlayPhotos.length) overlayCurrent = 0;
+      overlayImg.style.opacity = '0.35';
+      overlayImg.src = overlayPhotos[overlayCurrent].src;
+      overlayImg.onload = function() {
+        overlayImg.style.opacity = '1';
+      };
+      if (overlayIndexText) overlayIndexText.textContent = (overlayCurrent + 1);
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (!overlayElem || !overlayElem.classList.contains('active')) return;
+      if (e.key === 'Escape') closePhotoOverlay();
+      if (e.key === 'ArrowLeft') changePhotoOverlaySlide(-1);
+      if (e.key === 'ArrowRight') changePhotoOverlaySlide(1);
+    });
+  </script>
+
+  
+  <!-- SUBSCRIBE / NEWSLETTER AREA -->
+  <div class="subscribe__area">
+    <div class="container">
+      <div class="row align-items-center subscribe__area-bg">
+        <div class="col-xl-5 col-lg-5 mb-4 mb-lg-0">
+          <div class="subscribe__area-left">
+            <h2>Stay Connected</h2>
+            <div class="subscribe__area-left-notification">
+              <h6>Get All Notifications</h6>
+              <div class="subscribe__area-left-notification-icon">
+                <i class="fas fa-bell"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-7 col-lg-7">
+          <div class="subscribe__area-form">
+            <form onsubmit="event.preventDefault(); alert('Hare Krishna! Thank you for subscribing to HKM Guwahati notifications.'); this.reset();">
+              <div class="input-group">
+                <input type="email" class="form-control" placeholder="Enter Your Email Address..." required>
+                <button class="btn" type="submit">Subscribe Now</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Subscribe Area End -->
+
+  <!-- ========================================================
+       FOOTER AREA (Exact Honeycomb Background & Layout from Reference 1)
+       ======================================================== -->
+  <footer class="footer__two padding-top-none">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Col 1: Srila Prabhupada & Mission -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget">
+            <div class="footer__two-widget-about">
+              <a href="srila-prabhupada.html">
+                <img src="images/Prabhupada-Rund-pzyy29je2ohz2m1a4n34kusq01lsw7jgih7wkwe1fc.png" alt="Srila Prabhupada">
+              </a>
+              <p>His Divine Grace<br>A.C. Bhaktivedanta Swami Prabhupada<br>Founder- Acharya of the world wide Hare<br>Krishna Movement</p>
+              <div class="footer__two-widget-about-social">
+                <ul>
+                  <li><a href="https://www.facebook.com/HarekrishnamandirGuwahati" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                  <li><a href="https://www.instagram.com/hkm_guwahati/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+                  <li><a href="https://x.com/HKM_Guwahati" target="_blank" title="X / Twitter"><i class="fab fa-x-twitter"></i></a></li>
+                  <li><a href="https://www.youtube.com/@HKMGuwahati" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 2: Reach Us -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget footer-border">
+            <h4>Reach Us</h4>
+            <div class="footer__two-widget-location">
+              <h6>Address</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-map-pin"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="contact-us.html">Hare Krishna Mandir Marg,<br>Ghorajan, Near IIT Guwahati,<br>North Guwahati, Assam, India.<br>PIN-781031.</a>
+                </div>
+              </div>
+
+              <h6>Reception Desk</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="tel:+917099039770">+91 7099039770</a>
+                  <a href="tel:+919678007305">+91 9678007305</a>
+                </div>
+              </div>
+
+              <h6>E-Mail</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="mailto:Info@Hkmguwahati.Org">Info@Hkmguwahati.Org</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 3: Recent Donors Timeline -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget footer-border">
+            <h4>Recent Donors</h4>
+            <div class="donors-timeline">
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">Manjita Daimary Rabha Donated <span class="donors-timeline-amount">&#8377;1,100.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">PUJA BANGJANG Donated <span class="donors-timeline-amount">&#8377;510.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">Anonymous Donated <span class="donors-timeline-amount">&#8377;501.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="copyright__two">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-12">
+            <span><strong><span>Copyright 2024 - All Rights Reserved. |</span></strong></span>
+            <strong><a href="contact-us.html">Privacy Policy</a></strong>
+            <span><strong><span>| <a href="contact-us.html">Terms &amp; Conditions</a> | <a href="sevas.html">Refund Policy</a> | <a href="contact-us.html#faq">FAQs</a></span></strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    
+  </div>
+
+  <!-- WhatsApp Floating Widget -->
+  <div class="floating-whatsapp" style="position: fixed; bottom: 25px; right: 25px; z-index: 9999;">
+    <a href="https://wa.me/919957173663?text=Hare%20Krishna" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; background-color: #25d366; color: #fff; border-radius: 50%; box-shadow: 0 4px 15px rgba(37,211,102,0.4); text-decoration: none; font-size: 30px;">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Core Scripts -->
+  <script src="js/jquery-3.6.0.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/swiper-bundle.min.js"></script>
+        <!-- Live Donation Modal (Reference 1 Style with 80G Tax Exemption & Razorpay Integration) -->
+  <div class="modal fade" id="liveDonationModal" tabindex="-1" aria-labelledby="liveDonationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 480px; margin: 1.75rem auto;">
+      <div class="modal-content border-0 shadow-lg position-relative" style="border-radius: 16px; overflow: hidden; background: #ffffff;">
+        
+        <!-- Top Saffron/Orange Solid Header (Reference 1) -->
+        <div class="modal-header px-4 py-3 border-0 d-flex align-items-center justify-content-between" style="background: linear-gradient(135deg, #f5861f 0%, #d35400 100%);">
+          <div class="d-flex align-items-center gap-2">
+            <i class="fas fa-hand-holding-heart" style="color: #ffffff; font-size: 22px;"></i>
+            <h5 class="modal-title fw-bold text-white mb-0" id="liveDonationModalLabel" style="font-size: 19px; letter-spacing: 0.3px;">
+              Support Temple Sevas (80G Tax Free)
+            </h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" onclick="closeHkmDonationModal()" style="filter: brightness(0) invert(1); opacity: 0.9; cursor: pointer;"></button>
+        </div>
+
+        <div class="modal-body p-4 bg-white">
+          <!-- 80G Tax Exemption Notice Box -->
+          <div style="background: #fff8ec; border: 1px solid #ffd8a8; border-radius: 8px; padding: 12px 16px; margin-bottom: 20px; font-size: 13.5px; color: #a34e00; display: flex; align-items: center; gap: 10px;">
+            <i class="fas fa-certificate" style="color: #d9480f; font-size: 16px; flex-shrink: 0;"></i>
+            <div style="line-height: 1.45;">
+              <strong style="color: #c92a2a;">80G Tax Exemption:</strong> All donations are tax exempted under Section 80G of IT Act, 1961.
+            </div>
+          </div>
+
+          <form id="hkmDonationModalForm" onsubmit="return handleOverlayDonationSubmit(event);">
+            <!-- Select Seva / Cause -->
+            <div class="mb-3">
+              <label for="hkmModalSeva" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Select Seva / Cause <span class="text-danger">*</span>
+              </label>
+              <select class="form-select form-control" id="hkmModalSeva" onchange="handleModalSevaChange(this.value);" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px; color: #212529; font-weight: 500;">
+                  <option value="Mangal Aarti" data-amt="1100">Mangal Aarti (₹ 1,100)</option>
+                  <option value="Shringar Aarti" data-amt="2100">Shringar Aarti (₹ 2,100)</option>
+                  <option value="Bhog Aarti" data-amt="5100">Bhog Aarti (₹ 5,100)</option>
+                  <option value="Sandhya Aarti" data-amt="11000">Sandhya Aarti (₹ 11,000)</option>
+                  <option value="Palaki Seva" data-amt="2500">Palaki Seva (₹ 2,500)</option>
+                </select>
+            </div>
+
+            <!-- Full Name -->
+            <div class="mb-3">
+              <label for="hkmModalDonorName" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Full Name <span class="text-danger">*</span>
+              </label>
+              <input type="text" class="form-control" id="hkmModalDonorName" placeholder="Enter your full name" required style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px;">
+            </div>
+
+            <!-- Email & Contact Number in 2 Columns -->
+            <div class="row g-2 mb-3">
+              <div class="col-6">
+                <label for="hkmModalDonorEmail" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                  Email Address <span class="text-danger">*</span>
+                </label>
+                <input type="email" class="form-control" id="hkmModalDonorEmail" placeholder="name@example.com" required style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14px;">
+              </div>
+              <div class="col-6">
+                <label for="hkmModalDonorContact" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                  Contact Number <span class="text-danger">*</span>
+                </label>
+                <input type="tel" class="form-control" id="hkmModalDonorContact" placeholder="10-digit mobile" required pattern="[0-9]{10}" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14px;">
+              </div>
+            </div>
+
+            <!-- Address (Optional) -->
+            <div class="mb-3">
+              <label for="hkmModalDonorAddress" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Address <span class="text-muted fw-normal">(Optional, for 80G Tax Receipt)</span>
+              </label>
+              <input type="text" class="form-control" id="hkmModalDonorAddress" placeholder="Your residential / city address" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px;">
+            </div>
+
+            <!-- Donation Amount: 5001, 11000, 21000, Custom Amount -->
+            <div class="mb-3">
+              <label for="hkmModalAmountSelect" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Donation Amount <span class="text-danger">*</span>
+              </label>
+              <select class="form-select form-control" id="hkmModalAmountSelect" onchange="toggleCustomAmountInput(this.value, 'hkmModalCustomAmountWrap')" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px; color: #212529; font-weight: 600;">
+                <option value="5001">₹ 5,001</option>
+                <option value="11000">₹ 11,000</option>
+                <option value="21000">₹ 21,000</option>
+                <option value="custom">Custom Amount</option>
+              </select>
+              <div id="hkmModalCustomAmountWrap" class="mt-2" style="display: none;">
+                <div class="input-group">
+                  <span class="input-group-text bg-white fw-bold" style="border: 1.5px solid #ced4da; border-right: none; border-radius: 8px 0 0 8px;">₹</span>
+                  <input type="number" class="form-control" id="hkmModalCustomAmount" placeholder="Enter custom amount in ₹" value="" min="10" step="1" style="height: 48px; border: 1.5px solid #ced4da; border-left: none; border-radius: 0 8px 8px 0; font-size: 14.5px;">
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA Button -->
+            <button type="submit" class="btn w-100 py-3 mt-3 text-white fw-bold" id="hkmModalPayBtn" style="background: linear-gradient(135deg, #f5861f 0%, #d35400 100%); border: none; border-radius: 8px; font-size: 16px; letter-spacing: 0.5px; text-transform: uppercase; box-shadow: 0 4px 14px rgba(245, 134, 31, 0.4); cursor: pointer;">
+              PROCEED TO PAYMENT <i class="fas fa-lock ms-2" style="margin-left: 6px;"></i>
+            </button>
+
+            <!-- Bottom Security Assurance -->
+            <div class="text-center mt-3" style="font-size: 12.5px; color: #6c757d;">
+              <i class="fas fa-shield-alt text-success me-1" style="color: #28a745; margin-right: 4px;"></i> Secured 256-Bit SSL Payment via Razorpay
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Razorpay Official Checkout SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="js/custom.js?v=20261126e"></script>
+
+<!-- jsPDF for donation receipt generation -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/receipt-emailer.js"></script></body>
+</html>

@@ -1,0 +1,984 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gita-Daan - HARE KRISHNA MANDIR</title>
+  <meta name="description" content="Offer Gita Daan on Gita Jayanti at Hare Krishna Mandir Guwahati. Distribute the transcendental wisdom of Bhagavad Gita As It Is and earn immense spiritual merit.">
+  <link rel="icon" type="image/png" href="images/logo-color.jpg">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .shloka-box {
+      background: #fff8eb;
+      border: 2px solid #f5a623;
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      margin: 2rem 0;
+      box-shadow: 0 4px 15px rgba(245, 166, 35, 0.15);
+    }
+    .shloka-sanskrit {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #92400e;
+      font-family: Georgia, serif;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+    .shloka-translation {
+      font-size: 1rem;
+      font-style: italic;
+      color: #78350f;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+    .donation-form-wrapper {
+      background: #ffffff;
+      border-radius: 16px;
+      border: 1.5px solid #fed7aa;
+      border-top: 5px solid #ea580c !important;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      padding: 24px;
+      position: sticky;
+      top: 100px;
+      z-index: 20;
+    }
+    .gita-tier-card {
+      background: #fff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px 10px;
+      text-align: center;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    .gita-tier-card:hover {
+      border-color: #ea580c;
+      background: #fffaf0;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(234, 88, 12, 0.12);
+    }
+    .gita-tier-card.selected {
+      border-color: #ea580c !important;
+      border-width: 2px !important;
+      background: #fffaf0 !important;
+      box-shadow: 0 6px 18px rgba(234, 88, 12, 0.2) !important;
+      transform: translateY(-2px);
+    }
+    .gita-tier-card .book-icon {
+      font-size: 26px;
+      color: #ea580c;
+      margin-bottom: 6px;
+      line-height: 1;
+    }
+    .gita-tier-card .amount {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ea580c;
+      margin-bottom: 2px;
+      line-height: 1.2;
+    }
+    .gita-tier-card .tier-title {
+      font-weight: 700;
+      font-size: 13.5px;
+      color: #1e293b;
+      margin-bottom: 2px;
+      line-height: 1.3;
+    }
+    .gita-tier-card .tier-desc {
+      font-size: 11.5px;
+      color: #64748b;
+      line-height: 1.3;
+    }
+    .gita-hero-banner {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+    .quiz-card {
+      background: linear-gradient(135deg, #fef3c7 0%, #fed7aa 100%);
+      border-radius: 16px;
+      padding: 2.5rem;
+      border: 1px solid #fbd38d;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    }
+    .feature-point {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+    }
+    .feature-point i {
+      font-size: 1.25rem;
+      color: #df4426;
+      margin-right: 0.75rem;
+      margin-top: 0.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar (Exact Two-Tone Orange & Blue as per Reference Image 1) -->
+  <!-- Top Bar (Exact Reference 2 Design from hkmguwahati.org) -->
+  <div class="top__bar">
+    <div class="container custom__container">
+      <div class="row align-items-center">
+        <!-- Left Orange Section: Donate Online -->
+        <div class="col-xl-5 col-md-6 col-sm-6 col-12">
+          <div class="top__bar-left">
+            <a href="donate.html">
+              <i class="fas fa-coins me-2"></i>Donate Online
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Blue Section: Contact Us + Social Media Channels -->
+        <div class="col-xl-7 col-md-6 col-sm-6 col-12">
+          <div class="top__bar-right">
+            <a href="contact-us.html">
+              <i class="fas fa-address-book me-2"></i>contact us
+            </a>
+            <div class="top__bar-right-social">
+              <ul>
+                <li><a href="https://www.facebook.com/HarekrishnamandirGuwahati" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                <li><a href="https://www.instagram.com/hkm_guwahati/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="https://x.com/HKM_Guwahati" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a></li>
+                <li><a href="https://www.youtube.com/@HKMGuwahati" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Area with Authentic Layout & Functional Dropdowns -->
+  <header class="hkm-main-header">
+    <div class="hkm-header-wrap">
+      <!-- Left: Logo -->
+      <div class="hkm-header-left">
+        <a href="index.html" class="hkm-logo-link">
+          <img src="images/colored_logo_guw-1.jpg" alt="HARE KRISHNA MANDIR GUWAHATI" class="hkm-logo-img">
+        </a>
+      </div>
+
+      <!-- Center: Clean Aligned Navigation Menu (Hover & Click Enabled) -->
+      <nav class="hkm-header-nav">
+        <div class="menu-responsive">
+          <ul class="hkm-nav-menu">
+            <li><a href="index.html">HOME</a></li>
+
+            <!-- ABOUT DROPDOWN -->
+            <li class="dropdown">
+              <a href="about-us.html" class="dropdown-toggle" id="aboutDrop">ABOUT +</a>
+              <ul class="dropdown-menu" aria-labelledby="aboutDrop">
+                <li><a class="dropdown-item" href="about-us.html">HKM GUWAHATI</a></li>
+                <li><a class="dropdown-item" href="srila-prabhupada.html">OUR ACHARYA – SRILA PRABHUPADA</a></li>
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center fw-bold text-primary" href="krishna.html">
+                    <span>PHILOSOPHY</span>
+                    <span class="dropdown-plus">»</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="krishna.html">KRISHNA</a></li>
+                    <li><a class="dropdown-item" href="yugadharma.html">YUGADHARMA</a></li>
+                    <li><a class="dropdown-item" href="bhagavad-gita.html">BHAGAVAD GITA</a></li>
+                    <li><a class="dropdown-item" href="chaitanya-mahaprabhu.html">CHAITANYA MAHAPRABHU</a></li>
+                    <li><a class="dropdown-item" href="krishna-consciousness.html">KRISHNA CONSCIOUSNESS</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <!-- GALLERY DROPDOWN (Exactly 4 Items - Distributed as per References) -->
+            <li class="dropdown">
+              <a href="culture-camp-2026.html" class="dropdown-toggle" id="galleryDrop">GALLERY +</a>
+              <ul class="dropdown-menu" aria-labelledby="galleryDrop">
+                <!-- 1. EVENT GALLERY (Opens 7 items flyout) -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center" href="culture-camp-2026.html">
+                    <span>EVENT GALLERY</span>
+                    <span class="dropdown-plus">+</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="culture-camp-2026.html">CULTURE CAMP 2026</a></li>
+                    <li><a class="dropdown-item" href="pfc-kiosk-inauguration.html">PFC KIOSK INAUGURATION AT BBCI</a></li>
+                    <li><a class="dropdown-item" href="new-classroom-block-inauguration-at-great-india-talent-school.html">New Classroom Block Inauguration At Great India Talent School</a></li>
+                    <li><a class="dropdown-item" href="varshikotsav-2026.html">VARSHIKOTSAV 2026</a></li>
+                    <li><a class="dropdown-item" href="spiritual-retreat.html">SPIRITUAL RETREAT</a></li>
+                    <li><a class="dropdown-item" href="sbi-guwahati-donates-school-bus.html">SBI GUWAHATI DONATES SCHOOL BUS</a></li>
+                    <li><a class="dropdown-item" href="inauguration-of-of-satvik-food-distribution-kiosk-at-aiims.html">INAUGURATION OF SATVIK FOOD DISTRIBUTION KIOSK AT AIIMS</a></li>
+                  </ul>
+                </li>
+
+                <!-- 2. FESTIVALS GALLERY (Opens 10 items flyout) -->
+                <li class="dropdown-submenu">
+                  <a class="dropdown-item d-flex justify-content-between align-items-center" href="govardhana-puja-2026.html">
+                    <span>FESTIVALS GALLERY</span>
+                    <span class="dropdown-plus">+</span>
+                  </a>
+                  <ul class="dropdown-menu sub-menu">
+                    <li><a class="dropdown-item" href="govardhana-puja-2026.html">Govardhana Puja 2026</a></li>
+                    <li><a class="dropdown-item" href="vijaya-dashami-2026.html">Vijaya Dashami 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-radhashtami-2026.html">Sri Radhashtami 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-krishna-janmashtami-2026.html">Sri Krishna Janmashtami 2026</a></li>
+                    <li><a class="dropdown-item" href="srila-prabhupada-appearance-day-2026.html">Srila Prabhupada Appearance Day 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-balram-purnima-2026.html">SRI Balram Purnima 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-jagannath-rath-yatra-2026.html">SRI JAGANNATH RATH YATRA 2026</a></li>
+                    <li><a class="dropdown-item" href="narasimha-chaturdashi-2026.html">NARASIMHA CHATURDASHI 2026</a></li>
+                    <li><a class="dropdown-item" href="sri-ram-navami-2026.html">SRI RAM NAVAMI 2026</a></li>
+                    <li><a class="dropdown-item" href="gaura-purnima-2026.html">GAURA PURNIMA 2026</a></li>
+                  </ul>
+                </li>
+
+                <!-- 3. DIGNITARIES VISIT -->
+                <li><a class="dropdown-item" href="dignitaries-visit.html">DIGNITARIES VISIT</a></li>
+
+                <!-- 4. VIDEO GALLERY -->
+                <li><a class="dropdown-item" href="video.html">VIDEO GALLERY</a></li>
+              </ul>
+            </li>
+
+            <!-- INITIATIVE DROPDOWN -->
+            <li class="dropdown">
+              <a href="pure-for-cure.html" class="dropdown-toggle" id="initDrop">INITIATIVE +</a>
+              <ul class="dropdown-menu" aria-labelledby="initDrop">
+                <li><a class="dropdown-item" href="icvk.html">ICVK (Indian Culture & Values for Kids)</a></li>
+                <li><a class="dropdown-item" href="pure-for-cure.html">Pure for Cure (Hospital Feeding)</a></li>
+                <li><a class="dropdown-item" href="spiritual-tours.html">Spiritual Tours & Yatra</a></li>
+                <li><a class="dropdown-item" href="krishna-aashraya.html">Krishna Aashraya (Home Satsang)</a></li>
+                <li><a class="dropdown-item" href="gokul-school.html">Gokul School (Child Education)</a></li>
+                <li><a class="dropdown-item" href="youth-empowerment-club.html">Youth Empowerment Club (FOLK)</a></li>
+              </ul>
+            </li>
+
+            <!-- SEVAS DROPDOWN -->
+            <li class="dropdown">
+              <a href="annadanam-seva.html" class="dropdown-toggle" id="sevasDrop">SEVAS +</a>
+              <ul class="dropdown-menu" aria-labelledby="sevasDrop">
+                <li><a class="dropdown-item" href="support-education.html">Support Education</a></li>
+                <li><a class="dropdown-item" href="annadanam-seva.html">Support Annadanam</a></li>
+                <li><a class="dropdown-item" href="support-construction.html">Support Construction</a></li>
+                <li><a class="dropdown-item" href="hospital-feeding-seva.html">Support Hospital Feeding</a></li>
+                <li><a class="dropdown-item" href="narasimha-havan-seva.html">Narasimha Havan Seva</a></li>
+                <li><a class="dropdown-item" href="ekadashi-seva.html">Ekadashi Seva</a></li>
+                <li><a class="dropdown-item" href="nitya-sevas.html">Nitya Sevas</a></li>
+                <li><a class="dropdown-item" href="brick-seva.html">Brick Seva</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- Right Section: Search Icon, Mandir Building Cutout & Donate Button -->
+      <div class="hkm-header-right">
+                <!-- Inline Menu-Positioned Search (No Overlay) -->
+        <div class="hkm-search-wrap" id="hkmMenuSearchWrap">
+          <button type="button" class="hkm-search-toggle-btn" id="hkmSearchToggleBtn" title="Search Temple Sevas" onclick="toggleHeaderSearch(event)">
+            <i class="fas fa-search"></i>
+          </button>
+          <form class="hkm-search-form" id="hkmHeaderSearchForm" onsubmit="handleHeaderSearchSubmit(event)">
+            <input type="text" class="hkm-search-input" id="hkmHeaderSearchInput" placeholder="Search Sevas (e.g. Nitya, Annadanam)..." autocomplete="off" oninput="handleHeaderSearchInput(this.value)">
+            <button type="submit" class="hkm-search-submit" title="Search"><i class="fas fa-search"></i></button>
+            <button type="button" class="hkm-search-close" onclick="closeHeaderSearch(event)" title="Close"><i class="fas fa-times"></i></button>
+          </form>
+          <!-- Suggestions Dropdown right under the search bar -->
+          <div class="hkm-search-suggestions" id="hkmSearchSuggestions">
+            <div class="hkm-search-suggestions-header">Quick Seva Suggestions</div>
+            <a href="donate.html?search=Mangal+Aarti" class="hkm-search-suggestion-item"><span>Mangal Aarti</span><span class="hkm-search-suggestion-amt">₹ 1,100</span></a>
+            <a href="donate.html?search=Shringar+Aarti" class="hkm-search-suggestion-item"><span>Shringar Aarti</span><span class="hkm-search-suggestion-amt">₹ 2,100</span></a>
+            <a href="donate.html?search=Annadanam" class="hkm-search-suggestion-item"><span>Annadanam Seva</span><span class="hkm-search-suggestion-amt">₹ 800</span></a>
+            <a href="donate.html?search=Narasimha+Havan" class="hkm-search-suggestion-item"><span>Narasimha Havan</span><span class="hkm-search-suggestion-amt">₹ 5,100</span></a>
+            <a href="donate.html?search=Gokul+School" class="hkm-search-suggestion-item"><span>Gokul School Education</span><span class="hkm-search-suggestion-amt">₹ 11,000</span></a>
+            <a href="donate.html?search=Ekadashi" class="hkm-search-suggestion-item"><span>Ekadashi Bhog Seva</span><span class="hkm-search-suggestion-amt">₹ 2,100</span></a>
+          </div>
+        </div>
+        <div class="hkm-mandir-graphic">
+          <img src="images/mandir_colored.png" alt="Hare Krishna Mandir Cutout">
+        </div>
+        <a href="donate.html" class="hkm-donate-orange-btn">
+          DONATE NOW<br>SAVE TAX (80G)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <!-- Reference 2 Breadcrumb Navigation Bar -->
+  <div class="page-breadcrumb-banner">
+    <div class="container custom__container">
+      <div class="row">
+        <div class="col-12">
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li class="breadcrumb-sep">»</li>
+            <li><a href="index.html#festivals-section">FESTIVALS</a></li>
+            <li class="breadcrumb-sep">»</li>
+            <li class="breadcrumb-current">GITA-DAAN MAHOTSAV</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Banner Image -->
+  <section class="pt-4 pb-2 bg-light">
+    <div class="container">
+      <div class="gita-hero-banner mb-4">
+        <img src="images/gita-jayanti-hero.png" alt="Gita Jayanti Hero Banner" class="img-fluid w-100">
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Narrative Section -->
+  <section class="section-padding bg-light pt-2">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Left Column: Gita Jayanti Significance (7 Cols) -->
+        <div class="col-lg-7">
+          <div class="pe-lg-3">
+            <span class="subtitle-two d-block mb-1">Auspicious Gita Jayanti</span>
+            <h2 class="section-title text-start mb-3">The Matchless Gift of Transcendental Knowledge</h2>
+            
+            <p class="lead text-dark">The <strong>Bhagavad Gita</strong> is the very essence of Vedic wisdom, spoken directly by the Supreme Personality of Godhead, <strong>Lord Sri Krishna</strong>, to His dear friend and disciple Arjuna on the battlefield of Kurukshetra over 5,000 years ago.</p>
+
+            <p>His divine message holds the supreme key to ending all of life’s misgivings and reveals the secret to an existence of eternal happiness, spiritual satisfaction, fulfillment, and self-discovery.</p>
+
+            <p>His Divine Grace <strong>A.C. Bhaktivedanta Swami Prabhupada</strong>, the Founder-Acharya of the worldwide Hare Krishna movement, presented <em>Bhagavad Gita As It Is</em> in scholarly yet accessible language with original Sanskrit texts, transliterations, word-for-word meanings, and authorized purports. Today, it stands as the most revered, translated, and widely read version of the Bhagavad Gita worldwide.</p>
+
+            <!-- Sacred Shloka Box from Padma Purana -->
+            <div class="shloka-box">
+              <div class="text-uppercase fw-bold text-danger small mb-2"><i class="fas fa-om me-1"></i> From Gita Mahatmya &bull; Padma Purana</div>
+              <div class="shloka-sanskrit">
+                śata pustaka dānaṁca, gītāyāḥ prakaroti yaḥ ।<br>
+                sa yāti brahma-sadanaṁ, punar-āvrtti durlabham ॥
+              </div>
+              <div class="shloka-translation">
+                "One who donates in charity one hundred copies of the Bhagavad Gita as Gita Daan attains to the eternal plane of the Absolute, wherefrom rebirth in the material world is rarely encountered."
+              </div>
+            </div>
+
+            <div class="story-card">
+              <h3 class="fw-bold mb-3 text-danger"><i class="fas fa-bullhorn me-2 text-warning"></i> Mission: Distribute 1,00,000 Gitas in Northeast India</h3>
+              <p>On the auspicious occasion of Gita Jayanti, <strong>Hare Krishna Mandir Guwahati</strong> has undertaken the sacred mission of distributing up to <strong>1,00,000 Bhagavad Gitas</strong> and other transcendental literatures across schools, colleges, rural communities, hospitals, and households throughout Assam and Northeast India.</p>
+              
+              <div class="feature-point">
+                <i class="fas fa-check-circle"></i>
+                <div><strong>Available in Multiple Languages:</strong> Gitas are distributed in Assamese, Bengali, Hindi, and English so that every reader receives the message in their mother tongue.</div>
+              </div>
+              <div class="feature-point">
+                <i class="fas fa-check-circle"></i>
+                <div><strong>Given to Needy Students &amp; Youths:</strong> Sponsored books are presented to students, library reading rooms, and remote tribal villages completely free of cost.</div>
+              </div>
+              <div class="feature-point">
+                <i class="fas fa-check-circle"></i>
+                <div><strong>50% Tax Exemption Under Section 80(G):</strong> Every rupee you donate for Gita Daan qualifies for income tax exemption under 80G of the IT Act, 1961.</div>
+              </div>
+            </div>
+
+            <!-- Gita Quiz Registration Banner & Info -->
+            <div class="quiz-card mt-4">
+              <div class="d-flex align-items-center mb-3">
+                <div class="me-3 fs-1 text-danger"><i class="fas fa-award"></i></div>
+                <div>
+                  <h3 class="fw-bold mb-0 text-dark">Annual GITA Quiz Registration</h3>
+                  <p class="text-muted mb-0 small">Open for school students, college youths, and adults across Assam</p>
+                </div>
+              </div>
+              <p class="text-dark">To inspire the young generation to read and imbibe values from the Bhagavad Gita, Hare Krishna Mandir Guwahati organizes the annual <strong>Gita Contest</strong> with scholarships, certificates, and trophies for top performers.</p>
+              
+              <form id="quizRegForm" onsubmit="handleQuizReg(event)" class="bg-white p-3 rounded-3 shadow-sm">
+                <h5 class="fw-bold mb-3 text-danger"><i class="fas fa-user-graduate me-2"></i> Register for Gita Contest</h5>
+                <div class="row g-2 mb-2">
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold mb-1">Participant's Name *</label>
+                    <input type="text" class="form-control" id="quizName" placeholder="Full Name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold mb-1">Age / Class *</label>
+                    <input type="text" class="form-control" id="quizClass" placeholder="e.g. Class 9 / 18 years" required>
+                  </div>
+                </div>
+                <div class="row g-2 mb-2">
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold mb-1">School / College / Institution *</label>
+                    <input type="text" class="form-control" id="quizSchool" placeholder="Name of school/college" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label small fw-bold mb-1">WhatsApp Mobile *</label>
+                    <input type="tel" class="form-control" id="quizPhone" placeholder="+91 98765 43210" required>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-danger fw-bold w-100 mt-2">
+                  <i class="fas fa-paper-plane me-2"></i> Submit Free Quiz Registration
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Column: Gita Daan Sponsorship & Form (5 Cols, Sticky & Responsive) -->
+        <div class="col-lg-5" id="sponsor-gita" style="position: relative; align-self: flex-start;">
+          <div class="donation-form-wrapper sticky-top" style="top: 100px;">
+            <div class="text-center mb-3">
+              <span class="badge bg-danger text-white px-3 py-2 fw-bold text-uppercase"><i class="fas fa-book-open me-1"></i> Matchless Seva</span>
+              <h3 class="fw-bold mt-2 mb-1">Offer Gita Daan</h3>
+              <p class="small text-muted mb-0">Help distribute wisdom &bull; 50% Tax Exemption Under 80G</p>
+            </div>
+
+            <!-- Tier Cards -->
+            <label class="form-label fw-bold text-dark small text-uppercase">1. Choose Number of Gitas to Sponsor:</label>
+            <div class="row g-2 mb-3">
+              <div class="col-6">
+                <div class="gita-tier-card" onclick="selectGitaTier(300, '1 Gita Daan', this)">
+                  <div class="book-icon"><i class="fas fa-book"></i></div>
+                  <div class="amount">₹ 300</div>
+                  <div class="tier-title">1 Gita Daan</div>
+                  <div class="tier-desc">Gift 1 hardbound Gita</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="gita-tier-card" onclick="selectGitaTier(1500, '5 Gitas Daan', this)">
+                  <div class="book-icon"><i class="fas fa-book-open"></i></div>
+                  <div class="amount">₹ 1,500</div>
+                  <div class="tier-title">5 Gitas Daan</div>
+                  <div class="tier-desc">Gift 5 youth seekers</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="gita-tier-card selected" onclick="selectGitaTier(3000, '10 Gitas Daan', this)">
+                  <div class="book-icon"><i class="fas fa-layer-group"></i></div>
+                  <div class="amount">₹ 3,000</div>
+                  <div class="tier-title">10 Gitas Daan</div>
+                  <div class="tier-desc">Gift a school batch</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="gita-tier-card" onclick="selectGitaTier(7500, '25 Gitas Daan', this)">
+                  <div class="book-icon"><i class="fas fa-books"></i></div>
+                  <div class="amount">₹ 7,500</div>
+                  <div class="tier-title">25 Gitas Daan</div>
+                  <div class="tier-desc">Sponsor a classroom</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="gita-tier-card" onclick="selectGitaTier(15000, '50 Gitas Daan', this)">
+                  <div class="book-icon"><i class="fas fa-boxes"></i></div>
+                  <div class="amount">₹ 15,000</div>
+                  <div class="tier-title">50 Gitas Daan</div>
+                  <div class="tier-desc">Village distribution</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="gita-tier-card" onclick="selectGitaTier(30000, '100 Gitas Daan', this)">
+                  <div class="book-icon"><i class="fas fa-crown text-warning"></i></div>
+                  <div class="amount">₹ 30,000</div>
+                  <div class="tier-title">100 Gitas (Maha Daan)</div>
+                  <div class="tier-desc">Padma Purana Special</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Custom Amount -->
+            <div class="mb-3">
+              <label class="form-label fw-bold text-dark small text-uppercase">Or Custom Amount (₹):</label>
+              <div class="input-group">
+                <span class="input-group-text bg-light fw-bold">₹</span>
+                <input type="number" id="gitaAmount" class="form-control form-control-lg fw-bold text-danger" value="3000" min="300" step="300">
+              </div>
+            </div>
+
+            <!-- Donor Details Form -->
+            <form id="gitaDonationForm" onsubmit="handleGitaDonation(event)">
+              <div class="mb-2">
+                <label class="form-label small fw-bold mb-1">Full Name *</label>
+                <input type="text" class="form-control" id="gitaDonorName" placeholder="Your Full Name" required>
+              </div>
+              <div class="row g-2 mb-2">
+                <div class="col-6">
+                  <label class="form-label small fw-bold mb-1">Phone / WhatsApp *</label>
+                  <input type="tel" class="form-control" id="gitaDonorPhone" placeholder="+91 98765 43210" required>
+                </div>
+                <div class="col-6">
+                  <label class="form-label small fw-bold mb-1">Email Address *</label>
+                  <input type="email" class="form-control" id="gitaDonorEmail" placeholder="you@email.com" required>
+                </div>
+              </div>
+              <div class="mb-2">
+                <label class="form-label small fw-bold mb-1">PAN (For 80G Tax Exemption Certificate)</label>
+                <input type="text" class="form-control text-uppercase" id="gitaDonorPan" placeholder="ABCDE1234F" maxlength="10">
+              </div>
+              <div class="mb-3">
+                <label class="form-label small fw-bold mb-1">Address / City (Optional)</label>
+                <input type="text" class="form-control" id="gitaDonorCity" placeholder="City, State">
+              </div>
+
+              <button type="submit" class="btn w-100 py-3 text-white fw-bold shadow-sm" style="background: linear-gradient(135deg, #f5861f 0%, #d35400 100%); border: none; border-radius: 8px; font-size: 16px; letter-spacing: 0.5px; text-transform: uppercase; box-shadow: 0 4px 14px rgba(245, 134, 31, 0.4); cursor: pointer;">
+                <i class="fas fa-book-open me-2"></i> PROCEED TO PAYMENT (₹<span id="gitaBtnAmount">3,000</span>) <i class="fas fa-lock ms-1"></i>
+              </button>
+            </form>
+
+            <div class="mt-3 p-3 bg-light rounded text-center small text-muted">
+              <i class="fas fa-file-invoice-dollar text-success me-1"></i> All contributions to Hare Krishna Mandir Guwahati are 50% Tax Exempt under Section 80(G). Official 80G tax receipt will be delivered via email and WhatsApp.
+            </div>
+
+            <!-- Direct Bank NEFT / UPI Details -->
+            <div class="mt-3 text-center">
+              <a class="text-decoration-underline text-danger fw-bold small" data-bs-toggle="collapse" href="#bankCollapseGita" role="button">
+                <i class="fas fa-university me-1"></i> Prefer Direct NEFT / RTGS Bank Transfer or UPI?
+              </a>
+              <div class="collapse mt-2" id="bankCollapseGita">
+                <div class="card card-body text-start small bg-white border-warning">
+                  <p class="mb-1"><strong>Account Name:</strong> Hare Krishna Mandir</p>
+                  <p class="mb-1"><strong>Bank:</strong> State Bank of India (SBI)</p>
+                  <p class="mb-1"><strong>Branch:</strong> North Guwahati (07722)</p>
+                  <p class="mb-1"><strong>Account No:</strong> 39682701804</p>
+                  <p class="mb-1"><strong>IFSC Code:</strong> SBIN0007722</p>
+                  <p class="mb-0"><strong>UPI ID:</strong> hkmguwahati@sbi</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Respected Contributors Section -->
+      <div class="mt-5 pt-4 border-top">
+        <div class="text-center mb-4">
+          <span class="subtitle-two d-block mb-1">Gita Daan Patrons</span>
+          <h2 class="section-title respected-contributors-title mb-2">Respected Contributors &bull; Gita Daan Seva</h2>
+          <p class="text-muted">Heartfelt blessings and gratitude to all donors spreading Sri Krishna's words across the world.</p>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-lg-3 col-md-6">
+            <div class="p-3 bg-white rounded-3 shadow-sm border text-center">
+              <div class="text-danger fs-3 mb-2"><i class="fas fa-user-circle"></i></div>
+              <h5 class="fw-bold mb-1">PUJA BANGJANG</h5>
+              <div class="text-danger fw-bold fs-5">₹ 1,500.00</div>
+              <span class="badge bg-light text-muted mt-1">5 Gitas Sponsored</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="p-3 bg-white rounded-3 shadow-sm border text-center">
+              <div class="text-danger fs-3 mb-2"><i class="fas fa-user-circle"></i></div>
+              <h5 class="fw-bold mb-1">Biplob Sharma</h5>
+              <div class="text-danger fw-bold fs-5">₹ 30,000.00</div>
+              <span class="badge bg-light text-muted mt-1">100 Gitas (Padma Purana Merit)</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="p-3 bg-white rounded-3 shadow-sm border text-center">
+              <div class="text-danger fs-3 mb-2"><i class="fas fa-user-circle"></i></div>
+              <h5 class="fw-bold mb-1">Ranu Das</h5>
+              <div class="text-danger fw-bold fs-5">₹ 3,000.00</div>
+              <span class="badge bg-light text-muted mt-1">10 Gitas Sponsored</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="p-3 bg-white rounded-3 shadow-sm border text-center">
+              <div class="text-danger fs-3 mb-2"><i class="fas fa-user-circle"></i></div>
+              <h5 class="fw-bold mb-1">Manjita Daimary Rabha</h5>
+              <div class="text-danger fw-bold fs-5">₹ 7,500.00</div>
+              <span class="badge bg-light text-muted mt-1">25 Gitas Sponsored</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <!-- ========================================================
+       SUBSCRIBE / NEWSLETTER AREA (Reference 2 & Reference 3)
+       ======================================================== -->
+    <!-- Thin Divider Line directly above Newsletter (as seen in Reference 3) -->
+  <div class="container my-4">
+    <hr style="border: 0; border-top: 1px solid #d5d5d5; margin: 0; opacity: 1;">
+  </div>
+
+  <div class="subscribe__area">
+    <div class="container">
+      <div class="row align-items-center subscribe__area-bg">
+        <div class="col-xl-5 col-lg-5 mb-4 mb-lg-0">
+          <div class="subscribe__area-left">
+            <h2>Stay Connected</h2>
+            <div class="subscribe__area-left-notification">
+              <h6>Get All Notifications</h6>
+              <div class="subscribe__area-left-notification-icon">
+                <i class="fas fa-bell"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-7 col-lg-7">
+          <div class="subscribe__area-form">
+            <form onsubmit="event.preventDefault(); alert('Hare Krishna! Thank you for subscribing to HKM Guwahati notifications.'); this.reset();">
+              <div class="input-group">
+                <input type="email" class="form-control" placeholder="Enter Your Email Address..." required>
+                <button class="btn" type="submit">Subscribe Now</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Subscribe Area End -->
+
+  <!-- ========================================================
+       FOOTER AREA (Exact Honeycomb Background & Layout from Reference 1)
+       ======================================================== -->
+  <footer class="footer__two padding-top-none">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Col 1: Srila Prabhupada & Mission -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget">
+            <div class="footer__two-widget-about">
+              <a href="srila-prabhupada.html">
+                <img src="images/Prabhupada-Rund-pzyy29je2ohz2m1a4n34kusq01lsw7jgih7wkwe1fc.png" alt="Srila Prabhupada">
+              </a>
+              <p>His Divine Grace<br>A.C. Bhaktivedanta Swami Prabhupada<br>Founder- Acharya of the world wide Hare<br>Krishna Movement</p>
+              <div class="footer__two-widget-about-social">
+                <ul>
+                  <li><a href="https://www.facebook.com/HarekrishnamandirGuwahati" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                  <li><a href="https://www.instagram.com/hkm_guwahati/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a></li>
+                  <li><a href="https://x.com/HKM_Guwahati" target="_blank" title="X / Twitter"><i class="fab fa-x-twitter"></i></a></li>
+                  <li><a href="https://www.youtube.com/@HKMGuwahati" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 2: Reach Us -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget footer-border">
+            <h4>Reach Us</h4>
+            <div class="footer__two-widget-location">
+              <h6>Address</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-map-pin"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="contact-us.html">Hare Krishna Mandir Marg,<br>Ghorajan, Near IIT Guwahati,<br>North Guwahati, Assam, India.<br>PIN-781031.</a>
+                </div>
+              </div>
+
+              <h6>Reception Desk</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="tel:+917099039770">+91 7099039770</a>
+                  <a href="tel:+919678007305">+91 9678007305</a>
+                </div>
+              </div>
+
+              <h6>E-Mail</h6>
+              <div class="footer__two-widget-location-item">
+                <div class="footer__two-widget-location-item-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="footer__two-widget-location-item-info">
+                  <a href="mailto:Info@Hkmguwahati.Org">Info@Hkmguwahati.Org</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 3: Recent Donors Timeline -->
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget footer-border">
+            <h4>Recent Donors</h4>
+            <div class="donors-timeline">
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">Manjita Daimary Rabha Donated <span class="donors-timeline-amount">&#8377;1,100.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">PUJA BANGJANG Donated <span class="donors-timeline-amount">&#8377;510.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+              <div class="donors-timeline-item">
+                <div class="donors-timeline-title">Anonymous Donated <span class="donors-timeline-amount">&#8377;501.00</span></div>
+                <div class="donors-timeline-time">3 Days Ago</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="copyright__two">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-12">
+            <span><strong><span>Copyright 2024 - All Rights Reserved. |</span></strong></span>
+            <strong><a href="contact-us.html">Privacy Policy</a></strong>
+            <span><strong><span>| <a href="contact-us.html">Terms &amp; Conditions</a> | <a href="sevas.html">Refund Policy</a> | <a href="contact-us.html#faq">FAQs</a></span></strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    
+  </div>
+  </div>
+
+  <!-- Floating WhatsApp with Red Badge 1 (Positioned Bottom Left as in Image 1) -->
+  <div class="floating-whatsapp-container">
+    <a href="https://wa.me/917099039770?text=Hare%20Krishna!%20I%20would%20like%20to%20know%20more%20about%20HKM%20Guwahati%20services." class="floating-whatsapp-btn" target="_blank" title="WhatsApp Chat">
+      <i class="fab fa-whatsapp"></i>
+      <span class="floating-whatsapp-badge">1</span>
+    </a>
+  </div>
+
+  <!-- Scroll Top Button (Golden Circle Outline as in Image 1) -->
+  <a href="#top" class="scroll-top-round" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </a> class="main-footer footer__two padding-top-none">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget">
+            <h5 class="text-white mb-3 fw-bold">HARE KRISHNA MANDIR</h5>
+            <p class="small text-muted mb-2"><i class="fas fa-map-marker-alt text-warning me-2"></i> Charaimari, North Guwahati, Kamrup, Assam - 781030</p>
+            <p class="small text-muted mb-2"><i class="fas fa-phone-alt text-warning me-2"></i> +91 7099039770 / +91 9678007305</p>
+            <p class="small text-muted mb-3"><i class="fas fa-envelope text-warning me-2"></i> info@hkmguwahati.org</p>
+            <div class="footer-social-links mt-2">
+              <a href="https://www.facebook.com/HarekrishnamandirGuwahati" target="_blank" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/hkm_guwahati/" target="_blank" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.youtube.com/@HKMGuwahati" target="_blank" class="text-white me-3"><i class="fab fa-youtube"></i></a>
+              <a href="https://wa.me/917099039770" target="_blank" class="text-white"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget footer-border">
+            <h5 class="text-white mb-3 fw-bold">Quick Links</h5>
+            <ul class="list-unstyled small text-muted">
+              <li class="mb-1"><a href="index.html" class="text-muted">&bull; Home</a></li>
+              <li class="mb-1"><a href="about-us.html" class="text-muted">&bull; About Us</a></li>
+              <li class="mb-1"><a href="pure-for-cure.html" class="text-muted">&bull; Pure for Cure</a></li>
+              <li class="mb-1"><a href="sevas.html" class="text-muted">&bull; Sevas &amp; 80G Tax Benefit</a></li>
+              <li class="mb-1"><a href="deepotsava.html" class="text-muted">&bull; Kartika Deepotsava</a></li>
+              <li class="mb-1"><a href="gita-daan.html" class="text-muted">&bull; Gita Daan Mahotsav</a></li>
+              <li class="mb-1"><a href="contact-us.html" class="text-muted">&bull; Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="footer__two-widget footer-border">
+            <h5 class="text-white mb-3 fw-bold">Recent Donors</h5>
+            <div class="donor-ticker small text-muted">
+              <p class="mb-2"><strong class="text-warning">PUJA BANGJANG</strong> donated ₹500.00 <span class="badge bg-secondary ms-1">3 days ago</span></p>
+              <p class="mb-2"><strong class="text-warning">Ranu Das</strong> donated ₹501.00 <span class="badge bg-secondary ms-1">2 weeks ago</span></p>
+              <p class="mb-2"><strong class="text-warning">Manjita Daimary Rabha</strong> donated ₹1,100.00 (Annadanam)</p>
+              <p class="mb-0"><strong class="text-warning">Biplob Sharma</strong> donated ₹5,000.00 (Brick Seva)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom mt-4 pt-3 border-top border-secondary text-center small text-muted">
+        <p class="mb-0">&copy; 2026 Hare Krishna Mandir Guwahati. All Rights Reserved. Exempt under 80(G).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    var currentGitaTierTitle = '10 Gitas Daan';
+
+    function selectGitaTier(amount, title, cardEl) {
+      currentGitaTierTitle = title || (amount + ' Gita Daan');
+      document.querySelectorAll('.gita-tier-card').forEach(function(el) { el.classList.remove('selected'); });
+      if (cardEl) {
+        cardEl.classList.add('selected');
+      } else if (window.event && (window.event.currentTarget || window.event.target)) {
+        var t = (window.event.currentTarget || window.event.target).closest('.gita-tier-card');
+        if (t) t.classList.add('selected');
+      }
+      document.getElementById('gitaAmount').value = amount;
+      document.getElementById('gitaBtnAmount').innerText = Number(amount).toLocaleString('en-IN');
+    }
+
+    document.getElementById('gitaAmount').addEventListener('input', function() {
+      var val = Number(this.value) || 0;
+      currentGitaTierTitle = 'Custom Gita Daan (₹ ' + val.toLocaleString('en-IN') + ')';
+      document.getElementById('gitaBtnAmount').innerText = val.toLocaleString('en-IN');
+      document.querySelectorAll('.gita-tier-card').forEach(el => el.classList.remove('selected'));
+    });
+
+    function handleGitaDonation(e) {
+      e.preventDefault();
+      var amount = parseFloat(document.getElementById('gitaAmount').value);
+      var name = document.getElementById('gitaDonorName').value.trim();
+      var phone = document.getElementById('gitaDonorPhone').value.trim();
+      var email = document.getElementById('gitaDonorEmail').value.trim();
+      var pan = document.getElementById('gitaDonorPan') ? document.getElementById('gitaDonorPan').value.trim() : '';
+      var city = document.getElementById('gitaDonorCity') ? document.getElementById('gitaDonorCity').value.trim() : '';
+      var fullAddress = city;
+      if (pan) fullAddress = fullAddress ? (fullAddress + ' | PAN: ' + pan) : ('PAN: ' + pan);
+
+      if (!name) { alert('Please enter your full name.'); return false; }
+      if (!phone || phone.length < 10) { alert('Please enter a valid 10-digit mobile number.'); return false; }
+      if (!email) { alert('Please enter your email address.'); return false; }
+      if (!amount || amount < 10) { alert('Please enter a valid donation amount.'); return false; }
+
+      if (typeof triggerRazorpayCheckout === 'function') {
+        triggerRazorpayCheckout({
+          name: name,
+          email: email,
+          contact: phone,
+          address: fullAddress,
+          amount: amount,
+          seva: 'Gita Daan - ' + currentGitaTierTitle
+        });
+      } else {
+        alert('Proceeding to Razorpay payment gateway...');
+      }
+      return false;
+    }
+
+    function handleQuizReg(e) {
+      e.preventDefault();
+      var name = document.getElementById('quizName').value;
+      var school = document.getElementById('quizSchool').value;
+      alert("Hare Krishna, " + name + "! You have successfully registered for the annual Gita Contest from " + school + ".\n\nOur education team will contact you via WhatsApp with your contest roll number and study material!");
+      document.getElementById('quizRegForm').reset();
+    }
+  </script>
+      <!-- Live Donation Modal (Reference 1 Style with 80G Tax Exemption & Razorpay Integration) -->
+  <div class="modal fade" id="liveDonationModal" tabindex="-1" aria-labelledby="liveDonationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 480px; margin: 1.75rem auto;">
+      <div class="modal-content border-0 shadow-lg position-relative" style="border-radius: 16px; overflow: hidden; background: #ffffff;">
+        
+        <!-- Top Saffron/Orange Solid Header (Reference 1) -->
+        <div class="modal-header px-4 py-3 border-0 d-flex align-items-center justify-content-between" style="background: linear-gradient(135deg, #f5861f 0%, #d35400 100%);">
+          <div class="d-flex align-items-center gap-2">
+            <i class="fas fa-hand-holding-heart" style="color: #ffffff; font-size: 22px;"></i>
+            <h5 class="modal-title fw-bold text-white mb-0" id="liveDonationModalLabel" style="font-size: 19px; letter-spacing: 0.3px;">
+              Support Temple Sevas (80G Tax Free)
+            </h5>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" onclick="closeHkmDonationModal()" style="filter: brightness(0) invert(1); opacity: 0.9; cursor: pointer;"></button>
+        </div>
+
+        <div class="modal-body p-4 bg-white">
+          <!-- 80G Tax Exemption Notice Box -->
+          <div style="background: #fff8ec; border: 1px solid #ffd8a8; border-radius: 8px; padding: 12px 16px; margin-bottom: 20px; font-size: 13.5px; color: #a34e00; display: flex; align-items: center; gap: 10px;">
+            <i class="fas fa-certificate" style="color: #d9480f; font-size: 16px; flex-shrink: 0;"></i>
+            <div style="line-height: 1.45;">
+              <strong style="color: #c92a2a;">80G Tax Exemption:</strong> All donations are tax exempted under Section 80G of IT Act, 1961.
+            </div>
+          </div>
+
+          <form id="hkmDonationModalForm" onsubmit="return handleOverlayDonationSubmit(event);">
+            <!-- Select Seva / Cause -->
+            <div class="mb-3">
+              <label for="hkmModalSeva" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Select Seva / Cause <span class="text-danger">*</span>
+              </label>
+              <select class="form-select form-control" id="hkmModalSeva" onchange="handleModalSevaChange(this.value);" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px; color: #212529; font-weight: 500;">
+                  <option value="Mangal Aarti" data-amt="1100">Mangal Aarti (₹ 1,100)</option>
+                  <option value="Shringar Aarti" data-amt="2100">Shringar Aarti (₹ 2,100)</option>
+                  <option value="Bhog Aarti" data-amt="5100">Bhog Aarti (₹ 5,100)</option>
+                  <option value="Sandhya Aarti" data-amt="11000">Sandhya Aarti (₹ 11,000)</option>
+                  <option value="Palaki Seva" data-amt="2500">Palaki Seva (₹ 2,500)</option>
+                </select>
+            </div>
+
+            <!-- Full Name -->
+            <div class="mb-3">
+              <label for="hkmModalDonorName" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Full Name <span class="text-danger">*</span>
+              </label>
+              <input type="text" class="form-control" id="hkmModalDonorName" placeholder="Enter your full name" required style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px;">
+            </div>
+
+            <!-- Email & Contact Number in 2 Columns -->
+            <div class="row g-2 mb-3">
+              <div class="col-6">
+                <label for="hkmModalDonorEmail" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                  Email Address <span class="text-danger">*</span>
+                </label>
+                <input type="email" class="form-control" id="hkmModalDonorEmail" placeholder="name@example.com" required style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14px;">
+              </div>
+              <div class="col-6">
+                <label for="hkmModalDonorContact" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                  Contact Number <span class="text-danger">*</span>
+                </label>
+                <input type="tel" class="form-control" id="hkmModalDonorContact" placeholder="10-digit mobile" required pattern="[0-9]{10}" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14px;">
+              </div>
+            </div>
+
+            <!-- Address (Optional) -->
+            <div class="mb-3">
+              <label for="hkmModalDonorAddress" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Address <span class="text-muted fw-normal">(Optional, for 80G Tax Receipt)</span>
+              </label>
+              <input type="text" class="form-control" id="hkmModalDonorAddress" placeholder="Your residential / city address" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px;">
+            </div>
+
+            <!-- Donation Amount: 5001, 11000, 21000, Custom Amount -->
+            <div class="mb-3">
+              <label for="hkmModalAmountSelect" class="form-label text-dark fw-bold mb-1" style="font-size: 13.5px;">
+                Donation Amount <span class="text-danger">*</span>
+              </label>
+              <select class="form-select form-control" id="hkmModalAmountSelect" onchange="toggleCustomAmountInput(this.value, 'hkmModalCustomAmountWrap')" style="height: 48px; border-radius: 8px; border: 1.5px solid #ced4da; font-size: 14.5px; color: #212529; font-weight: 600;">
+                <option value="5001">₹ 5,001</option>
+                <option value="11000">₹ 11,000</option>
+                <option value="21000">₹ 21,000</option>
+                <option value="custom">Custom Amount</option>
+              </select>
+              <div id="hkmModalCustomAmountWrap" class="mt-2" style="display: none;">
+                <div class="input-group">
+                  <span class="input-group-text bg-white fw-bold" style="border: 1.5px solid #ced4da; border-right: none; border-radius: 8px 0 0 8px;">₹</span>
+                  <input type="number" class="form-control" id="hkmModalCustomAmount" placeholder="Enter custom amount in ₹" value="" min="10" step="1" style="height: 48px; border: 1.5px solid #ced4da; border-left: none; border-radius: 0 8px 8px 0; font-size: 14.5px;">
+                </div>
+              </div>
+            </div>
+
+            <!-- CTA Button -->
+            <button type="submit" class="btn w-100 py-3 mt-3 text-white fw-bold" id="hkmModalPayBtn" style="background: linear-gradient(135deg, #f5861f 0%, #d35400 100%); border: none; border-radius: 8px; font-size: 16px; letter-spacing: 0.5px; text-transform: uppercase; box-shadow: 0 4px 14px rgba(245, 134, 31, 0.4); cursor: pointer;">
+              PROCEED TO PAYMENT <i class="fas fa-lock ms-2" style="margin-left: 6px;"></i>
+            </button>
+
+            <!-- Bottom Security Assurance -->
+            <div class="text-center mt-3" style="font-size: 12.5px; color: #6c757d;">
+              <i class="fas fa-shield-alt text-success me-1" style="color: #28a745; margin-right: 4px;"></i> Secured 256-Bit SSL Payment via Razorpay
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Razorpay Official Checkout SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="js/custom.js?v=20261126e"></script>
+<!-- jsPDF for donation receipt generation -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/receipt-emailer.js"></script></body>
+</html>

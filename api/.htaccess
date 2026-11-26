@@ -1,0 +1,9 @@
+# Protect the api/ directory
+# Deny direct browser access to config files
+<Files "smtp-config.php">
+  Order allow,deny
+  Deny from all
+</Files>
+
+# Allow PHP files to run
+Options -Indexes

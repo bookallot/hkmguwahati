@@ -1,0 +1,164 @@
+
+==================== SECTION 1 ====================
+<div class="elementor-container elementor-column-gap-default sp-e95">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a298d48 sp-e96">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e97">
+					<div class="elementor-background-overlay sp-e98"></div>
+						<div class="elementor-element elementor-element-2e0f73f elementor-align-center elementor-widget elementor-widget-breadcrumbs sp-e99">
+				<div class="elementor-widget-container sp-e100">
+					<nav id="breadcrumbs" class="sp-e101"><span class="sp-e102"><span class="sp-e102"><a href="https://hkmguwahati.org/" class="sp-e103">Home</a></span> » <span class="breadcrumb_last sp-e102" aria-current="page">SRILA PRABHUPADA</span></span></nav>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+
+==================== SECTION 2 ====================
+<div class="elementor-container elementor-column-gap-default sp-e105">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3381691 sp-e106">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e107">
+						<div class="elementor-element elementor-element-636b4e7 elementor-widget elementor-widget-section-title sp-e108">
+				<div class="elementor-widget-container sp-e109">
+					        
+        
+                    <div class="team__area-title t-center sp-e110">
+                <span class="subtitle-three sp-e111">Get to know Our Acharya</span>
+                <h2 class="sp-e112">His Divine Grace Vishwaguru</h2>
+            </div>
+        
+        				</div>
+				</div>
+				<div class="elementor-element elementor-element-bedf832 elementor-widget elementor-widget-heading sp-e113">
+				<div class="elementor-widget-container sp-e114">
+					<h2 class="elementor-heading-title elementor-size-default sp-e115">A. C. Bhaktivedanta Swami Prabhupada</h2>				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+
+==================== SECTION 3 ====================
+<div class="elementor-container elementor-column-gap-default sp-e117">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-771a1c1 sp-e118">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e119">
+						<div class="elementor-element elementor-element-5ebf03d elementor-widget elementor-widget-text-editor sp-e120">
+				<div class="elementor-widget-container sp-e121">
+									<p class="sp-e122">Krishna in Bhagvad Gita says whenever there is decline in religion He appears in every Yuga to re-establish the principles of ‘DHARMA’. And sometimes He sends His representative or ambassador to fulfill his objective.<br class="sp-e123">About 500 years ago when Krishna appeared in Kali Yuga as Chaitanya Mahaprabhu, His chief objective was to deliver the fallen souls by propagating His holy name. He established Sankirtan &amp; the chanting of Hare Krishna Mahamantra as the Yugadharma of this Yuga .&nbsp;He declared that the chanting of His holy names would spread beyond the shores of India to every town and village in the world.</p><p class="sp-e124"><strong class="sp-e125"><em class="sp-e126">“pṛthivīte āche yata nagarādi grāma sarvatra pracāra haibe mora nām”&nbsp;</em></strong><em class="sp-e127">– ‘In every town and village, the chanting of My name will be heard.’</em></p><p class="sp-e128">He predicted that His commander-in-chief would appear to accomplish this mission. And Prabhupad appeared to fulfill this prophecy.</p><p class="sp-e124">Srila Prabhupada is the 32nd spiritual master descending in the glorious ‘Brahma Madhva Gaudiya Sampradaya’, which begins from Lord Krishna Himself.</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-e134a58 sp-e129">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e130">
+						<div class="elementor-element elementor-element-51bbb22 elementor-widget elementor-widget-image sp-e131">
+				<div class="elementor-widget-container sp-e132">
+															<img decoding="async" src="https://hkmguwahati.org/wp-content/uploads/2021/04/s03-srila-prabhupada-books.jpg" title="s03-srila-prabhupada-books" alt="s03-srila-prabhupada-books" loading="lazy" class="sp-e133" width="355" height="266">															</div>
+				</div>
+					</div>
+		</div>
+					</div>
+
+==================== SECTION 4 ====================
+<div class="elementor-container elementor-column-gap-default sp-e135">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1bc9b3a sp-e136">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e137">
+						<div class="elementor-element elementor-element-5799257 elementor-widget elementor-widget-text-editor sp-e138">
+				<div class="elementor-widget-container sp-e139">
+									<p class="sp-e140">Srila Prabhupada was born on 1<sup class="sp-e141">st</sup>&nbsp;September, 1896 in Calcutta Known as Abhay Charan. He was educated at the&nbsp;<a href="https://en.wikipedia.org/wiki/Scottish_Church_College" class="sp-e142">Scottish Church College</a>. While working at a small&nbsp;<a href="https://en.wikipedia.org/wiki/Pharmaceutical" class="sp-e142">pharmaceutical</a>&nbsp;business,&nbsp;he met and became a follower of&nbsp;<a href="https://en.wikipedia.org/wiki/Bhaktisiddhanta_Sarasvati" class="sp-e142">Bhaktisiddhanta Sarasvati</a>. In 1950, at the age of 54, he left his family to become a&nbsp;<a href="https://en.wikipedia.org/wiki/Sannyasa" class="sp-e142"><em class="sp-e143">sannyasi</em></a>&nbsp;and started writing commentaries on Vaishnava scriptures. Later it was instruction of his spiritual master Srila Bhaktisiddhant Sarasvati Thakur to ‘Preach Krishna consciousness to the English speaking world.’ Srila Prabhupada took these instructions as his life and soul.</p><p class="sp-e140">At the age of 69 Srila Prabhupada set out to America in 1965 and established the International Society for Krishna Consciousness. He travelled around the world fourteen times, established more than 100 temples of Krishna and initiated more than 10000 disciples into Krishna consciousness.&nbsp;To revive the Krishna conscious tradition, he envisioned God-centered self-sufficient farm communities based on the principles of Simple Living, High Thinking. In 1972, he started a gurukul in Dallas, Texas – an educational institution set up according to the traditional Vedic model. He established more than 108 temples and instructed his disciples that no one should go hungry within a 10 mile radius of an ISKCON temple.</p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+
+==================== SECTION 5 ====================
+<div class="elementor-container elementor-column-gap-default sp-e145">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-14b8bba sp-e146">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e147">
+						<div class="elementor-element elementor-element-3bb4ac0 elementor-widget elementor-widget-text-editor sp-e148">
+				<div class="elementor-widget-container sp-e149">
+									<p class="sp-e150"><strong class="sp-e151">Srila Prabhupada brought the Hare Krishna Movement to the public eye by:</strong></p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+
+==================== SECTION 6 ====================
+<div class="elementor-container elementor-column-gap-default sp-e153">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0394f2f sp-e154">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e155">
+						<div class="elementor-element elementor-element-8a2239e elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list sp-e156">
+				<div class="elementor-widget-container sp-e157">
+							<ul class="elementor-icon-list-items sp-e158">
+							<li class="elementor-icon-list-item sp-e159">
+											<span class="elementor-icon-list-icon sp-e160">
+							<i aria-hidden="true" class="fas fa-chevron-right sp-e161"></i>						</span>
+										<span class="elementor-icon-list-text sp-e162">chanting in the parks</span>
+									</li>
+								<li class="elementor-icon-list-item sp-e159">
+											<span class="elementor-icon-list-icon sp-e160">
+							<i aria-hidden="true" class="fas fa-chevron-right sp-e161"></i>						</span>
+										<span class="elementor-icon-list-text sp-e163">Distributing the Back to Godhead Magazine</span>
+									</li>
+								<li class="elementor-icon-list-item sp-e159">
+											<span class="elementor-icon-list-icon sp-e160">
+							<i aria-hidden="true" class="fas fa-chevron-right sp-e161"></i>						</span>
+										<span class="elementor-icon-list-text sp-e164">conducting love feasts</span>
+									</li>
+								<li class="elementor-icon-list-item sp-e159">
+											<span class="elementor-icon-list-icon sp-e160">
+							<i aria-hidden="true" class="fas fa-chevron-right sp-e161"></i>						</span>
+										<span class="elementor-icon-list-text sp-e165">delivering lectures from the Bhagavad-gita and Srimad Bhagavatam in a rented store-front</span>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+
+==================== SECTION 7 ====================
+<div class="elementor-container elementor-column-gap-default sp-e167">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-2b6e8e8 sp-e168">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e169">
+						<div class="elementor-element elementor-element-1a1f969 elementor-widget elementor-widget-text-editor sp-e170">
+				<div class="elementor-widget-container sp-e171">
+									<p class="sp-e172">Srila Prabhupada’s most significant contributions, perhaps, are his books. He authored over 70 volumes on the Krishna tradition, which are highly respected by scholars for their authority, depth, fidelity to the tradition, and clarity. Several of his works are used as textbooks in numerous college courses. His writings have been translated into 76 languages. His most prominent works include:</p><p class="sp-e173"><strong class="sp-e125">Bhagavad-gita As It Is, the 30-volume Srimad-Bhagavatam, and the 17-volume Sri Caitanya-caritamrita.</strong></p><p class="sp-e173">These books are translated in most of the major languages and are widely distributed across the world.&nbsp;These books have changed the lives of millions.</p><p class="sp-e174">According to Srila Prabhupada, Krishna Consciousness is not an arm-chair philosophy or a part-time religion; it is a way of life. He presented the philosophy of Krishna Consciousness very extensively in his books and we request everyone to make it a habit to read Srila Prabhupada’s books and be benefited by them.</p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+
+==================== SECTION 8 ====================
+<div class="elementor-container elementor-column-gap-no sp-e176">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-d57ea4b sp-e177">
+			<div class="elementor-widget-wrap elementor-element-populated sp-e178">
+						<div class="elementor-element elementor-element-a4dff7e elementor-widget elementor-widget-cta sp-e179">
+				<div class="elementor-widget-container sp-e180">
+					        
+                    <div class="solution__area section-padding sp-e181" style="background-image: url(&quot;https://demo.webxindia.com/hkmg/wp-content/uploads/2021/04/Srila-Prabhupada.jpg&quot;)">
+                <div class="container sp-e182">
+                    <div class="row align-items-center sp-e183">
+                        <div class="col-xl-9 sp-e184">
+                            <div class="solution__area-title sp-e185">
+                                <span class="subtitle-two sp-e186">A Brief Biography</span>
+                                <h1 class="sp-e187">Discover the Inspiring Journey of Srila Prabhupada: A Brief Biography</h1>
+                                                                    <a class="btn-five sp-e188" href="https://www.youtube.com/watch?v=EtWO3eghiOM">Watch Now<i class="far fa-chevron-double-right sp-e83"></i></a>
+                                                            </div>
+                        </div>
+                        <div class="col-xl-3 sp-e189">
+                            <div class="solution__area-right sp-e190">
+                                <div class="solution__area-right-video sp-e191">
+                                    <div class="solution__area-right-icon video video-pulse sp-e192">
+                                        <a class="video-popup sp-e193" href="https://www.youtube.com/watch?v=EtWO3eghiOM"><i class="fal fa-play sp-e194"></i></a>
+                                    </div>
+                                    <h6 class="sp-e195">Watch The Biography Video</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        
+        				</div>
+				</div>
+					</div>
+		</div>
+					</div>
