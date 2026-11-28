@@ -1,3 +1,63 @@
+# ============================================================
+# HKM Guwahati Website — .gitignore
+# Keeps secrets, credentials, and dev junk out of the repo
+# ============================================================
+
+# ── Secrets & Credentials (NEVER commit these) ───────────────
 .env
 .env.local
+.env.production
+.env.staging
+api/smtp-config.php          # Contains Hostinger SMTP password
+js/emailjs-config.js         # Contains EmailJS public key
+
+# ── Node / npm ───────────────────────────────────────────────
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ── macOS system files ────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Windows system files ──────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ── Editor / IDE files ────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Scratch / temp dev files ──────────────────────────────────
+scratch/
+*.tmp
+*.bak
+*.orig
+
+# ── Build / compiled output ───────────────────────────────────
+dist/
+build/
+*.min.js.map
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── PHP specific ──────────────────────────────────────────────
+# Composer vendor folder (not used here, but just in case)
+vendor/
+
+# ── ZIP / archive files (large, shouldn't be in repo) ─────────
+elementor.zip
+*.zip
+*.tar.gz
+*.rar
