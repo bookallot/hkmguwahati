@@ -61,3 +61,5 @@ elementor.zip
 *.zip
 *.tar.gz
 *.rar
+
+js/firebase-config.js
