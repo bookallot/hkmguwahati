@@ -13,7 +13,7 @@
 
 return [
     // ── SMTP Server Settings ───────────────────────────────────────────────
-    'smtp_host'       => 'mail.hostinger.com',
+    'smtp_host'       => 'smtp.hostinger.com',
     'smtp_port'       => 465,                   // 465 = SSL | 587 = TLS
     'smtp_encryption' => 'ssl',
     'smtp_username'   => 'info@hkmguwahati.org',

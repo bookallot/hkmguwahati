@@ -31,8 +31,9 @@
     lightBg:      [255, 248, 240]
   };
 
-  // PHP endpoint (relative path — works wherever the site is hosted)
-  var RECEIPT_ENDPOINT = 'api/send-receipt.php';
+  // PHP endpoint (smart resolver: uses live Hostinger backend if on workers.dev or local)
+  var isHkmLive = typeof window !== 'undefined' && window.location.hostname.indexOf('hkmguwahati.org') !== -1;
+  var RECEIPT_ENDPOINT = isHkmLive ? 'api/send-receipt.php' : 'https://hkmguwahati.org/api/send-receipt.php';
 
   /* ─── Helpers ─────────────────────────────────────────────────────────── */
   function padZero(n) { return n < 10 ? '0' + n : '' + n; }
