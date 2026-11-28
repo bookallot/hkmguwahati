@@ -1,0 +1,8 @@
+.git
+.github
+scratch
+node_modules
+*.zip
+api/smtp-config.php
+.env*
+wrangler.toml
