@@ -1,9 +1,17 @@
-# Protect the api/ directory
-# Deny direct browser access to config files
-<Files "smtp-config.php">
-  Order allow,deny
-  Deny from all
-</Files>
+# ============================================================
+# Security Protection for api/
+# ============================================================
 
-# Allow PHP files to run
+# Deny direct browser access to all config & secret files
+<FilesMatch "^(smtp-config\.php|\.env.*|\.git.*)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Disable directory listing
 Options -Indexes
