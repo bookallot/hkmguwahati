@@ -1158,8 +1158,10 @@ function initHkmMobileNav() {
   var headerRight = document.querySelector('.hkm-header-right');
   var navMenu = document.querySelector('.hkm-nav-menu');
 
+  if (!navMenu) return;
+
   // 1. Ensure BOOKS link is in nav menu if missing
-  if (navMenu && !navMenu.querySelector('a[href*="books"]')) {
+  if (!navMenu.querySelector('a[href*="books"]')) {
     var homeLi = navMenu.querySelector('li');
     var booksLi = document.createElement('li');
     booksLi.className = 'hkm-nav-books-item';
@@ -1171,14 +1173,83 @@ function initHkmMobileNav() {
     }
   }
 
-  // 2. Inject mobile hamburger toggle if not present
+  // 2. Wrap dropdown items with mobile expander button (+ / −) as per Reference 4 & 5
+  var dropdownLis = navMenu.querySelectorAll(':scope > li.dropdown');
+  dropdownLis.forEach(function(li) {
+    var a = li.querySelector(':scope > a');
+    if (!a) return;
+
+    // Separate text and plus for clean desktop vs mobile rendering
+    if (!a.querySelector('.hkm-nav-plus')) {
+      var rawText = a.textContent.trim();
+      if (rawText.endsWith('+')) {
+        var baseText = rawText.slice(0, -1).trim();
+        a.innerHTML = baseText + ' <span class="hkm-nav-plus">+</span>';
+      }
+    }
+
+    // Wrap in .hkm-nav-item-row if not already wrapped
+    if (!li.querySelector(':scope > .hkm-nav-item-row')) {
+      var row = document.createElement('div');
+      row.className = 'hkm-nav-item-row';
+
+      var expander = document.createElement('button');
+      expander.type = 'button';
+      expander.className = 'hkm-mobile-expander';
+      expander.setAttribute('aria-label', 'Toggle ' + a.textContent.trim() + ' Submenu');
+      expander.textContent = '+';
+
+      li.insertBefore(row, a);
+      row.appendChild(a);
+      row.appendChild(expander);
+
+      expander.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var isOpen = li.classList.toggle('open');
+        expander.textContent = isOpen ? '−' : '+';
+        expander.classList.toggle('active', isOpen);
+      });
+    }
+  });
+
+  // 2b. Nested submenus expanders
+  var submenus = navMenu.querySelectorAll('.dropdown-submenu');
+  submenus.forEach(function(subLi) {
+    var subA = subLi.querySelector(':scope > a');
+    if (!subA) return;
+
+    if (!subLi.querySelector(':scope > .hkm-submenu-item-row')) {
+      var subRow = document.createElement('div');
+      subRow.className = 'hkm-submenu-item-row';
+
+      var subExp = document.createElement('button');
+      subExp.type = 'button';
+      subExp.className = 'hkm-mobile-sub-expander';
+      subExp.setAttribute('aria-label', 'Toggle Submenu');
+      subExp.textContent = '+';
+
+      subLi.insertBefore(subRow, subA);
+      subRow.appendChild(subA);
+      subRow.appendChild(subExp);
+
+      subExp.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var isOpen = subLi.classList.toggle('open');
+        subExp.textContent = isOpen ? '−' : '+';
+      });
+    }
+  });
+
+  // 3. Inject mobile hamburger toggle in headerRight (Top Right Corner)
   if (headerWrap && !document.querySelector('.hkm-mobile-nav-toggle')) {
     var toggleBtn = document.createElement('button');
     toggleBtn.type = 'button';
     toggleBtn.className = 'hkm-mobile-nav-toggle';
-    toggleBtn.setAttribute('aria-label', 'Toggle Mobile Menu');
+    toggleBtn.setAttribute('aria-label', 'Toggle Navigation Menu');
     toggleBtn.innerHTML = '<i class="fas fa-bars"></i>';
-    
+
     toggleBtn.addEventListener('click', function(e) {
       e.stopPropagation();
       var isOpen = headerWrap.classList.toggle('mobile-nav-open');
@@ -1193,24 +1264,15 @@ function initHkmMobileNav() {
     }
   }
 
-  // 3. Mobile accordion dropdown toggles
-  if (navMenu) {
-    var dropdownToggles = navMenu.querySelectorAll('.dropdown-toggle, .dropdown-submenu > a');
-    dropdownToggles.forEach(function(toggle) {
-      toggle.addEventListener('click', function(e) {
-        if (window.innerWidth <= 991) {
-          e.preventDefault();
-          e.stopPropagation();
-          var parentLi = toggle.closest('li');
-          if (parentLi) {
-            parentLi.classList.toggle('open');
-          }
-        }
-      });
-    });
+  // 4. Inject mobile drawer donate button at bottom of mobile menu
+  if (headerNav && !headerNav.querySelector('.hkm-mobile-nav-footer')) {
+    var footerDiv = document.createElement('div');
+    footerDiv.className = 'hkm-mobile-nav-footer';
+    footerDiv.innerHTML = '<a href="donate.html" class="hkm-mobile-drawer-donate"><i class="fas fa-hand-holding-heart me-2"></i> DONATE NOW (80G TAX BENEFIT)</a>';
+    headerNav.appendChild(footerDiv);
   }
 
-  // 4. Close mobile menu on clicking outside
+  // 5. Close mobile menu on clicking outside
   document.addEventListener('click', function(e) {
     if (headerWrap && headerWrap.classList.contains('mobile-nav-open')) {
       if (!e.target.closest('.hkm-header-nav') && !e.target.closest('.hkm-mobile-nav-toggle')) {
