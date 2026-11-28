@@ -1242,26 +1242,31 @@ function initHkmMobileNav() {
     }
   });
 
-  // 3. Inject mobile hamburger toggle in headerRight (Top Right Corner)
-  if (headerWrap && !document.querySelector('.hkm-mobile-nav-toggle')) {
-    var toggleBtn = document.createElement('button');
+  // 3. Mobile hamburger / breadcrumb toggle in headerRight (Top Right Corner - Ref 4 & 5)
+  var toggleBtn = document.getElementById('hkmMobileNavToggle') || document.querySelector('.hkm-mobile-nav-toggle');
+  if (!toggleBtn && headerWrap) {
+    toggleBtn = document.createElement('button');
     toggleBtn.type = 'button';
     toggleBtn.className = 'hkm-mobile-nav-toggle';
+    toggleBtn.id = 'hkmMobileNavToggle';
     toggleBtn.setAttribute('aria-label', 'Toggle Navigation Menu');
     toggleBtn.innerHTML = '<i class="fas fa-bars"></i>';
-
-    toggleBtn.addEventListener('click', function(e) {
-      e.stopPropagation();
-      var isOpen = headerWrap.classList.toggle('mobile-nav-open');
-      toggleBtn.classList.toggle('active', isOpen);
-      toggleBtn.innerHTML = isOpen ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
-    });
-
     if (headerRight) {
       headerRight.appendChild(toggleBtn);
     } else {
       headerWrap.appendChild(toggleBtn);
     }
+  }
+
+  if (toggleBtn && !toggleBtn._hasHkmClickListener) {
+    toggleBtn._hasHkmClickListener = true;
+    toggleBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var isOpen = headerWrap.classList.toggle('mobile-nav-open');
+      toggleBtn.classList.toggle('active', isOpen);
+      toggleBtn.innerHTML = isOpen ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+    });
   }
 
   // 4. Inject mobile drawer donate button at bottom of mobile menu
