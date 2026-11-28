@@ -230,7 +230,7 @@
             discountBadge +
             '<span class="hkm-book-badge-lang">' + book.language + '</span>' +
             wishBtnHtml +
-            '<img src="' + book.coverImage + '" alt="' + book.title + '" class="hkm-book-img" loading="lazy" onerror="this.src=\'images/colored_logo_guw-1.jpg\'">' +
+            '<img src="' + book.coverImage + '" alt="' + book.title + '" class="hkm-book-img" onerror="this.src=\'images/colored_logo_guw-1.jpg\'">' +
           '</div>' +
           '<div class="hkm-book-info p-3 d-flex flex-column flex-grow-1">' +
             '<div class="d-flex justify-content-between align-items-center mb-1">' +
@@ -548,19 +548,23 @@
           var book = BOOKS_DATA.find(function (b) { return b.id === item.id; });
           if (!book) return '';
           var lineTotal = book.price * (item.qty || 1);
-          return '<div class="d-flex align-items-center gap-2 p-2 mb-2 bg-white rounded-3 border shadow-xs">' +
-            '<img src="' + book.coverImage + '" alt="' + book.title + '" style="width: 48px; height: 62px; object-fit: contain; background: #fff8f0; border-radius: 6px; padding: 2px; flex-shrink: 0;">' +
-            '<div class="flex-grow-1 min-w-0">' +
-              '<div class="fw-bold text-dark text-truncate" style="font-size: 13.5px;">' + book.title + '</div>' +
-              '<div class="small text-muted">' + book.language + ' &bull; ₹ ' + book.price.toLocaleString('en-IN') + ' each</div>' +
-              '<div class="d-flex align-items-center gap-2 mt-1">' +
-                '<div class="btn-group btn-group-sm" role="group">' +
-                  '<button type="button" class="btn btn-outline-secondary px-2 py-0" onclick="updateCartQty(\'' + book.id + '\', -1)">-</button>' +
-                  '<span class="btn btn-light border px-2 py-0 fw-bold disabled" style="color: #1e293b; opacity: 1;">' + item.qty + '</span>' +
-                  '<button type="button" class="btn btn-outline-secondary px-2 py-0" onclick="updateCartQty(\'' + book.id + '\', 1)">+</button>' +
+          return '<div class="p-2 mb-2 bg-white rounded-3 border shadow-xs" style="overflow: hidden; max-width: 100%;">' +
+            '<div class="d-flex align-items-center gap-2">' +
+              '<img src="' + book.coverImage + '" alt="' + book.title + '" style="width: 44px; height: 58px; object-fit: contain; background: #fff8f0; border-radius: 6px; padding: 2px; flex-shrink: 0;">' +
+              '<div class="flex-grow-1 min-w-0" style="overflow: hidden;">' +
+                '<div class="fw-bold text-dark text-truncate" style="font-size: 13.5px;" title="' + book.title + '">' + book.title + '</div>' +
+                '<div class="small text-muted" style="font-size: 11.5px;">' + book.language + ' &bull; ₹ ' + book.price.toLocaleString('en-IN') + ' each</div>' +
+                '<div class="d-flex align-items-center justify-content-between gap-2 mt-1 flex-wrap">' +
+                  '<div class="btn-group btn-group-sm" role="group">' +
+                    '<button type="button" class="btn btn-outline-secondary px-2 py-0" onclick="updateCartQty(\'' + book.id + '\', -1)">-</button>' +
+                    '<span class="btn btn-light border px-2 py-0 fw-bold disabled" style="color: #1e293b; opacity: 1;">' + item.qty + '</span>' +
+                    '<button type="button" class="btn btn-outline-secondary px-2 py-0" onclick="updateCartQty(\'' + book.id + '\', 1)">+</button>' +
+                  '</div>' +
+                  '<div class="d-flex align-items-center gap-2 ms-auto">' +
+                    '<span class="fw-bold text-danger small">₹ ' + lineTotal.toLocaleString('en-IN') + '</span>' +
+                    '<button type="button" class="btn btn-sm text-danger p-0" onclick="removeFromCart(\'' + book.id + '\')" title="Remove"><i class="fas fa-trash-alt"></i></button>' +
+                  '</div>' +
                 '</div>' +
-                '<span class="fw-bold text-danger small ms-auto">₹ ' + lineTotal.toLocaleString('en-IN') + '</span>' +
-                '<button type="button" class="btn btn-sm text-danger p-0 ms-2" onclick="removeFromCart(\'' + book.id + '\')" title="Remove"><i class="fas fa-trash-alt"></i></button>' +
               '</div>' +
             '</div>' +
           '</div>';
@@ -577,16 +581,16 @@
           var book = BOOKS_DATA.find(function (b) { return b.id === wId; });
           if (!book) return '';
           var inCart = cartItems.some(function (c) { return c.id === wId; });
-          return '<div class="d-flex align-items-center gap-2 p-2 mb-2 bg-white rounded-3 border">' +
+          return '<div class="d-flex align-items-center gap-2 p-2 mb-2 bg-white rounded-3 border" style="overflow: hidden; max-width: 100%;">' +
             '<img src="' + book.coverImage + '" alt="' + book.title + '" style="width: 38px; height: 48px; object-fit: contain; background: #fff8f0; border-radius: 4px; flex-shrink: 0;">' +
-            '<div class="flex-grow-1 min-w-0">' +
-              '<div class="fw-bold text-dark text-truncate" style="font-size: 13px;">' + book.title + '</div>' +
+            '<div class="flex-grow-1 min-w-0" style="overflow: hidden;">' +
+              '<div class="fw-bold text-dark text-truncate" style="font-size: 13px;" title="' + book.title + '">' + book.title + '</div>' +
               '<div class="small text-danger fw-bold">₹ ' + book.price.toLocaleString('en-IN') + '</div>' +
             '</div>' +
-            '<button type="button" class="btn btn-sm ' + (inCart ? 'btn-outline-success' : 'btn-warning text-white') + ' fw-bold px-2 py-1" style="font-size: 11.5px; white-space: nowrap;" onclick="moveWishlistToCart(\'' + book.id + '\')">' +
+            '<button type="button" class="btn btn-sm ' + (inCart ? 'btn-outline-success' : 'btn-warning text-white') + ' fw-bold px-2 py-1" style="font-size: 11.5px; white-space: nowrap; flex-shrink: 0;" onclick="moveWishlistToCart(\'' + book.id + '\')">' +
               (inCart ? '<i class="fas fa-plus"></i> Add 1' : '<i class="fas fa-cart-plus"></i> Add to Cart') +
             '</button>' +
-            '<button type="button" class="btn btn-sm text-muted p-1" onclick="toggleBookWishlist(\'' + book.id + '\')" title="Remove from Wishlist"><i class="fas fa-times"></i></button>' +
+            '<button type="button" class="btn btn-sm text-muted p-1 flex-shrink-0" onclick="toggleBookWishlist(\'' + book.id + '\')" title="Remove from Wishlist"><i class="fas fa-times"></i></button>' +
           '</div>';
         }).join('');
       }
@@ -605,11 +609,11 @@
       var related = candidates.slice(0, 3);
       relWrap.innerHTML = related.map(function (book) {
         return '<div class="col-12 col-sm-4">' +
-          '<div class="p-2 bg-white rounded-3 border h-100 d-flex flex-column">' +
-            '<div class="d-flex align-items-center gap-2 mb-2">' +
-              '<img src="' + book.coverImage + '" alt="' + book.title + '" style="width: 40px; height: 52px; object-fit: contain; background: #fff8f0; border-radius: 4px; flex-shrink: 0;">' +
-              '<div class="min-w-0">' +
-                '<div class="fw-bold text-dark text-truncate" style="font-size: 12px;" title="' + book.title + '">' + book.title + '</div>' +
+          '<div class="p-2 bg-white rounded-3 border h-100 d-flex flex-column" style="overflow: hidden; max-width: 100%;">' +
+            '<div class="d-flex align-items-center gap-2 mb-2" style="min-width: 0; overflow: hidden;">' +
+              '<img src="' + book.coverImage + '" alt="' + book.title + '" style="width: 38px; height: 50px; object-fit: contain; background: #fff8f0; border-radius: 4px; flex-shrink: 0;">' +
+              '<div style="min-width: 0; flex: 1 1 auto; overflow: hidden;">' +
+                '<div class="fw-bold text-dark text-truncate" style="font-size: 12px; max-width: 100%;" title="' + book.title + '">' + book.title + '</div>' +
                 '<div class="small text-muted" style="font-size: 11px;">' + book.language + '</div>' +
                 '<div class="fw-bold text-danger" style="font-size: 12.5px;">₹ ' + book.price.toLocaleString('en-IN') + '</div>' +
               '</div>' +

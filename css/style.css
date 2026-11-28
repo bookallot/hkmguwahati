@@ -3908,3 +3908,207 @@ p, .section-lead, .lead {
     justify-content: center;
   }
 }
+
+
+/* ==========================================================================
+   MOBILE NAVIGATION & OVERLAY PERFECTION FIXES
+   ========================================================================== */
+
+/* ── Prevent double dropdown arrow / stray triangle on ALL select boxes ── */
+select.form-select,
+.form-select,
+select.form-control,
+#hkmDonationModalForm select,
+#nityaDonationModalForm select,
+#specialDonationModalForm select,
+#charitableDonationModalForm select,
+#hkmBookCheckoutModal select {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 0.85rem center !important;
+  background-size: 14px 10px !important;
+  padding-right: 2.5rem !important;
+}
+
+/* ── Mobile Navigation Drawer & Hamburger Toggle ── */
+.hkm-mobile-nav-toggle {
+  display: none;
+}
+
+@media (max-width: 991px) {
+  .hkm-header-wrap {
+    position: relative !important;
+    padding: 8px 12px !important;
+    min-height: 64px !important;
+    gap: 8px !important;
+  }
+
+  .hkm-logo-link img {
+    height: 48px !important;
+    max-width: 140px !important;
+  }
+
+  /* Hamburger Toggle Button */
+  .hkm-mobile-nav-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    color: #1e293b;
+    font-size: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+  }
+
+  .hkm-mobile-nav-toggle:hover,
+  .hkm-mobile-nav-toggle.active {
+    background: #ea580c;
+    color: #ffffff;
+    border-color: #ea580c;
+  }
+
+  /* Dropdown container */
+  .hkm-header-nav {
+    display: none;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18) !important;
+    max-height: calc(100vh - 72px) !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    border-top: 3px solid #ea580c !important;
+    z-index: 10000 !important;
+  }
+
+  .hkm-header-wrap.mobile-nav-open .hkm-header-nav {
+    display: block !important;
+  }
+
+  .hkm-nav-menu {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0 !important;
+    padding: 8px 0 !important;
+    width: 100% !important;
+  }
+
+  .hkm-nav-menu > li {
+    width: 100% !important;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  .hkm-nav-menu > li > a {
+    padding: 12px 20px !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #1e293b !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+  }
+
+  .hkm-nav-menu .dropdown-menu {
+    position: static !important;
+    display: none;
+    box-shadow: none !important;
+    border: none !important;
+    background: #f8fafc !important;
+    padding: 0 0 6px 16px !important;
+    min-width: auto !important;
+    width: 100% !important;
+  }
+
+  .hkm-nav-menu > li.dropdown.open > .dropdown-menu {
+    display: block !important;
+  }
+
+  .hkm-nav-menu .dropdown-item {
+    padding: 10px 16px !important;
+    font-size: 13.5px !important;
+    color: #334155 !important;
+    white-space: normal !important;
+  }
+
+  .hkm-nav-menu .dropdown-submenu .sub-menu {
+    position: static !important;
+    display: none;
+    box-shadow: none !important;
+    border: none !important;
+    background: #edf2f7 !important;
+    padding: 0 0 6px 16px !important;
+    min-width: auto !important;
+    width: 100% !important;
+  }
+
+  .hkm-nav-menu .dropdown-submenu.open > .sub-menu {
+    display: block !important;
+  }
+
+  /* Compact donate button in header on mobile */
+  .hkm-donate-orange-btn {
+    font-size: 11px !important;
+    padding: 6px 10px !important;
+    line-height: 1.15 !important;
+    border-radius: 6px !important;
+    white-space: nowrap !important;
+  }
+
+  .hkm-mandir-graphic {
+    display: none !important;
+  }
+}
+
+/* ── Floating WhatsApp on Mobile ── */
+@media (max-width: 576px) {
+  .floating-whatsapp-container,
+  .floating-whatsapp {
+    bottom: 14px !important;
+    left: 14px !important;
+    z-index: 999 !important;
+  }
+
+  .floating-whatsapp-btn {
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 22px !important;
+  }
+
+  .scroll-top-round {
+    bottom: 14px !important;
+    right: 14px !important;
+    width: 38px !important;
+    height: 38px !important;
+    font-size: 0.95rem !important;
+  }
+}
+
+/* ── 80G Certificate Icon Box Flexibility ── */
+.alert .fa-certificate,
+.alert [style*="border-radius: 12px"] {
+  flex-shrink: 0 !important;
+}
+
+/* ── Books Hero Carousel Controls on Mobile ── */
+@media (max-width: 768px) {
+  .carousel-indicators {
+    margin-bottom: 4px !important;
+  }
+  .carousel-indicators [data-bs-target] {
+    width: 8px !important;
+    height: 8px !important;
+    border-radius: 50% !important;
+  }
+}

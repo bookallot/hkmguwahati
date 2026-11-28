@@ -642,7 +642,18 @@ function handleOverlayDonationSubmit(event, prefix) {
 }
 
 // Open modal with dynamic catalog scoping & category-specific amounts
+var _isOpeningHkmModal = false;
 function openHkmDonationModal(sevaName, amount, explicitCategory) {
+  if (_isOpeningHkmModal) return;
+  _isOpeningHkmModal = true;
+  try {
+    _doOpenHkmDonationModal(sevaName, amount, explicitCategory);
+  } finally {
+    setTimeout(function() { _isOpeningHkmModal = false; }, 350);
+  }
+}
+
+function _doOpenHkmDonationModal(sevaName, amount, explicitCategory) {
   // Detect category from explicit param, URL, or sevaName
   var cat = explicitCategory || null;
   var path = (window.location.pathname || '').toLowerCase();
@@ -1120,18 +1131,99 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   }
 
-  // Backup listener on Bootstrap modal show
+  // Backup listener on Bootstrap modal show (guarded against re-entrant calls)
   var modalEl = document.getElementById('liveDonationModal');
   if (modalEl) {
     modalEl.addEventListener('show.bs.modal', function(e) {
+      if (_isOpeningHkmModal) return;
       var trigger = e.relatedTarget;
-      var s = trigger ? trigger.getAttribute('data-seva') : null;
-      var a = trigger ? trigger.getAttribute('data-amt') : null;
-      var c = trigger ? trigger.getAttribute('data-category') : null;
-      openHkmDonationModal(s, a, c);
+      if (trigger) {
+        var s = trigger.getAttribute('data-seva');
+        var a = trigger.getAttribute('data-amt');
+        var c = trigger.getAttribute('data-category');
+        if (s || a || c) {
+          openHkmDonationModal(s, a, c);
+        }
+      }
     });
   }
+
+  // Initialize Responsive Mobile Navigation & Menu Enhancements
+  initHkmMobileNav();
 });
+
+function initHkmMobileNav() {
+  var headerWrap = document.querySelector('.hkm-header-wrap');
+  var headerNav = document.querySelector('.hkm-header-nav');
+  var headerRight = document.querySelector('.hkm-header-right');
+  var navMenu = document.querySelector('.hkm-nav-menu');
+
+  // 1. Ensure BOOKS link is in nav menu if missing
+  if (navMenu && !navMenu.querySelector('a[href*="books"]')) {
+    var homeLi = navMenu.querySelector('li');
+    var booksLi = document.createElement('li');
+    booksLi.className = 'hkm-nav-books-item';
+    booksLi.innerHTML = '<a href="books.html">BOOKS</a>';
+    if (homeLi && homeLi.nextSibling) {
+      navMenu.insertBefore(booksLi, homeLi.nextSibling);
+    } else {
+      navMenu.appendChild(booksLi);
+    }
+  }
+
+  // 2. Inject mobile hamburger toggle if not present
+  if (headerWrap && !document.querySelector('.hkm-mobile-nav-toggle')) {
+    var toggleBtn = document.createElement('button');
+    toggleBtn.type = 'button';
+    toggleBtn.className = 'hkm-mobile-nav-toggle';
+    toggleBtn.setAttribute('aria-label', 'Toggle Mobile Menu');
+    toggleBtn.innerHTML = '<i class="fas fa-bars"></i>';
+    
+    toggleBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      var isOpen = headerWrap.classList.toggle('mobile-nav-open');
+      toggleBtn.classList.toggle('active', isOpen);
+      toggleBtn.innerHTML = isOpen ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+    });
+
+    if (headerRight) {
+      headerRight.appendChild(toggleBtn);
+    } else {
+      headerWrap.appendChild(toggleBtn);
+    }
+  }
+
+  // 3. Mobile accordion dropdown toggles
+  if (navMenu) {
+    var dropdownToggles = navMenu.querySelectorAll('.dropdown-toggle, .dropdown-submenu > a');
+    dropdownToggles.forEach(function(toggle) {
+      toggle.addEventListener('click', function(e) {
+        if (window.innerWidth <= 991) {
+          e.preventDefault();
+          e.stopPropagation();
+          var parentLi = toggle.closest('li');
+          if (parentLi) {
+            parentLi.classList.toggle('open');
+          }
+        }
+      });
+    });
+  }
+
+  // 4. Close mobile menu on clicking outside
+  document.addEventListener('click', function(e) {
+    if (headerWrap && headerWrap.classList.contains('mobile-nav-open')) {
+      if (!e.target.closest('.hkm-header-nav') && !e.target.closest('.hkm-mobile-nav-toggle')) {
+        headerWrap.classList.remove('mobile-nav-open');
+        var tb = document.querySelector('.hkm-mobile-nav-toggle');
+        if (tb) {
+          tb.classList.remove('active');
+          tb.innerHTML = '<i class="fas fa-bars"></i>';
+        }
+      }
+    }
+  });
+}
 
 // Explicit Global Window Bindings for bulletproof reliability
 window.HKM_STANDARD_AMOUNTS = HKM_STANDARD_AMOUNTS;
