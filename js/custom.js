@@ -1160,18 +1160,7 @@ function initHkmMobileNav() {
 
   if (!navMenu) return;
 
-  // 1. Ensure BOOKS link is in nav menu if missing
-  if (!navMenu.querySelector('a[href*="books"]')) {
-    var homeLi = navMenu.querySelector('li');
-    var booksLi = document.createElement('li');
-    booksLi.className = 'hkm-nav-books-item';
-    booksLi.innerHTML = '<a href="books.html">BOOKS</a>';
-    if (homeLi && homeLi.nextSibling) {
-      navMenu.insertBefore(booksLi, homeLi.nextSibling);
-    } else {
-      navMenu.appendChild(booksLi);
-    }
-  }
+  // 1. BOOKS link injection disabled per user request
 
   // 2. Wrap dropdown items with mobile expander button (+ / −) as per Reference 4 & 5
   var dropdownLis = navMenu.querySelectorAll(':scope > li.dropdown');

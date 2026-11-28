@@ -205,7 +205,8 @@ a:hover {
   position: relative;
 }
 
-.hkm-nav-menu > li > a {
+.hkm-nav-menu > li > a,
+.hkm-nav-menu > li > .hkm-nav-item-row > a {
   color: #000000;
   font-family: 'Urbanist', 'Manrope', 'Poppins', sans-serif;
   font-weight: 800;
